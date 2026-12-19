@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kikoukoi · TitiMar Games</title>
+<meta name="description" content="Kikoukoi, le jeu de devinettes de soirée : un arbitre lit des indices de plus en plus clairs, le premier qui trouve marque ce que vaut l'indice. 2 à 8 joueurs, un seul téléphone, sans connexion.">
+<link rel="canonical" href="https://titimar-games.github.io/kikoukoi/">
+<meta name="theme-color" content="#0c0a1e">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../assets/img/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/polices/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/polices/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="TitiMar Games">
+<meta property="og:title" content="Kikoukoi — KI ? KOU ? KOI ?">
+<meta property="og:description" content="Le premier qui trouve marque ce que vaut l'indice. Tout l'art est de trouver tôt.">
+<meta property="og:url" content="https://titimar-games.github.io/kikoukoi/">
+<meta property="og:image" content="https://titimar-games.github.io/assets/img/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<script defer src="../assets/demo-kikoukoi.js"></script>
+</head>
+<body class="page-jeu page-kikoukoi">
+<a class="passer-au-contenu" href="#contenu">Aller au contenu</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-retour" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+</svg>
+
+<header class="entete">
+  <div class="enveloppe entete__in">
+    <a class="marque" href="../" aria-label="TitiMar Games, accueil">
+      <img class="marque__renard" src="../assets/img/renard-400.webp" alt="" width="364" height="400">
+      <span class="marque__mot" aria-hidden="true"></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="./" aria-current="page">Kikoukoi</a>
+      <a href="../capacap/">Capacap</a>
+      <a class="nav__large" href="../#studio">Le studio</a>
+      <a class="nav__large" href="../#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <section class="enveloppe heros" aria-labelledby="titre-jeu">
+    <div class="heros__texte">
+      <p class="surtitre">Jeu de devinettes · 2 à 8 joueurs</p>
+      <h1 class="heros__nom" id="titre-jeu">Kikoukoi</h1>
+      <p class="cri" aria-label="Ki ? Kou ? Koi ?"><span class="ki">KI ?</span> <span class="kou">KOU ?</span> <span class="koi">KOI ?</span></p>
+      <p class="heros__pitch">Le premier qui trouve marque ce que vaut l'indice. Tout l'art est de trouver tôt.</p>
+      <p>Une personne, un lieu ou une chose à deviner. L'arbitre tient le téléphone, lui seul voit la réponse, et lit les indices du plus flou au plus clair. Trouvée au premier, la réponse vaut 10 points ; au dernier, plus qu'un seul.</p>
+      <div class="actions">
+        <a class="bouton bouton--lampe" href="#demo">Essayer une carte <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+        <a class="bouton bouton--trait bouton--lampe-trait" href="#regles">Comment on joue</a>
+      </div>
+      <p class="store"><span>Bientôt sur Google Play<small>Pour téléphones Android</small></span></p>
+    </div>
+    <img class="heros__mascotte" src="../assets/img/kikoukoi/genie-arrivee.webp" alt="Le génie de Kikoukoi, un renard coiffé d'un turban, sort de sa lampe en tendant une boule de cristal." width="332" height="384">
+  </section>
+
+  <section class="enveloppe bloc" id="demo" aria-labelledby="titre-demo">
+    <div class="bloc__tete">
+      <p class="surtitre">À vous de jouer</p>
+      <h2 class="titre-section" id="titre-demo">Une carte, comme à la table.</h2>
+      <p>Le génie connaît la réponse, vous non. Faites défiler les indices et touchez « J'ai trouvé ! » dès que vous pensez savoir : plus c'est tôt, plus ça rapporte.</p>
+    </div>
+
+    <div class="demo-k" data-demo-kikoukoi>
+      <div class="demo-k__table">
+        <div class="demo-k__haut">
+          <p class="demo-k__carte"><span class="k-puce k-puce--koi" data-famille>KOI</span> <span data-theme>Nature, Animaux &amp; Environnement</span></p>
+          <div class="bascule" role="group" aria-label="Nombre d'indices">
+            <button type="button" aria-pressed="true" data-rythme="normal">Normal · 10</button>
+            <button type="button" aria-pressed="false" data-rythme="rapide">Rapide · 5</button>
+          </div>
+        </div>
+        <ol class="k-fil k-fil--demo" data-fil aria-label="Les indices">
+          <li class="est-courant"><span class="k-fil__pts">10</span><span class="k-tuile">Mon système digestif ressemble encore à celui d'un carnivore malgré mon régime.</span></li>
+          <li class="est-cache"><span class="k-fil__pts">9</span><span class="k-tuile"></span></li>
+          <li class="est-cache"><span class="k-fil__pts">8</span><span class="k-tuile"></span></li>
+          <li class="est-cache"><span class="k-fil__pts">7</span><span class="k-tuile"></span></li>
+          <li class="est-cache"><span class="k-fil__pts">6</span><span class="k-tuile"></span></li>
+          <li class="est-cache"><span class="k-fil__pts">5</span><span class="k-tuile"></span></li>
+          <li class="est-cache"><span class="k-fil__pts">4</span><span class="k-tuile"></span></li>
+          <li class="est-cache"><span class="k-fil__pts">3</span><span class="k-tuile"></span></li>
+          <li class="est-cache"><span class="k-fil__pts">2</span><span class="k-tuile"></span></li>
+          <li class="est-cache"><span class="k-fil__pts">1</span><span class="k-tuile"></span></li>
+        </ol>
+        <div class="demo-k__cartouche est-cachee" data-cartouche style="--famille: var(--k-koi)"><span>Réponse</span><b data-reponse>• • •</b></div>
+        <p class="demo-k__etat" data-etat aria-live="polite">Trouvée maintenant, la réponse vaut <b>10 points</b>.</p>
+        <div class="demo-k__boutons" data-boutons>
+          <button class="bouton bouton--lampe-trait" type="button" data-action="suivant">Indice suivant</button>
+          <button class="bouton bouton--jade" type="button" data-action="trouve">J'ai trouvé !</button>
+        </div>
+      </div>
+      <div class="demo-k__cote" aria-hidden="true">
+        <img class="demo-k__genie" src="../assets/img/kikoukoi/genie-palier10.webp" alt="" width="332" height="384" data-genie>
+        <p class="demo-k__bulle" data-bulle>Facile, celle-là.</p>
+      </div>
+    </div>
+    <noscript><p class="legende-essai">La démonstration a besoin de JavaScript pour avancer.</p></noscript>
+  </section>
+
+  <section class="enveloppe bloc" id="regles" aria-labelledby="titre-regles">
+    <div class="bloc__tete">
+      <p class="surtitre">Les règles</p>
+      <h2 class="titre-section" id="titre-regles">Comment on joue.</h2>
+      <p>Une partie se lance en deux minutes, et les règles s'apprennent dans le jeu, en manipulant de petites démonstrations.</p>
+    </div>
+    <ol class="etapes">
+      <li class="etape">
+        <h3>On règle la partie</h3>
+        <p>On inscrit les joueurs, on coche les thèmes, et on choisit dix indices par carte, ou cinq pour aller plus vite.</p>
+      </li>
+      <li class="etape">
+        <h3>L'arbitre lit, la table cherche</h3>
+        <p>Celui qui tient le téléphone voit la réponse et lit les indices un à un. Avec chrono, ils défilent tout seuls ; sans chrono, l'arbitre avance à la main.</p>
+      </li>
+      <li class="etape">
+        <h3>Le premier qui trouve marque</h3>
+        <p>Il gagne ce que vaut l'indice en cours : 10 points au premier, 1 au dernier. Si personne ne trouve, la carte ne rapporte rien.</p>
+      </li>
+      <li class="etape">
+        <h3>Le téléphone change de main</h3>
+        <p>Le joueur suivant devient l'arbitre. La partie s'arrête après le nombre de tours choisi, ou dès qu'un joueur atteint le score visé.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="enveloppe bloc" aria-labelledby="titre-reglages">
+    <div class="bloc__tete">
+      <p class="surtitre">Pour toutes les tables</p>
+      <h2 class="titre-section" id="titre-reglages">Chaque soirée trouve son rythme.</h2>
+    </div>
+    <ul class="reglages">
+      <li class="reglage"><b>Mêlée ou Par joueur</b><span>Toute la table sur la même carte, ou une carte chacun à son tour, à son niveau.</span></li>
+      <li class="reglage"><b>Normal ou Rapide</b><span>Dix indices par carte, ou cinq qui parcourent la même échelle deux fois plus vite.</span></li>
+      <li class="reglage"><b>Avec ou sans chrono</b><span>Les indices défilent tout seuls, ou l'arbitre avance à son rythme.</span></li>
+      <li class="reglage"><b>Trois niveaux</b><span>Facile, moyen ou difficile, pour toute la table ou joueur par joueur.</span></li>
+      <li class="reglage"><b>Un maître du jeu</b><span>Une personne hors classement arbitre toutes les cartes, et tous les autres jouent.</span></li>
+      <li class="reglage"><b>En tours ou en points</b><span>Un nombre de tours fixé d'avance, ou le premier qui atteint le score visé.</span></li>
+    </ul>
+  </section>
+
+  <section class="enveloppe bloc" aria-labelledby="titre-themes">
+    <div class="bloc__tete">
+      <p class="surtitre">Le contenu</p>
+      <h2 class="titre-section" id="titre-themes">2 000 cartes, douze thèmes.</h2>
+      <p>Chaque carte est écrite à la main, avec dix indices qui vont du détail que seuls les connaisseurs relèvent à l'évidence. Le jeu les mélange comme un paquet : on ne retombe pas sur une carte déjà jouée tant qu'il en reste qu'on n'a pas vues.</p>
+    </div>
+    <ul class="themes">
+      <li class="theme theme--essai" style="--teinte:#2e9be0">Géographie, Voyages &amp; Monde <small>essai</small></li>
+      <li class="theme theme--essai" style="--teinte:#7fbf3c">Nature, Animaux &amp; Environnement <small>essai</small></li>
+      <li class="theme theme--essai" style="--teinte:#e24c5b">Cinéma, Séries &amp; Animation <small>essai</small></li>
+      <li class="theme theme--essai" style="--teinte:#a85be0">Musique, Spectacle &amp; Médias <small>essai</small></li>
+      <li class="theme" style="--teinte:#b07a3c">Histoire &amp; Civilisations</li>
+      <li class="theme" style="--teinte:#17bfa6">Sciences, Médecine &amp; Espace</li>
+      <li class="theme" style="--teinte:#3cc8e0">Technologie, Inventions &amp; Transports</li>
+      <li class="theme" style="--teinte:#5b6ce0">Jeux vidéo &amp; Geek</li>
+      <li class="theme" style="--teinte:#34c759">Sport, Compétition &amp; Exploits</li>
+      <li class="theme" style="--teinte:#d9713c">Littérature, BD, Mythes &amp; Imaginaire</li>
+      <li class="theme" style="--teinte:#e0a93c">Arts, Architecture, Mode &amp; Patrimoine</li>
+      <li class="theme" style="--teinte:#c64f7a">Cuisine, Société &amp; Culture populaire</li>
+    </ul>
+    <p class="legende-essai">Les quatre thèmes marqués « essai » se jouent gratuitement.</p>
+  </section>
+
+  <section class="enveloppe bloc" aria-labelledby="titre-formules">
+    <div class="bloc__tete">
+      <p class="surtitre">Essai et achat</p>
+      <h2 class="titre-section" id="titre-formules">On essaie, puis on décide.</h2>
+    </div>
+    <div class="formules">
+      <article class="formule">
+        <h3>Essai gratuit</h3>
+        <p class="formule__prix">Gratuit, sans limite de temps</p>
+        <ul>
+          <li>80 cartes, dans 4 thèmes</li>
+          <li>Tous les modes de jeu</li>
+          <li>Un bandeau publicitaire en bas de l'écran</li>
+        </ul>
+      </article>
+      <article class="formule formule--complete">
+        <h3>Version complète</h3>
+        <p class="formule__prix">Un seul achat, au prix affiché sur Google Play</p>
+        <ul>
+          <li>Les 2 000 cartes et les 12 thèmes</li>
+          <li>KI, KOU et KOI sur tous les thèmes</li>
+          <li>Facile, moyen et difficile partout</li>
+          <li>Plus aucune publicité</li>
+          <li>Pas d'abonnement : l'achat se retrouve sur vos autres appareils, avec le même compte Google</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="enveloppe bloc" aria-labelledby="titre-faq">
+    <div class="bloc__tete">
+      <p class="surtitre">Questions fréquentes</p>
+      <h2 class="titre-section" id="titre-faq">Avant de lancer la partie.</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Faut-il un téléphone par joueur ?</summary>
+        <div><p>Non. Un seul suffit pour toute la table : c'est le principe du jeu. Il passe à l'arbitre suivant à chaque carte.</p></div>
+      </details>
+      <details>
+        <summary>Faut-il une connexion Internet ?</summary>
+        <div><p>Pas pour jouer : tout le jeu fonctionne hors ligne. Une connexion sert seulement à acheter la version complète et, dans la version d'essai, à afficher le bandeau publicitaire.</p></div>
+      </details>
+      <details>
+        <summary>À partir de quel âge ?</summary>
+        <div><p>Les cartes s'adressent aux adolescents et aux adultes. La classification d'âge officielle figurera sur la fiche Google Play du jeu.</p></div>
+      </details>
+      <details>
+        <summary>J'ai changé de téléphone. Dois-je racheter le jeu ?</summary>
+        <div><p>Non. L'achat est lié à votre compte Google Play : sur le nouvel appareil, ouvrez la boutique du jeu et touchez « J'ai déjà acheté ».</p></div>
+      </details>
+      <details>
+        <summary>Mes parties sont-elles envoyées quelque part ?</summary>
+        <div><p>Non. Joueurs, scores et statistiques restent sur votre téléphone, et il n'y a aucun compte à créer. Seule la version d'essai affiche de la publicité, fournie par Google AdMob : tout est détaillé dans la <a href="confidentialite.html">politique de confidentialité</a>.</p></div>
+      </details>
+      <details>
+        <summary>Une réponse me semble fausse. Comment le signaler ?</summary>
+        <div><p>Écrivez-nous à <a href="mailto:titimar.games@gmail.com">titimar.games@gmail.com</a> en citant la réponse et le thème de la carte : nous la corrigeons dans la mise à jour suivante.</p></div>
+      </details>
+    </div>
+    <p class="liens-jeu">
+      <a href="confidentialite.html">Politique de confidentialité de Kikoukoi</a>
+      <a href="../conditions.html">Conditions générales</a>
+      <a href="../mentions-legales.html">Mentions légales</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="enveloppe pied__in">
+    <div class="pied__marque">
+      <a class="marque" href="../" aria-label="TitiMar Games, accueil">
+        <img class="marque__renard" src="../assets/img/renard-400.webp" alt="" width="364" height="400" loading="lazy">
+        <span class="marque__mot" aria-hidden="true"></span>
+      </a>
+      <p>Jeux de société et de soirée pour smartphone.</p>
+    </div>
+    <nav aria-labelledby="pied-jeux">
+      <h2 id="pied-jeux">Les jeux</h2>
+      <ul>
+        <li><a href="./">Kikoukoi</a></li>
+        <li><a href="../capacap/">Capacap</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="pied-infos">
+      <h2 id="pied-infos">Informations</h2>
+      <ul>
+        <li><a href="../mentions-legales.html">Mentions légales</a></li>
+        <li><a href="../conditions.html">Conditions générales d'utilisation et de vente</a></li>
+        <li><a href="confidentialite.html">Confidentialité de Kikoukoi</a></li>
+        <li><a href="../capacap/confidentialite.html">Confidentialité de Capacap</a></li>
+        <li><a href="../#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="pied__fin">
+      <span>© 2026 TitiMar Games</span>
+      <span>Ce site ne dépose aucun cookie et ne mesure pas votre visite.</span>
+      <span>Android et Google Play sont des marques de Google LLC.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

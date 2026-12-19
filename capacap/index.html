@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capacap · TitiMar Games</title>
+<meta name="description" content="Capacap, le quizz des courageux : un jeu de culture générale où l'on annonce, devant tout le monde, combien de bonnes réponses on se sent capable d'aligner. 2 à 8 joueurs, un seul téléphone, sans connexion.">
+<link rel="canonical" href="https://titimar-games.github.io/capacap/">
+<meta name="theme-color" content="#f1e9d9">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../assets/img/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/polices/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/polices/bricolage-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="TitiMar Games">
+<meta property="og:title" content="Capacap — Le quizz des courageux">
+<meta property="og:description" content="On ne gagne pas en sachant tout. On gagne en annonçant juste.">
+<meta property="og:url" content="https://titimar-games.github.io/capacap/">
+<meta property="og:image" content="https://titimar-games.github.io/assets/img/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<script defer src="../assets/demo-capacap.js"></script>
+</head>
+<body class="page-jeu page-capacap">
+<a class="passer-au-contenu" href="#contenu">Aller au contenu</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="entete">
+  <div class="enveloppe entete__in">
+    <a class="marque" href="../" aria-label="TitiMar Games, accueil">
+      <img class="marque__renard" src="../assets/img/renard-400.webp" alt="" width="364" height="400">
+      <span class="marque__mot" aria-hidden="true"></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="../kikoukoi/">Kikoukoi</a>
+      <a href="./" aria-current="page">Capacap</a>
+      <a class="nav__large" href="../#studio">Le studio</a>
+      <a class="nav__large" href="../#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <section class="enveloppe heros" aria-labelledby="titre-jeu">
+    <div class="heros__texte">
+      <p class="surtitre">Quiz et enchères · 2 à 8 joueurs</p>
+      <h1 class="heros__nom" id="titre-jeu">Capacap</h1>
+      <p class="ruban">Le quizz des courageux</p>
+      <p class="heros__pitch">On ne gagne pas en sachant tout. On gagne en annonçant juste.</p>
+      <p>Un jeu de culture générale où le vrai duel se joue avant la question : chacun annonce, devant tout le monde, combien de bonnes réponses il se sent capable d'aligner. Trop prudent, on laisse filer les points ; trop gourmand, on les perd.</p>
+      <div class="actions">
+        <a class="bouton bouton--bois" href="#demo">Essayer une enchère <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+        <a class="bouton bouton--bois-trait" href="#regles">Comment on joue</a>
+      </div>
+      <p class="store"><span>Bientôt sur Google Play<small>Pour téléphones Android</small></span></p>
+    </div>
+    <img class="heros__mascotte" src="../assets/img/capacap/castor-livre.webp" alt="Le castor de Capacap, en robe de juge, lève le doigt un livre à la main." width="301" height="333">
+  </section>
+
+  <section class="enveloppe bloc" id="demo" aria-labelledby="titre-demo">
+    <div class="bloc__tete">
+      <p class="surtitre">À vous de jouer</p>
+      <h2 class="titre-section" id="titre-demo">Une enchère, comme à la table.</h2>
+      <p>Quatre joueurs, cinq thèmes, des questions encore cachées. Léa a ouvert, Max a monté, Inès a passé : c'est à vous d'annoncer.</p>
+    </div>
+
+    <div class="demo-c" data-demo-capacap>
+      <div class="demo-c__plateau">
+        <div>
+          <p class="demo-c__titre">Le paquet de l'enchère</p>
+        </div>
+        <ul class="demo-c__paquet" aria-label="Les cinq thèmes de l'enchère">
+          <li><span>Géographie</span><b>Les montagnes</b></li>
+          <li><span>Musique</span><b>Les instruments de musique</b></li>
+          <li><span>Sport</span><b>Le rugby</b></li>
+          <li><span>Insolite &amp; Culture G</span><b>Les records du monde</b></li>
+          <li><span>Cinéma &amp; Séries</span><b>Studio Ghibli</b></li>
+        </ul>
+        <ul class="demo-c__joueurs" data-joueurs aria-label="Les joueurs">
+          <li class="joueur"><b>Léa</b><span>mise 1</span></li>
+          <li class="joueur"><b>Max</b><span>mise 2</span></li>
+          <li class="joueur est-sorti"><b>Inès</b><span>a passé</span></li>
+          <li class="joueur est-actif"><b>Vous</b><span>à vous</span></li>
+        </ul>
+        <div class="demo-c__journal" data-journal aria-live="polite">
+          <p>Léa ouvre à 1, Max monte à 2, Inès passe. <strong>À vous : plus de 2, ou passer.</strong></p>
+        </div>
+        <div class="demo-c__offres" data-offres>
+          <button type="button" data-mise="3">3</button>
+          <button type="button" data-mise="4">4</button>
+          <button type="button" data-mise="5">5</button>
+          <button class="passer" type="button" data-mise="0">Passer</button>
+        </div>
+        <div class="demo-c__defi" data-defi hidden></div>
+      </div>
+      <div class="demo-c__cote" aria-hidden="true">
+        <img class="demo-c__castor" src="../assets/img/capacap/castor-pense.webp" alt="" width="237" height="324" data-castor>
+        <p class="demo-c__bulle" data-bulle>Combien en êtes-vous capable ?</p>
+      </div>
+    </div>
+    <noscript><p class="legende-essai">La démonstration a besoin de JavaScript pour avancer.</p></noscript>
+  </section>
+
+  <section class="enveloppe bloc" id="regles" aria-labelledby="titre-regles">
+    <div class="bloc__tete">
+      <p class="surtitre">Les règles</p>
+      <h2 class="titre-section" id="titre-regles">Comment on joue.</h2>
+      <p>Une manche, c'est un tour de questions, puis une enchère. Les règles s'apprennent dans le jeu, en quelques gestes.</p>
+    </div>
+    <ol class="etapes">
+      <li class="etape">
+        <h3>Chacun son tour, une question</h3>
+        <p>Le joueur choisit un thème à l'aveugle parmi deux et découvre le sous-thème. Il répond en direct pour 3 points, ou avec quatre propositions pour 1 point. Un autre joueur tient le téléphone et juge.</p>
+      </li>
+      <li class="etape">
+        <h3>Puis vient l'enchère</h3>
+        <p>Cinq thèmes et leurs sous-thèmes s'affichent, les questions restent cachées. Chacun annonce de 1 à 5 bonnes réponses, ou passe. Passer est définitif.</p>
+      </li>
+      <li class="etape">
+        <h3>Le dernier en lice relève le défi</h3>
+        <p>Il répond aux cinq questions, sans propositions, et doit en réussir au moins autant qu'il en a annoncé.</p>
+      </li>
+      <li class="etape">
+        <h3>Tout se joue à deux</h3>
+        <p>Défi tenu : il marque sa mise, et le deuxième enchérisseur perd la sienne. Défi raté : c'est l'inverse. Les autres ne bougent pas.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="enveloppe bloc" aria-labelledby="titre-reglages">
+    <div class="bloc__tete">
+      <p class="surtitre">Pour toutes les tables</p>
+      <h2 class="titre-section" id="titre-reglages">Chaque soirée trouve son rythme.</h2>
+    </div>
+    <ul class="reglages">
+      <li class="reglage"><b>En manches ou en points</b><span>Un nombre de manches fixé d'avance, pour savoir quand on aura fini, ou un score à atteindre.</span></li>
+      <li class="reglage"><b>Cinq niveaux</b><span>Facile, moyen, difficile, et deux niveaux mixtes. Pour toute la table, ou joueur par joueur.</span></li>
+      <li class="reglage"><b>Un chrono, si l'on veut</b><span>30, 45 ou 60 secondes pour répondre, de quoi ajouter un peu de pression.</span></li>
+      <li class="reglage"><b>Un départage aux enchères</b><span>En cas d'égalité, une enchère finale entre les ex æquo désigne le vainqueur.</span></li>
+      <li class="reglage"><b>Un jeu qui pardonne</b><span>Un doigt qui dérape, un juge qui se trompe de bouton : la flèche retour défait le dernier geste.</span></li>
+      <li class="reglage"><b>Scores négatifs, ou pas</b><span>Un défi raté peut faire passer sous zéro, ou bien les scores s'arrêtent à zéro. C'est la table qui choisit.</span></li>
+    </ul>
+  </section>
+
+  <section class="enveloppe bloc" aria-labelledby="titre-themes">
+    <div class="bloc__tete">
+      <p class="surtitre">Le contenu</p>
+      <h2 class="titre-section" id="titre-themes">7 200 questions, quinze thèmes.</h2>
+      <p>Chaque thème compte 160 questions par niveau de difficulté, rangées par sous-thème : on sait de quoi on parlera avant d'annoncer, jamais sur quoi on tombera.</p>
+    </div>
+    <ul class="themes">
+      <li class="theme theme--essai">Cinéma &amp; Séries <small>essai</small></li>
+      <li class="theme theme--essai">Géographie <small>essai</small></li>
+      <li class="theme theme--essai">Insolite &amp; Culture G <small>essai</small></li>
+      <li class="theme theme--essai">Musique <small>essai</small></li>
+      <li class="theme theme--essai">Sport <small>essai</small></li>
+      <li class="theme">Animaux</li>
+      <li class="theme">Art &amp; Monuments</li>
+      <li class="theme">Célébrités &amp; People</li>
+      <li class="theme">Cuisine &amp; Gastronomie</li>
+      <li class="theme">Histoire</li>
+      <li class="theme">Jeux vidéo &amp; Geek</li>
+      <li class="theme">Littérature &amp; BD</li>
+      <li class="theme">Mythologie &amp; Croyances</li>
+      <li class="theme">Sciences &amp; Nature</li>
+      <li class="theme">Technologie &amp; Web</li>
+    </ul>
+    <p class="legende-essai">Les cinq thèmes marqués « essai » se jouent gratuitement.</p>
+  </section>
+
+  <section class="enveloppe bloc" aria-labelledby="titre-formules">
+    <div class="bloc__tete">
+      <p class="surtitre">Essai et achat</p>
+      <h2 class="titre-section" id="titre-formules">On essaie, puis on décide.</h2>
+    </div>
+    <div class="formules">
+      <article class="formule">
+        <h3>Essai gratuit</h3>
+        <p class="formule__prix">Gratuit, sans limite de temps</p>
+        <ul>
+          <li>300 questions, dans 5 thèmes</li>
+          <li>Tous les modes de jeu</li>
+          <li>Un bandeau publicitaire en bas de l'écran</li>
+        </ul>
+      </article>
+      <article class="formule formule--complete">
+        <h3>Version complète</h3>
+        <p class="formule__prix">Un seul achat, au prix affiché sur Google Play</p>
+        <ul>
+          <li>Les 7 200 questions et les 15 thèmes</li>
+          <li>160 questions par niveau de difficulté, sur chaque thème</li>
+          <li>Plus aucune publicité</li>
+          <li>Pas d'abonnement : l'achat se retrouve sur vos autres appareils, avec le même compte Google</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="enveloppe bloc" aria-labelledby="titre-faq">
+    <div class="bloc__tete">
+      <p class="surtitre">Questions fréquentes</p>
+      <h2 class="titre-section" id="titre-faq">Avant d'annoncer.</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Faut-il un téléphone par joueur ?</summary>
+        <div><p>Non. Un seul, qui circule : celui qui juge tient le téléphone, celui qui répond n'y touche pas.</p></div>
+      </details>
+      <details>
+        <summary>Faut-il une connexion Internet ?</summary>
+        <div><p>Pas pour jouer : tout le jeu fonctionne hors ligne. Une connexion sert seulement à acheter la version complète et, dans la version d'essai, à afficher le bandeau publicitaire.</p></div>
+      </details>
+      <details>
+        <summary>À partir de quel âge ?</summary>
+        <div><p>Les questions s'adressent aux adolescents et aux adultes. La classification d'âge officielle figurera sur la fiche Google Play du jeu.</p></div>
+      </details>
+      <details>
+        <summary>J'ai changé de téléphone. Dois-je racheter le jeu ?</summary>
+        <div><p>Non. L'achat est lié à votre compte Google Play : sur le nouvel appareil, ouvrez la boutique du jeu et touchez « J'ai déjà acheté ».</p></div>
+      </details>
+      <details>
+        <summary>Mes parties sont-elles envoyées quelque part ?</summary>
+        <div><p>Non. Joueurs, scores et statistiques restent sur votre téléphone, et il n'y a aucun compte à créer. Seule la version d'essai affiche de la publicité, fournie par Google AdMob : tout est détaillé dans la <a href="confidentialite.html">politique de confidentialité</a>.</p></div>
+      </details>
+      <details>
+        <summary>Une réponse me semble fausse. Comment le signaler ?</summary>
+        <div><p>Écrivez-nous à <a href="mailto:titimar.games@gmail.com">titimar.games@gmail.com</a> en citant la question et son thème : nous la corrigeons dans la mise à jour suivante.</p></div>
+      </details>
+    </div>
+    <p class="liens-jeu">
+      <a href="confidentialite.html">Politique de confidentialité de Capacap</a>
+      <a href="../conditions.html">Conditions générales</a>
+      <a href="../mentions-legales.html">Mentions légales</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="enveloppe pied__in">
+    <div class="pied__marque">
+      <a class="marque" href="../" aria-label="TitiMar Games, accueil">
+        <img class="marque__renard" src="../assets/img/renard-400.webp" alt="" width="364" height="400" loading="lazy">
+        <span class="marque__mot" aria-hidden="true"></span>
+      </a>
+      <p>Jeux de société et de soirée pour smartphone.</p>
+    </div>
+    <nav aria-labelledby="pied-jeux">
+      <h2 id="pied-jeux">Les jeux</h2>
+      <ul>
+        <li><a href="../kikoukoi/">Kikoukoi</a></li>
+        <li><a href="./">Capacap</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="pied-infos">
+      <h2 id="pied-infos">Informations</h2>
+      <ul>
+        <li><a href="../mentions-legales.html">Mentions légales</a></li>
+        <li><a href="../conditions.html">Conditions générales d'utilisation et de vente</a></li>
+        <li><a href="../kikoukoi/confidentialite.html">Confidentialité de Kikoukoi</a></li>
+        <li><a href="confidentialite.html">Confidentialité de Capacap</a></li>
+        <li><a href="../#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="pied__fin">
+      <span>© 2026 TitiMar Games</span>
+      <span>Ce site ne dépose aucun cookie et ne mesure pas votre visite.</span>
+      <span>Android et Google Play sont des marques de Google LLC.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
