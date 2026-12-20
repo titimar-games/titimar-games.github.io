@@ -31,6 +31,11 @@ donc sur une branche, et `main` n'avance que sur un site relu.
   jour », et `sitemap.xml` la sienne.
 - **`404.html` prend des chemins absolus** : GitHub Pages le sert à n'importe
   quelle profondeur.
+- **La balise `google-site-verification` de l'accueil ne part jamais.** Elle
+  prouve à Google Search Console que le site est au studio, et la Play Console
+  s'appuie sur cette preuve pour le site du compte développeur. Google la
+  relit de temps en temps : retirée, la propriété se perd. Ce n'est pas un
+  secret, elle est faite pour être publique.
 
 Les jeux vivent dans `titimar-games/Kikoukoi` et `titimar-games/Capacap`. La
 marche à suivre jusqu'au Play Store est dans `PUBLIER.md` du premier.
