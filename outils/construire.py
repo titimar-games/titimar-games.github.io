@@ -196,6 +196,16 @@ def magasin(jeu, classe=""):
     return f'<div class="magasins {classe}">{b}</div>'
 
 
+def gestes_accueil():
+    """Le premier geste de l'accueil : installer un jeu sorti ; d'ici là, jouer une carte."""
+    jouer = f'Jouer une carte maintenant {icone("bas")}'
+    sortis = [j for j in JEUX if sorti(j)]
+    if not sortis:
+        return f'<p class="accueil__act"><a class="bouton" href="#kikoukoi">{jouer}</a></p>'
+    b = "".join(f'<a class="bouton" href="{adresse_play(j)}">Installer {JEUX[j]["nom"]}</a>' for j in sortis)
+    return f'<p class="accueil__act accueil__act--sorti">{b}<a class="lien" href="#kikoukoi">{jouer}</a></p>'
+
+
 def viser(jeu):
     """Sur un ordinateur, un code mène le téléphone droit à la fiche du jeu."""
     if not sorti(jeu):
@@ -435,7 +445,7 @@ def fragment(nom, **ctx):
     return rendre(texte, {**CONTEXTE, **ctx})
 
 
-CONTEXTE = dict(viser=viser, ecrire=ecrire, halo=halo, vitrine=vitrine, rayon_capacap=rayon_capacap, palettes=palettes, barre=barre, pions_table=pions_table, image=image, ecran=ecran, icone=icone, pion=pion, mot=mot, magasin=magasin,
+CONTEXTE = dict(gestes_accueil=gestes_accueil, viser=viser, ecrire=ecrire, halo=halo, vitrine=vitrine, rayon_capacap=rayon_capacap, palettes=palettes, barre=barre, pions_table=pions_table, image=image, ecran=ecran, icone=icone, pion=pion, mot=mot, magasin=magasin,
                 sorti=sorti, prevenir=prevenir, telephone=telephone, courriel=courriel,
                 bloc_mediateur=bloc_mediateur, tva=tva, donnees=donnees, fragment=fragment, date_fr=date_fr,
                 adresse_play=adresse_play, SITE=SITE, JEUX=JEUX, E=E, typo=typo)

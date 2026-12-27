@@ -18,7 +18,7 @@ scripts: commun accueil
         <li>{{ icone('coche') }}Sans connexion</li>
         <li>{{ icone('coche') }}Sans compte</li>
       </ul>
-      <p class="accueil__act"><a class="bouton" href="#kikoukoi">Jouer une carte maintenant {{ icone('bas') }}</a></p>
+      {{ gestes_accueil() }}
     </div>
     <div class="affiches">
       <div class="aff aff--k">

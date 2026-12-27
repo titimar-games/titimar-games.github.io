@@ -1,7 +1,7 @@
-import { monter as tour } from './cap-ou-pas-cap.js?v=8f2e7752';
-import { monter as enchere } from './enchere.js?v=8f2e7752';
-import { monter as palettes } from './palettes.js?v=8f2e7752';
-import { calme } from './outils.js?v=8f2e7752';
+import { monter as tour } from './cap-ou-pas-cap.js?v=48a5f987';
+import { monter as enchere } from './enchere.js?v=48a5f987';
+import { monter as palettes } from './palettes.js?v=48a5f987';
+import { calme } from './outils.js?v=48a5f987';
 
 tour(document.querySelector('[data-demo="capacap"]'));
 enchere(document.querySelector('[data-demo="enchere"]'));

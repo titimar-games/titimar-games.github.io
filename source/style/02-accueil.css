@@ -63,6 +63,8 @@
   .accueil .chapo { font-size: 18px; }
   .accueil__faits { gap: 4px 18px; margin-top: 16px; font-size: 16px; }
   .accueil__act { margin-top: 20px; }
+  .accueil__act--sorti { gap: 6px 10px; }
+  .accueil__act--sorti .bouton { flex: 1 1 0; padding-inline: 1em; white-space: nowrap; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .un__tel { animation: vibre 1.1s 1.2s both; }

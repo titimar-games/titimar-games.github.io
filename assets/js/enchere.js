@@ -5,8 +5,8 @@
 // - le challenger gagne ou perd son annonce, le dauphin l'inverse de la sienne ;
 // - les autres parient : un point de plus, ou de moins ;
 // - on s'arrête dès que le résultat est acquis.
-import jeu from './donnees-capacap.js?v=8f2e7752';
-import { calme, confettis, fr, h, hasard, juger, melanger, partager, points, poser, regarder, souris } from './outils.js?v=8f2e7752';
+import jeu from './donnees-capacap.js?v=48a5f987';
+import { calme, confettis, fr, h, hasard, juger, melanger, partager, points, poser, regarder, souris } from './outils.js?v=48a5f987';
 
 const VOUS = { id: 'vous', nom: 'Vous', c: '#e9a93c' };
 const TABLE = [

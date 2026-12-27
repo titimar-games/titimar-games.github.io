@@ -7,7 +7,7 @@ if (barre) {
   const visibles = new Set();
   const veilleur = new IntersectionObserver((entrees) => {
     for (const e of entrees) { if (e.isIntersecting) visibles.add(e.target); else visibles.delete(e.target); }
-    barre.classList.toggle('sortie', !visibles.size && scrollY > 200);
+    barre.classList.toggle('sortie', !visibles.size);
   });
   document.querySelectorAll('.magasins').forEach((m) => veilleur.observe(m));
 }

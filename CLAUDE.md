@@ -41,8 +41,9 @@ impose sur chaque page, les adresses promises, la balise de Google.
 3. pousser sur `main`.
 
 Tous les boutons du site s'allument d'un coup : le badge « Disponible sur
-Google Play » remplace « Bientôt », la barre « Installer » apparaît sur
-téléphone, et `/<jeu>/installer/` envoie droit au Play Store.
+Google Play » remplace « Bientôt », le premier bouton de l'accueil devient
+« Installer Kikoukoi », la barre « Installer » apparaît sur téléphone, et
+`/<jeu>/installer/` envoie droit au Play Store.
 
 **La vérification refuse un jeu en vente tant qu'il reste quelque chose à
 remplir.** Aujourd'hui : le téléphone professionnel et le médiateur de la
