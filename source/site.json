@@ -1,0 +1,41 @@
+{
+  "_lire": "Les faits du site, en un seul endroit. Après une modification : python3 outils/construire.py. Un jeu qui sort : passer son « play » de « bientot » à « disponible », et tous les boutons du site s'allument.",
+  "adresse": "https://titimar-games.github.io",
+  "mise_a_jour": "2026-12-27",
+  "courriel": "titimar.games@gmail.com",
+  "editeur": {
+    "nom": "Thibaut Siniecki",
+    "statut": "EI",
+    "enseigne": "TitiMar Games",
+    "rue": "5 rue Général Koenig",
+    "ville": "66620 Brouilla",
+    "pays": "France",
+    "siren": "895 004 406",
+    "siret": "895 004 406 00024",
+    "registre": "Registre national des entreprises (RNE)",
+    "ape": "58.21Z, édition de jeux électroniques",
+    "telephone": "",
+    "tva_intracommunautaire": ""
+  },
+  "mediateur": { "nom": "", "adresse": "", "site": "" },
+  "jeux": {
+    "kikoukoi": {
+      "nom": "Kikoukoi",
+      "paquet": "com.thibaut.kikoukoi",
+      "play": "bientot",
+      "appstore": "absent",
+      "appstore_adresse": "",
+      "prix": "4,99",
+      "accroche": "Devinez avant tout le monde."
+    },
+    "capacap": {
+      "nom": "Capacap",
+      "paquet": "com.thibaut.capacap",
+      "play": "bientot",
+      "appstore": "absent",
+      "appstore_adresse": "",
+      "prix": "4,99",
+      "accroche": "Cap ou pas cap ?"
+    }
+  }
+}

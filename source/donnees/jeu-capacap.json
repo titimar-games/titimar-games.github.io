@@ -1,0 +1,1010 @@
+{
+ "themes": [
+  {
+   "id": "cinema",
+   "nom": "Cinéma & Séries",
+   "c": "#e24c5b",
+   "libre": true
+  },
+  {
+   "id": "geographie",
+   "nom": "Géographie",
+   "c": "#2e9be0",
+   "libre": true
+  },
+  {
+   "id": "insolite",
+   "nom": "Insolite & Culture G",
+   "c": "#e0c93c",
+   "libre": true
+  },
+  {
+   "id": "musique",
+   "nom": "Musique",
+   "c": "#a85be0",
+   "libre": true
+  },
+  {
+   "id": "sport",
+   "nom": "Sport",
+   "c": "#34c759",
+   "libre": true
+  },
+  {
+   "id": "animaux",
+   "nom": "Animaux",
+   "c": "#7fbf3c",
+   "libre": false
+  },
+  {
+   "id": "art",
+   "nom": "Art & Monuments",
+   "c": "#e0a93c",
+   "libre": false
+  },
+  {
+   "id": "people",
+   "nom": "Célébrités & People",
+   "c": "#e05ba8",
+   "libre": false
+  },
+  {
+   "id": "cuisine",
+   "nom": "Cuisine & Gastronomie",
+   "c": "#c64f7a",
+   "libre": false
+  },
+  {
+   "id": "histoire",
+   "nom": "Histoire",
+   "c": "#b07a3c",
+   "libre": false
+  },
+  {
+   "id": "jeuxvideo",
+   "nom": "Jeux vidéo & Geek",
+   "c": "#5b6ce0",
+   "libre": false
+  },
+  {
+   "id": "litterature",
+   "nom": "Littérature & BD",
+   "c": "#d9713c",
+   "libre": false
+  },
+  {
+   "id": "mythologie",
+   "nom": "Mythologie & Croyances",
+   "c": "#8c7ae0",
+   "libre": false
+  },
+  {
+   "id": "sciences",
+   "nom": "Sciences & Nature",
+   "c": "#17bfa6",
+   "libre": false
+  },
+  {
+   "id": "techno",
+   "nom": "Technologie & Web",
+   "c": "#3cc8e0",
+   "libre": false
+  }
+ ],
+ "questions": [
+  {
+   "t": "cinema",
+   "s": "Le cinéma muet",
+   "d": 1,
+   "q": "Qu'est-ce qui remplaçait les dialogues dans un film muet ?",
+   "r": "Des cartons",
+   "a": [
+    "Les intertitres",
+    "carton",
+    "des panneaux",
+    "des textes",
+    "du texte",
+    "intertitre"
+   ],
+   "c": [
+    "Des cartons",
+    "Des sous-titres",
+    "Un narrateur",
+    "Des bulles"
+   ],
+   "i": "Ces panneaux de texte étaient traduits et réimprimés pour chaque pays, ce qui rendait l'exportation d'un film extraordinairement simple."
+  },
+  {
+   "t": "cinema",
+   "s": "Le cinéma muet",
+   "d": 2,
+   "q": "Quel film français de 1902 montre une fusée plantée dans l'œil de la Lune ?",
+   "r": "Le Voyage dans la Lune",
+   "a": [],
+   "c": [
+    "Le Voyage dans la Lune",
+    "L'Arroseur arrosé",
+    "L'Arrivée d'un train",
+    "Le Cuirassé Potemkine"
+   ],
+   "i": "Son réalisateur, ancien magicien, faisait colorier les copies à la main image par image, dans un atelier employant surtout des femmes."
+  },
+  {
+   "t": "cinema",
+   "s": "Le cinéma muet",
+   "d": 3,
+   "q": "Quel acteur à lunettes rondes est resté suspendu aux aiguilles d'une horloge géante ?",
+   "r": "Harold Lloyd",
+   "a": [
+    "lloyd"
+   ],
+   "c": [
+    "Harold Lloyd",
+    "Buster Keaton",
+    "Charlie Chaplin",
+    "Douglas Fairbanks"
+   ],
+   "i": "Il avait perdu deux doigts dans l'explosion d'un accessoire et portait un gant prothétique, invisible à l'écran, pendant toutes ses cascades."
+  },
+  {
+   "t": "cinema",
+   "s": "Les effets spéciaux",
+   "d": 2,
+   "q": "Quelle technique filme un acteur couvert de capteurs pour animer un personnage ?",
+   "r": "La capture de mouvement",
+   "a": [
+    "La motion capture",
+    "mocap",
+    "motion capture"
+   ],
+   "c": [
+    "La capture de mouvement",
+    "Le stop-motion",
+    "Le morphing",
+    "Le rotoscopage"
+   ],
+   "i": "Les capteurs enregistrent la position du corps, tandis que des caméras fixées sur un casque relèvent séparément les expressions du visage."
+  },
+  {
+   "t": "cinema",
+   "s": "Les effets spéciaux",
+   "d": 2,
+   "q": "Quelle technique anime des figurines en les déplaçant image par image ?",
+   "r": "Le stop-motion",
+   "a": [
+    "L'animation image par image",
+    "image par image",
+    "stop motion"
+   ],
+   "c": [
+    "Le stop-motion",
+    "Le dessin animé",
+    "La rotoscopie",
+    "Le morphing"
+   ],
+   "i": "Il faut vingt-quatre photographies pour une seconde de film, ce qui représente parfois plusieurs jours de travail pour quelques secondes à l'écran."
+  },
+  {
+   "t": "cinema",
+   "s": "Les tournages et les coulisses",
+   "d": 1,
+   "q": "Comment appelle-t-on le petit tableau claqué devant la caméra au début de chaque prise ?",
+   "r": "Le clap",
+   "a": [
+    "clapet",
+    "claquette"
+   ],
+   "c": [
+    "Le clap",
+    "Le storyboard",
+    "Le chariot",
+    "Le rush"
+   ],
+   "i": "Il sert à synchroniser l'image et le son, le claquement fournissant un repère commun sur les deux enregistrements."
+  },
+  {
+   "t": "cinema",
+   "s": "Les tournages et les coulisses",
+   "d": 2,
+   "q": "Comment appelle-t-on la personne qui tient la perche du micro au-dessus des comédiens ?",
+   "r": "Le perchiste",
+   "a": [
+    "perchman"
+   ],
+   "c": [
+    "Le perchiste",
+    "Le cadreur",
+    "Le scripte",
+    "Le machiniste"
+   ],
+   "i": "Son travail consiste à rester au plus près des acteurs sans jamais entrer dans le champ de la caméra."
+  },
+  {
+   "t": "cinema",
+   "s": "Les tournages et les coulisses",
+   "d": 3,
+   "q": "Comment appelle-t-on le dessin détaillé, plan par plan, préparé avant le tournage ?",
+   "r": "Le storyboard",
+   "a": [
+    "scenarimage",
+    "story board"
+   ],
+   "c": [
+    "Le storyboard",
+    "Le synopsis",
+    "Le découpage sonore",
+    "Le plan de travail"
+   ],
+   "i": "Certains réalisateurs le poussent si loin que le film entier existe en dessins avant qu'une seule image ne soit filmée."
+  },
+  {
+   "t": "geographie",
+   "s": "Les drapeaux",
+   "d": 2,
+   "q": "Combien d'étoiles compte le drapeau européen ?",
+   "r": "12",
+   "a": [
+    "douze"
+   ],
+   "c": [
+    "12",
+    "15",
+    "27",
+    "9"
+   ],
+   "i": "Le nombre ne correspond à aucun effectif d'États membres : il a été retenu comme symbole de perfection et n'a jamais changé depuis 1955."
+  },
+  {
+   "t": "geographie",
+   "s": "Les montagnes",
+   "d": 2,
+   "q": "Quel est le plus haut sommet des Alpes ?",
+   "r": "Le mont Blanc",
+   "a": [],
+   "c": [
+    "Le mont Blanc",
+    "Le Cervin",
+    "Le mont Rose",
+    "La Jungfrau"
+   ],
+   "i": "Son altitude varie de plusieurs mètres d'une année à l'autre selon l'épaisseur de la calotte de glace qui coiffe son sommet."
+  },
+  {
+   "t": "geographie",
+   "s": "Les déserts",
+   "d": 3,
+   "q": "Quel désert couvre la plus grande surface de la planète ?",
+   "r": "L'Antarctique",
+   "a": [],
+   "c": [
+    "L'Antarctique",
+    "Le Sahara",
+    "L'Arctique",
+    "Le Gobi"
+   ],
+   "i": "Il reçoit moins de précipitations que le Sahara, ce qui en fait techniquement un désert, et de très loin le plus vaste du monde."
+  },
+  {
+   "t": "geographie",
+   "s": "Les îles du monde",
+   "d": 2,
+   "q": "Quelle grande île se trouve au large du Mozambique ?",
+   "r": "Madagascar",
+   "a": [],
+   "c": [
+    "Madagascar",
+    "Les Seychelles",
+    "Zanzibar",
+    "Les Comores"
+   ],
+   "i": "Séparée du continent depuis plus de quatre-vingts millions d'années, elle abrite une faune dont la majorité n'existe nulle part ailleurs."
+  },
+  {
+   "t": "geographie",
+   "s": "Les langues du monde",
+   "d": 1,
+   "q": "Quelle langue est parlée en Autriche ?",
+   "r": "L'allemand",
+   "a": [
+    "allemagne"
+   ],
+   "c": [
+    "L'allemand",
+    "L'autrichien",
+    "Le hongrois",
+    "Le tchèque"
+   ],
+   "i": "Le pays emploie sa propre variante, avec un vocabulaire officiellement distinct pour certains aliments, reconnu par l'Union européenne."
+  },
+  {
+   "t": "geographie",
+   "s": "Les langues du monde",
+   "d": 3,
+   "q": "Quelle langue européenne n'est apparentée à aucune autre langue connue ?",
+   "r": "Le basque",
+   "a": [
+    "euskara"
+   ],
+   "c": [
+    "Le basque",
+    "Le breton",
+    "Le finnois",
+    "Le hongrois"
+   ],
+   "i": "Parlé de part et d'autre des Pyrénées, il n'a aucun lien démontré avec les langues indo-européennes qui l'entourent."
+  },
+  {
+   "t": "geographie",
+   "s": "Les monnaies",
+   "d": 1,
+   "q": "Quelle est la monnaie du Japon ?",
+   "r": "Le yen",
+   "a": [],
+   "c": [
+    "Le yen",
+    "Le won",
+    "Le yuan",
+    "Le baht"
+   ],
+   "i": "Le mot signifie rond en japonais, en référence à la forme des pièces introduites lors de la réforme monétaire de 1871."
+  },
+  {
+   "t": "geographie",
+   "s": "Les grandes villes du monde",
+   "d": 2,
+   "q": "Quelle ville turque est à cheval sur deux continents ?",
+   "r": "Istanbul",
+   "a": [],
+   "c": [
+    "Istanbul",
+    "Ankara",
+    "Izmir",
+    "Antalya"
+   ],
+   "i": "Le détroit du Bosphore la coupe en deux, et trois ponts ainsi qu'un tunnel ferroviaire relient sa partie européenne à sa partie asiatique."
+  },
+  {
+   "t": "geographie",
+   "s": "Les climats",
+   "d": 1,
+   "q": "Comment appelle-t-on la saison des pluies en Asie du Sud ?",
+   "r": "La mousson",
+   "a": [
+    "moussons"
+   ],
+   "c": [
+    "La mousson",
+    "L'alizé",
+    "Le typhon",
+    "La sécheresse"
+   ],
+   "i": "Elle résulte d'un renversement des vents entre l'été et l'hiver, et ses pluies conditionnent les récoltes de plus d'un milliard de personnes."
+  },
+  {
+   "t": "geographie",
+   "s": "Les climats",
+   "d": 3,
+   "q": "Comment appelle-t-on l'immense forêt de conifères du nord de la Russie et du Canada ?",
+   "r": "La taïga",
+   "a": [],
+   "c": [
+    "La taïga",
+    "La toundra",
+    "La jungle",
+    "La garrigue"
+   ],
+   "i": "C'est la plus vaste forêt du monde, plus étendue que l'Amazonie, et elle stocke d'immenses quantités de carbone dans ses sols."
+  },
+  {
+   "t": "geographie",
+   "s": "Les monuments du monde",
+   "d": 2,
+   "q": "Quelle cité antique creusée dans la roche rose se visite en Jordanie ?",
+   "r": "Petra",
+   "a": [],
+   "c": [
+    "Petra",
+    "Palmyre",
+    "Baalbek",
+    "Persépolis"
+   ],
+   "i": "Elle est restée inconnue des Européens jusqu'en 1812, quand un explorateur suisse s'y est fait conduire déguisé."
+  },
+  {
+   "t": "insolite",
+   "s": "Les expressions françaises",
+   "d": 1,
+   "q": "Que signifie l'expression casser sa pipe ?",
+   "r": "Mourir",
+   "a": [
+    "Décéder",
+    "deceder",
+    "etre mort",
+    "mort"
+   ],
+   "c": [
+    "Mourir",
+    "Se fâcher",
+    "Abandonner",
+    "Se blesser"
+   ],
+   "i": "Elle viendrait des chirurgiens militaires qui faisaient mordre une pipe en terre aux blessés opérés sans la moindre anesthésie."
+  },
+  {
+   "t": "insolite",
+   "s": "Les mots et leur origine",
+   "d": 1,
+   "q": "De quelle langue vient le mot chocolat ?",
+   "r": "Une langue aztèque",
+   "a": [
+    "Le nahuatl",
+    "azteque",
+    "aztèques",
+    "nahuatl"
+   ],
+   "c": [
+    "Une langue aztèque",
+    "L'espagnol",
+    "Le portugais",
+    "Le maya"
+   ],
+   "i": "La boisson d'origine était amère et épicée, réservée aux nobles, et les fèves servaient parfois de monnaie d'échange."
+  },
+  {
+   "t": "insolite",
+   "s": "Les mots et leur origine",
+   "d": 2,
+   "q": "De quelle langue vient le mot anorak ?",
+   "r": "L'inuit",
+   "a": [
+    "L'inuktitut",
+    "inuits",
+    "inuktitut"
+   ],
+   "c": [
+    "L'inuit",
+    "Le norvégien",
+    "Le finnois",
+    "Le russe"
+   ],
+   "i": "Il désigne le manteau à capuche des peuples de l'Arctique, entré en français par les récits d'explorateurs polaires."
+  },
+  {
+   "t": "insolite",
+   "s": "Les mots et leur origine",
+   "d": 3,
+   "q": "De quelle langue vient le mot vasistas ?",
+   "r": "L'allemand",
+   "a": [
+    "allemagne"
+   ],
+   "c": [
+    "L'allemand",
+    "Le néerlandais",
+    "Le suisse",
+    "Le danois"
+   ],
+   "i": "Il vient d'une question allemande signifiant qu'est-ce que c'est, lancée par les visiteurs découvrant ces petites ouvertures percées dans les portes."
+  },
+  {
+   "t": "insolite",
+   "s": "Les nombres",
+   "d": 3,
+   "q": "Quelle suite célèbre commence par un, un, deux, trois, cinq, huit ?",
+   "r": "La suite de Fibonacci",
+   "a": [
+    "fibonacci"
+   ],
+   "c": [
+    "La suite de Fibonacci",
+    "La suite de Syracuse",
+    "La suite arithmétique",
+    "Le triangle de Pascal"
+   ],
+   "i": "Chaque terme est la somme des deux précédents, et elle décrit la disposition des graines de tournesol comme celle des écailles de pomme de pin."
+  },
+  {
+   "t": "insolite",
+   "s": "Les concours insolites",
+   "d": 1,
+   "q": "Quel aliment dévale une colline anglaise poursuivi par des concurrents ?",
+   "r": "Un fromage",
+   "a": [
+    "fromage",
+    "meule de fromage"
+   ],
+   "c": [
+    "Un fromage",
+    "Un melon",
+    "Un tonneau",
+    "Une citrouille"
+   ],
+   "i": "La meule atteint plus de cent kilomètres par heure, et le vainqueur est celui qui arrive en bas le premier, souvent en roulant lui aussi."
+  },
+  {
+   "t": "insolite",
+   "s": "Les concours insolites",
+   "d": 3,
+   "q": "Dans quel élément se déroule le championnat du monde de football le plus salissant, disputé en Finlande ?",
+   "r": "La boue",
+   "a": [
+    "gadoue"
+   ],
+   "c": [
+    "La boue",
+    "La neige",
+    "Le sable",
+    "L'eau"
+   ],
+   "i": "Les joueurs perdent régulièrement leurs chaussures, aspirées par le sol : beaucoup finissent le match pieds nus."
+  },
+  {
+   "t": "insolite",
+   "s": "Les jeux d'enfants",
+   "d": 1,
+   "q": "Quel jeu de cour d'école consiste à sauter à cloche-pied sur des cases dessinées à la craie ?",
+   "r": "La marelle",
+   "a": [],
+   "c": [
+    "La marelle",
+    "Le cache-cache",
+    "L'élastique",
+    "La corde à sauter"
+   ],
+   "i": "Le tracé, du départ jusqu'au ciel, rappellerait un parcours symbolique hérité de jeux antiques."
+  },
+  {
+   "t": "insolite",
+   "s": "Les jeux d'enfants",
+   "d": 3,
+   "q": "Quel jouet tourne longuement sur sa pointe une fois lancé ?",
+   "r": "La toupie",
+   "a": [],
+   "c": [
+    "La toupie",
+    "Le yoyo",
+    "Le diabolo",
+    "Le hochet"
+   ],
+   "i": "Des exemplaires en terre cuite ont été retrouvés dans des tombes égyptiennes vieilles de plus de trois mille ans."
+  },
+  {
+   "t": "insolite",
+   "s": "Les constructions du quotidien",
+   "d": 1,
+   "q": "Quelle tour lumineuse guide les bateaux la nuit le long des côtes ?",
+   "r": "Le phare",
+   "a": [],
+   "c": [
+    "Le phare",
+    "Le sémaphore",
+    "La balise",
+    "La vigie"
+   ],
+   "i": "Chaque phare possède un rythme d'éclats unique, ce qui permet aux marins de l'identifier sans aucun instrument."
+  },
+  {
+   "t": "insolite",
+   "s": "Les constructions du quotidien",
+   "d": 2,
+   "q": "Quel ouvrage permet à un bateau de franchir une différence de niveau sur un canal ?",
+   "r": "L'écluse",
+   "a": [],
+   "c": [
+    "L'écluse",
+    "Le viaduc",
+    "Le barrage",
+    "Le déversoir"
+   ],
+   "i": "Le principe consiste simplement à enfermer le bateau dans un sas et à faire monter ou descendre l'eau autour de lui."
+  },
+  {
+   "t": "insolite",
+   "s": "Les bruits et les silences",
+   "d": 2,
+   "q": "Quel mot désigne le bruit aigu d'un pneu ou d'une craie qui dérape ?",
+   "r": "Le crissement",
+   "a": [
+    "crisser"
+   ],
+   "c": [
+    "Le crissement",
+    "Le grondement",
+    "Le cliquetis",
+    "Le bourdonnement"
+   ],
+   "i": "Le phénomène vient de vibrations très rapides provoquées par une adhérence irrégulière entre deux surfaces."
+  },
+  {
+   "t": "musique",
+   "s": "Les instruments de musique",
+   "d": 2,
+   "q": "Quel grand instrument à cordes pincées compte sept pédales ?",
+   "r": "La harpe",
+   "a": [],
+   "c": [
+    "La harpe",
+    "La cithare",
+    "Le luth",
+    "La lyre"
+   ],
+   "i": "Chaque pédale modifie la hauteur de toutes les cordes d'une même note, ce qui permet de changer de tonalité en plein morceau."
+  },
+  {
+   "t": "musique",
+   "s": "Les instruments de musique",
+   "d": 3,
+   "q": "Quel instrument électronique se joue sans jamais le toucher ?",
+   "r": "Le thérémine",
+   "a": [],
+   "c": [
+    "Le thérémine",
+    "Le synthétiseur",
+    "L'ondes Martenot",
+    "Le mellotron"
+   ],
+   "i": "Inventé en 1920 par un physicien russe, il se joue en approchant les mains de deux antennes, sans le moindre contact physique."
+  },
+  {
+   "t": "musique",
+   "s": "Les instruments de musique",
+   "d": 3,
+   "q": "Quel instrument australien est fabriqué dans un tronc creusé par les termites ?",
+   "r": "Le didgeridoo",
+   "a": [],
+   "c": [
+    "Le didgeridoo",
+    "Le bullroarer",
+    "La flûte de Pan",
+    "Le berimbau"
+   ],
+   "i": "Les joueurs soufflent par la bouche tout en inspirant par le nez, une technique qui permet de tenir une note pendant plusieurs minutes."
+  },
+  {
+   "t": "musique",
+   "s": "Le vocabulaire de la musique",
+   "d": 1,
+   "q": "Quel signe abaisse une note d'un demi-ton ?",
+   "r": "Le bémol",
+   "a": [],
+   "c": [
+    "Le bémol",
+    "Le dièse",
+    "Le bécarre",
+    "La clé"
+   ],
+   "i": "Le dièse fait l'inverse en la montant d'un demi-ton, et le bécarre annule les deux en rendant la note à sa hauteur d'origine."
+  },
+  {
+   "t": "musique",
+   "s": "Le vocabulaire de la musique",
+   "d": 2,
+   "q": "Combien de lignes compte une portée musicale ?",
+   "r": "5",
+   "a": [
+    "cinq"
+   ],
+   "c": [
+    "5",
+    "3",
+    "4",
+    "7"
+   ],
+   "i": "Les notes se placent sur les lignes ou entre elles, et des lignes supplémentaires sont ajoutées au-dessus ou en dessous si nécessaire."
+  },
+  {
+   "t": "musique",
+   "s": "Le vocabulaire de la musique",
+   "d": 1,
+   "q": "Sur quelle note tout un orchestre s'accorde-t-il avant un concert ?",
+   "r": "Le la",
+   "a": [],
+   "c": [
+    "Le la",
+    "Le do",
+    "Le sol",
+    "Le ré"
+   ],
+   "i": "Sa fréquence exacte a été fixée internationalement à quatre cent quarante hertz en 1939, après des décennies de variations selon les pays."
+  },
+  {
+   "t": "musique",
+   "s": "Le vocabulaire de la musique",
+   "d": 3,
+   "q": "Comment appelle-t-on l'intervalle séparant une note de la même note plus haute ?",
+   "r": "L'octave",
+   "a": [],
+   "c": [
+    "L'octave",
+    "La quinte",
+    "La tierce",
+    "Le ton"
+   ],
+   "i": "Les deux notes portent le même nom parce que la fréquence de la plus haute est exactement le double de celle de la plus basse."
+  },
+  {
+   "t": "musique",
+   "s": "L'opéra",
+   "d": 1,
+   "q": "Quel opéra de Bizet raconte l'histoire d'une cigarière andalouse ?",
+   "r": "Carmen",
+   "a": [],
+   "c": [
+    "Carmen",
+    "La Traviata",
+    "Tosca",
+    "Manon"
+   ],
+   "i": "L'œuvre a été un échec à sa création en 1875, et son compositeur est mort trois mois plus tard sans connaître son triomphe mondial."
+  },
+  {
+   "t": "musique",
+   "s": "L'opéra",
+   "d": 2,
+   "q": "Quel opéra de Puccini se déroule au Japon autour d'un officier américain ?",
+   "r": "Madame Butterfly",
+   "a": [
+    "Madama Butterfly",
+    "butterfly"
+   ],
+   "c": [
+    "Madame Butterfly",
+    "Turandot",
+    "La Bohème",
+    "Tosca"
+   ],
+   "i": "Sifflée à sa création en 1904, l'œuvre a été profondément remaniée par son compositeur avant de devenir l'une des plus jouées au monde."
+  },
+  {
+   "t": "musique",
+   "s": "L'opéra",
+   "d": 3,
+   "q": "Quel opéra de Mozart met en scène un séducteur puni par une statue ?",
+   "r": "Don Giovanni",
+   "a": [],
+   "c": [
+    "Don Giovanni",
+    "Les Noces de Figaro",
+    "La Flûte enchantée",
+    "Cosi fan tutte"
+   ],
+   "i": "L'ouverture aurait été écrite la nuit précédant la première, et les musiciens l'ont déchiffrée à vue devant le public."
+  },
+  {
+   "t": "musique",
+   "s": "Le reggae",
+   "d": 2,
+   "q": "Quel style jamaïcain rapide a précédé le reggae dans les années 1960 ?",
+   "r": "Le ska",
+   "a": [],
+   "c": [
+    "Le ska",
+    "Le dub",
+    "Le rocksteady",
+    "Le calypso"
+   ],
+   "i": "Il accentue les temps faibles à contretemps, une caractéristique conservée par le reggae mais sur un tempo bien plus lent."
+  },
+  {
+   "t": "musique",
+   "s": "Les hymnes nationaux",
+   "d": 2,
+   "q": "Quel pays possède l'hymne comptant le plus grand nombre de strophes ?",
+   "r": "La Grèce",
+   "a": [],
+   "c": [
+    "La Grèce",
+    "L'Italie",
+    "La Pologne",
+    "La Hongrie"
+   ],
+   "i": "Le poème d'origine compte cent cinquante-huit strophes, dont seules les deux premières sont chantées lors des cérémonies officielles."
+  },
+  {
+   "t": "sport",
+   "s": "Les expressions du sport",
+   "d": 1,
+   "q": "Quelle expression signifie esquiver une question en la renvoyant ailleurs ?",
+   "r": "Botter en touche",
+   "a": [
+    "mettre en touche",
+    "renvoyer en touche"
+   ],
+   "c": [
+    "Botter en touche",
+    "Marquer contre son camp",
+    "Siffler la fin",
+    "Prendre un carton"
+   ],
+   "i": "Le geste consiste à envoyer le ballon hors du terrain pour gagner du temps, une manœuvre défensive devenue synonyme d'esquive dans le langage courant."
+  },
+  {
+   "t": "sport",
+   "s": "Les expressions du sport",
+   "d": 2,
+   "q": "De quel sport vient l'expression être dans les cordes ?",
+   "r": "La boxe",
+   "a": [
+    "boxe anglaise"
+   ],
+   "c": [
+    "La boxe",
+    "L'escalade",
+    "La voile",
+    "L'alpinisme"
+   ],
+   "i": "Le boxeur acculé aux cordes ne peut plus reculer, et l'expression s'emploie aujourd'hui pour toute personne prise au piège d'une situation."
+  },
+  {
+   "t": "sport",
+   "s": "Le judo",
+   "d": 1,
+   "q": "Dans quel pays le judo a-t-il été créé ?",
+   "r": "Le Japon",
+   "a": [
+    "japon"
+   ],
+   "c": [
+    "Le Japon",
+    "La Chine",
+    "La Corée",
+    "Le Viêt Nam"
+   ],
+   "i": "Il a été fondé en 1882 par Jigoro Kano, qui a retiré des anciennes techniques de combat tout ce qui pouvait blesser gravement le partenaire."
+  },
+  {
+   "t": "sport",
+   "s": "Le judo",
+   "d": 2,
+   "q": "Comment appelle-t-on le score maximal qui met fin au combat immédiatement ?",
+   "r": "Ippon",
+   "a": [],
+   "c": [
+    "Ippon",
+    "Waza-ari",
+    "Yuko",
+    "Shido"
+   ],
+   "i": "Il s'obtient en projetant l'adversaire sur le dos avec force et contrôle, ou en le maintenant immobilisé au sol pendant vingt secondes."
+  },
+  {
+   "t": "sport",
+   "s": "Le golf",
+   "d": 1,
+   "q": "Combien de trous compte un parcours de golf complet ?",
+   "r": "18",
+   "a": [
+    "dix huit",
+    "dix-huit"
+   ],
+   "c": [
+    "18",
+    "9",
+    "12",
+    "24"
+   ],
+   "i": "Le nombre s'est imposé à Saint Andrews, en Écosse : le parcours en comptait vingt-deux avant que quatre ne soient fusionnés en 1764."
+  },
+  {
+   "t": "sport",
+   "s": "Le golf",
+   "d": 2,
+   "q": "Comment appelle-t-on la fosse de sable placée en obstacle sur un parcours ?",
+   "r": "Un bunker",
+   "a": [
+    "bunkers"
+   ],
+   "c": [
+    "Un bunker",
+    "Un green",
+    "Un fairway",
+    "Un rough"
+   ],
+   "i": "Les premiers étaient de simples creux formés par les moutons qui s'abritaient du vent dans les dunes écossaises, avant d'être aménagés volontairement."
+  },
+  {
+   "t": "sport",
+   "s": "Le rugby",
+   "d": 1,
+   "q": "Dans quel sens le ballon doit-il obligatoirement être passé ?",
+   "r": "Vers l'arrière",
+   "a": [
+    "arriere",
+    "derriere",
+    "en arriere"
+   ],
+   "c": [
+    "Vers l'arrière",
+    "Vers l'avant",
+    "Sur le côté",
+    "En hauteur"
+   ],
+   "i": "Une passe vers l'avant est sanctionnée par une mêlée : cette règle unique impose de progresser en courant ou en tapant au pied."
+  },
+  {
+   "t": "sport",
+   "s": "Le tennis",
+   "d": 3,
+   "q": "De quelle couleur étaient les balles de tennis avant l'arrivée de la télévision couleur ?",
+   "r": "Blanches",
+   "a": [
+    "blanc",
+    "blanche",
+    "en blanc"
+   ],
+   "c": [
+    "Blanches",
+    "Rouges",
+    "Vertes",
+    "Grises"
+   ],
+   "i": "Le jaune fluo a été adopté en 1972 parce que les études montraient qu'il était bien plus visible à l'écran que le blanc traditionnel."
+  },
+  {
+   "t": "sport",
+   "s": "Le volley-ball",
+   "d": 3,
+   "q": "Combien de points faut-il pour remporter une manche au volley ?",
+   "r": "25",
+   "a": [
+    "vingt cinq",
+    "vingt-cinq"
+   ],
+   "c": [
+    "25",
+    "15",
+    "21",
+    "30"
+   ],
+   "i": "Il faut aussi deux points d'écart, et la manche décisive se joue en quinze points seulement, toujours avec ce même écart obligatoire."
+  },
+  {
+   "t": "sport",
+   "s": "L'athlétisme",
+   "d": 2,
+   "q": "Quelle course de fond comporte des barrières fixes et une rivière ?",
+   "r": "Le steeple",
+   "a": [
+    "3000 steeple",
+    "steeple chase"
+   ],
+   "c": [
+    "Le steeple",
+    "Le cross",
+    "Le demi-fond",
+    "Le relais"
+   ],
+   "i": "Le nom vient des courses hippiques anglaises, où les cavaliers se lançaient d'un clocher à l'autre en franchissant tout ce qui se trouvait sur leur route."
+  },
+  {
+   "t": "sport",
+   "s": "L'athlétisme",
+   "d": 2,
+   "q": "Comment appelle-t-on le départ anticipé qui disqualifie un sprinteur ?",
+   "r": "Un faux départ",
+   "a": [],
+   "c": [
+    "Un faux départ",
+    "Un raté",
+    "Une sortie de couloir",
+    "Un dépassement"
+   ],
+   "i": "Les blocs mesurent la pression exercée : réagir en moins d'un dixième de seconde est jugé physiologiquement impossible et donc considéré comme une anticipation."
+  },
+  {
+   "t": "sport",
+   "s": "La natation",
+   "d": 3,
+   "q": "Quelle est la plus lente des quatre nages de compétition ?",
+   "r": "La brasse",
+   "a": [],
+   "c": [
+    "La brasse",
+    "Le papillon",
+    "Le dos",
+    "Le crawl"
+   ],
+   "i": "Le retour des bras sous l'eau freine considérablement le nageur, mais c'est aussi la nage la plus économe, donc la plus pratiquée en loisir."
+  }
+ ]
+}

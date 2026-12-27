@@ -1,0 +1,17 @@
+<div class="dc" data-demo="capacap">
+  <div class="dc__scene">
+    <div class="dc__ondes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="dc__bulle" aria-live="polite">Approchez. Je ne mords que le bois. Votre voisin vous annonce deux thèmes : lequel ?</p>
+    <div class="dc__perchoir">{{ image('castor/accueil', classe='dc__castor', tailles='220px') }}</div>
+  </div>
+  <div class="dc__pupitre">
+    <p class="dc__tete"><span data-rang>Question 1 sur 3</span><strong data-total>0 point</strong></p>
+    <div class="dc__ecran" data-ecran tabindex="-1">
+      <div class="plaques">
+        <button class="plaque" type="button" style="--t:#2e9be0" data-theme="geographie">Géographie</button>
+        <button class="plaque" type="button" style="--t:#e0c93c" data-theme="insolite">Insolite &amp; Culture G</button>
+      </div>
+    </div>
+    <noscript><p>Cette partie se joue avec JavaScript. Sans lui, la règle tient en deux mots : cap, ou pas cap.</p></noscript>
+  </div>
+</div>

@@ -1,0 +1,34 @@
+<div class="dk" data-demo="kikoukoi" data-lit="1">
+  <div class="dk__scene">
+    <div class="dk__halo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="dk__perchoir">{{ image('renard/malin', classe='dk__renard', tailles='190px') }}</div>
+    <p class="dk__bulle" aria-live="polite">Dix points si vous trouvez maintenant. Je vous préviens, ça n'arrive presque jamais.</p>
+  </div>
+  <div class="dk__carte" data-plusieurs hidden></div>
+  <div class="dk__carte" data-seul>
+    <p class="dk__tete"><span class="famille famille--ki" data-f="ki" hidden>{{ icone('personne') }}KI ?</span><span class="famille famille--kou" data-f="kou">{{ icone('lieu') }}KOU ?</span><span class="famille famille--koi" data-f="koi" hidden>{{ icone('chose') }}KOI ?</span> <span data-quoi>un lieu</span> <span class="dk__jour" data-jour>la carte du jour</span></p>
+    <ol class="fil" aria-live="polite">
+      {{ ''.join(f'<li class="{"fil__actif" if k == 0 else "fil__futur"}"><b>{p}</b><p>{t if k == 0 else ""}</p></li>' for k, (p, t) in enumerate(zip((10, 7, 4, 2, 1), donnees('jeu-kikoukoi')['cartes'][0]['i']))) }}
+    </ol>
+    <form class="dk__jeu" data-jeu>
+      <label class="vh" for="dk-reponse">Votre réponse</label>
+      <div class="cartouche"><input id="dk-reponse" name="reponse" type="text" placeholder="Votre réponse" autocomplete="off" autocapitalize="sentences" spellcheck="false" enterkeyhint="done" maxlength="60"></div>
+      <div class="dk__boutons">
+        <button class="kb kb--sombre" type="button" data-suivant>Indice suivant <small>il vaudra 7 points</small></button>
+        <button class="kb" type="submit">Valider</button>
+      </div>
+      <button class="lien dk__langue" type="button" data-langue>Je donne ma langue au renard</button>
+    </form>
+    <div class="dk__fin" data-fin hidden>
+      <div class="cartouche cartouche--reponse"><strong data-reponse tabindex="-1"></strong></div>
+      <p class="dk__score"><b data-points></b> <span data-verdict></span></p>
+      <p class="dk__savoir"><strong>En savoir +</strong> <span data-savoir></span></p>
+      <button class="lien dk__langue" type="button" data-contester hidden>Si, j'avais bon !</button>
+      <div class="dk__boutons">
+        <button class="kb kb--sombre" type="button" data-partager>{{ icone('partage') }}<span>Défier quelqu'un</span></button>
+        <button class="kb" type="button" data-autre>Une autre carte</button>
+      </div>
+    </div>
+    <noscript><details class="dk__sans"><summary>Voir la réponse</summary><p>Le pôle Nord.</p></details></noscript>
+  </div>
+</div>

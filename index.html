@@ -1,314 +1,276 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" class="studio">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TitiMar Games</title>
-<meta name="description" content="TitiMar Games, studio français de jeux de société et de soirée pour smartphone. Kikoukoi et Capacap : un seul téléphone pour toute la table, de 2 à 8 joueurs, sans connexion.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TitiMar Games : des jeux de soirée sur un seul téléphone</title>
+<meta name="description" content="Kikoukoi et Capacap, deux jeux de soirée de 2 à 8 joueurs qui tiennent dans un seul téléphone. Sans connexion, sans compte. Essayez une carte tout de suite, dans votre navigateur.">
 <link rel="canonical" href="https://titimar-games.github.io/">
 <meta name="google-site-verification" content="DCLJSAWmTP0Ytr3cUMsy4neJArJOMVditF7iS7ZA_A8">
-<meta name="theme-color" content="#fbf7ee" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#16110d" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="assets/img/favicon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="preload" href="assets/polices/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#ef5b27">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/img/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/polices/rubik-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/bricolage-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=ffab284c">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="TitiMar Games">
-<meta property="og:title" content="TitiMar Games">
-<meta property="og:description" content="Des jeux de société et de soirée pour smartphone : un seul téléphone pour toute la table.">
+<meta property="og:title" content="TitiMar Games : des jeux de soirée sur un seul téléphone">
+<meta property="og:description" content="Kikoukoi et Capacap, deux jeux de soirée de 2 à 8 joueurs qui tiennent dans un seul téléphone. Sans connexion, sans compte. Essayez une carte tout de suite, dans votre navigateur.">
 <meta property="og:url" content="https://titimar-games.github.io/">
-<meta property="og:image" content="https://titimar-games.github.io/assets/img/partage.png">
+<meta property="og:image" content="https://titimar-games.github.io/assets/img/partage/studio.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "TitiMar Games",
-  "url": "https://titimar-games.github.io/",
-  "logo": "https://titimar-games.github.io/assets/img/favicon-192.png",
-  "email": "titimar.games@gmail.com"
-}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "TitiMar Games", "url": "https://titimar-games.github.io/", "logo": "https://titimar-games.github.io/assets/img/favicon-192.png", "email": "titimar.games@gmail.com"}]}</script>
 </head>
-<body>
-<a class="passer-au-contenu" href="#contenu">Aller au contenu</a>
-
-<svg class="sprite" aria-hidden="true" focusable="false">
-  <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-tablee" viewBox="0 0 24 24"><rect x="9.6" y="8.4" width="4.8" height="7.2" rx="1.1"/><circle cx="12" cy="3.2" r="1.7"/><circle cx="19.6" cy="7.6" r="1.7"/><circle cx="19.6" cy="16.4" r="1.7"/><circle cx="12" cy="20.8" r="1.7"/><circle cx="4.4" cy="16.4" r="1.7"/><circle cx="4.4" cy="7.6" r="1.7"/></symbol>
-  <symbol id="i-hors-ligne" viewBox="0 0 24 24"><path d="M2.5 8.6a14.5 14.5 0 0 1 6-3.3M13.7 5.1a14.5 14.5 0 0 1 7.8 3.5"/><path d="M5.8 12.1a9.6 9.6 0 0 1 4-2.2M16.6 10.4a9.6 9.6 0 0 1 1.6 1.7"/><path d="M9.3 15.6a4.7 4.7 0 0 1 5.4 0"/><circle cx="12" cy="19.2" r=".9" fill="currentColor" stroke="none"/><path d="M3.5 3.5l17 17"/></symbol>
-  <symbol id="i-billet" viewBox="0 0 24 24"><path d="M3 6.5h18v3.2a2.3 2.3 0 0 0 0 4.6v3.2H3v-3.2a2.3 2.3 0 0 0 0-4.6z"/><path d="M15 6.5v11" stroke-dasharray="1.6 2.2"/></symbol>
-  <symbol id="i-main" viewBox="0 0 24 24"><path d="M9 11.5V4.8a1.6 1.6 0 0 1 3.2 0v5.7"/><path d="M12.2 9.6a1.6 1.6 0 0 1 3.2 0v1.4"/><path d="M15.4 10.4a1.6 1.6 0 0 1 3.2 0v4.1a6.6 6.6 0 0 1-6.6 6.6h-.6a6.4 6.4 0 0 1-5.1-2.6l-2.4-3.2a1.7 1.7 0 0 1 2.6-2.1L9 15.4"/></symbol>
-  <symbol id="i-courrier" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
-</svg>
-
+<body class="page-accueil">
+<a class="passer" href="#contenu">Aller au contenu</a>
 <header class="entete">
-  <div class="enveloppe entete__in">
-    <a class="marque" href="./" aria-label="TitiMar Games, accueil">
-      <img class="marque__renard" src="assets/img/renard-400.webp" alt="" width="364" height="400">
-      <span class="marque__mot" aria-hidden="true"></span>
-    </a>
-    <nav class="nav" aria-label="Navigation principale">
-      <a href="kikoukoi/">Kikoukoi</a>
-      <a href="capacap/">Capacap</a>
-      <a class="nav__large" href="#studio">Le studio</a>
-      <a class="nav__large" href="#contact">Contact</a>
-    </nav>
-  </div>
+  <a class="entete__marque" href="/" aria-label="TitiMar Games, l'accueil"><svg class="mot" viewBox="0 0 666 230" role="img" aria-label="TitiMar Games"><path fill-rule="evenodd" d="M487.8 229C481.8 228.4 477.6 226.5 473.3 222.4C470.9 220 471.1 219.4 475.8 214.7C477.6 212.9 477.5 212.9 479.8 214.8C487.6 221.2 498.5 220.8 498.5 214.1C498.5 211.4 496.8 210.2 489.5 208.1C478.9 205 475.9 203 473.8 197.4C469 184.5 485.2 173.4 499.7 179.7C504 181.5 508 184.3 508 185.4C508 185.8 504.3 190.5 503.2 191.6C502.2 192.5 501.5 192.4 499.6 190.9C492.8 185.4 482.5 187.1 484 193.5C484.4 195.5 486.3 196.6 491.8 198.1C505.1 201.8 509 205.3 509.1 213.6C509.1 222.5 500.3 230 490.5 229.2C490.3 229.2 489.1 229.1 487.8 229ZM172 228.5C146 222.9 145.9 185.4 171.9 178.6C179.2 176.7 189.5 179.1 194.7 183.8C197.2 186.1 197.1 186.3 193 190.6C190.5 193.2 190.2 193.2 188.1 191.6C181.9 186.6 173.6 186.6 168.3 191.5C156.7 202.2 165.9 222 181 218.9C186.1 217.8 188 216.1 188 212.8C188 209.7 188.3 209.8 182.9 209.7C177.4 209.5 177.8 209.8 177.8 205.2C177.8 201.3 177.9 200.9 179.1 200.5C180.4 200.1 196.7 200.4 197.4 200.9C198.2 201.5 198.2 201.7 198.2 211.1L198.2 219.9L196.4 221.6C189.9 227.7 180.6 230.4 172 228.5ZM232.3 228.1C231.6 227.6 231.6 226.2 232.4 224.6C232.7 223.9 233 223.3 233 223.2C233 223.1 233.2 222.5 233.5 221.9C233.7 221.3 234.2 220.1 234.6 219.2C234.9 218.3 235.4 217.3 235.6 216.9C235.8 216.5 236 216 236 215.8C236 215.6 236.2 215.1 236.5 214.6C236.8 214.1 237 213.5 237 213.3C237 213.2 237.2 212.5 237.5 211.9C237.8 211.4 238.5 209.5 239.1 207.9C240.3 204.8 240.9 203.4 241.3 202.7C241.4 202.5 242.7 199.1 244.3 195.1C247 188.4 247.9 186.2 248.5 184.9C248.7 184.4 249.3 182.9 249.8 181.3C250.7 178.9 253.6 178.2 259.2 178.9C260.5 179 262 180.5 262 181.7C262 181.9 262.2 182.4 262.4 182.8C262.6 183.3 262.9 184.1 263.1 184.6C263.3 185.2 263.7 186.2 264 186.9C264.3 187.7 264.7 188.8 265 189.5C265.3 190.2 265.7 191.3 266 192C266.3 192.7 266.7 193.8 267 194.5C267.3 195.2 267.7 196.3 268 197.1C268.3 197.8 268.7 198.8 268.9 199.4C269.1 199.9 269.4 200.7 269.6 201.2C269.8 201.6 270 202 270 202.2C270 202.3 270.2 202.8 270.5 203.4C270.8 203.9 271 204.5 271 204.6C271 204.8 271.2 205.3 271.5 205.9C271.7 206.4 272.2 207.6 272.5 208.4C272.8 209.2 273.3 210.4 273.5 211.1C273.8 211.7 274.2 212.8 274.5 213.5C274.8 214.2 275.2 215.3 275.5 215.9C275.8 216.6 276.3 217.9 276.6 218.9C277 219.8 277.4 221 277.6 221.4C277.8 221.8 278.3 222.9 278.6 223.8C278.9 224.7 279.4 225.7 279.6 226.1C280.5 227.9 279.2 228.5 274.3 228.5C269.7 228.5 269.5 228.4 268.6 226.4C267.2 223.1 267 222.7 267 222.4C267 222.2 266.7 221.3 266.2 220.5L265.5 219L256 219C245 219 245.6 218.9 244.7 221.3C244.3 222.3 243.8 223.7 243.5 224.4C243.3 225.1 243 225.9 242.9 226.2C242.5 228.2 241.6 228.5 237.1 228.5C233.7 228.5 232.8 228.4 232.3 228.1ZM315.6 228.3C314 227.6 314.1 229.3 314.2 203.6C314.2 177.8 314.1 179.2 315.8 178.9C316.2 178.8 318.3 178.8 320.5 178.9C325.2 179.1 324.8 178.9 326.8 182.4C327.4 183.6 328.1 184.8 328.3 185C328.4 185.2 328.7 185.8 329 186.2C329.2 186.7 329.8 187.8 330.2 188.6C331.3 190.5 332.4 192.6 333.4 194.4C334.6 196.7 336.3 199.7 337 201.1C337.4 201.8 337.9 202.8 338.1 203.2C339.1 205.3 339.5 205.4 340.4 203.6C340.8 202.8 341.8 201 342.6 199.6C343.4 198.2 344 196.9 344 196.8C344 196.7 344.1 196.5 344.3 196.3C344.6 196 345.9 193.7 347.1 191.5C347.4 190.9 348 189.6 348.5 188.8C349 187.9 349.8 186.5 350.2 185.7C350.6 185 351.3 183.7 351.8 182.9C352.2 182.1 352.7 181.2 352.9 181C353.9 179.1 354.1 179.1 358.5 178.9C365.6 178.6 364.7 175.4 364.7 203.3C364.8 231.5 365.4 228.5 359.3 228.5C353.8 228.5 354.3 229.9 354.3 212.9C354.4 200.4 354.3 199.2 354 199.2C353.5 199.3 353.3 199.5 352.5 201.2C352.2 202 351.5 203.3 350.9 204.1C350.4 204.8 350 205.5 350 205.6C350 205.7 349.1 207.3 348.1 209.2C347 211.1 345.8 213.2 345.4 214C345 214.8 344.4 215.8 344.1 216.4C343.8 216.9 343.3 217.8 343 218.2C342.2 219.7 338.5 220.4 336.8 219.5C336.4 219.3 332.4 212.6 330.4 208.8C329.7 207.3 329 206 327.9 204.2C327.5 203.6 326.9 202.5 326.6 201.8C325.6 199.8 325 199 324.6 199C324.2 199 323.9 199.7 324.2 200C324.3 200.3 324.3 227.1 324.1 227.6C323.8 228.4 317.2 228.9 315.6 228.3ZM403.8 228.2C402.7 227.8 402.7 227.6 402.8 203.2C402.9 181.1 402.9 179.7 403.3 179.3C403.8 178.9 432.7 178.5 434.9 178.9C436.2 179.1 436.5 179.9 436.5 183.7C436.5 188.7 437.7 188.2 424.4 188.2C413.9 188.2 413.5 188.3 413.3 188.7C412.8 189.5 412.9 197.9 413.3 198.2C413.6 198.4 416.4 198.5 423 198.5C434.6 198.5 433.8 198.1 433.8 203.2C433.8 208.3 434.5 208 423 208C414.2 208 413.5 208 413.3 208.4C412.9 209.2 412.9 218.1 413.3 218.6C413.7 218.9 415.4 218.9 424.5 219C430.4 219 435.4 219.1 435.6 219.2C437.4 219.9 437.2 227.6 435.3 228.3C434.5 228.6 404.6 228.6 403.8 228.2ZM262 208.9C262 208.7 261.8 208 261.5 207.4C261.3 206.8 260.8 205.7 260.5 204.9C260.2 204.1 259.8 202.9 259.5 202.3C259.2 201.7 259 201.1 259 201C259 200.8 258.8 200.2 258.5 199.7C257.7 197.8 256.8 195.2 256.8 194.8C256.8 193.8 256 193.4 255.5 194C255.2 194.3 255 194.7 255 195C255 195.2 254.8 195.7 254.6 196.1C254.4 196.5 253.9 197.6 253.6 198.5C253.3 199.4 252.8 200.7 252.5 201.4C252.2 202.1 252 202.7 252 202.9C252 203 251.8 203.6 251.5 204.1C251.2 204.7 251 205.3 251 205.5C251 205.7 250.7 206.5 250.3 207.3C249.3 209.6 249.2 209.5 256.1 209.4C261.5 209.4 261.9 209.3 262 208.9ZM14.2 205.5C6.2 205.4 6.1 205.4 5 204.1C3.7 202.7 4.4 199.8 6.3 198.9C7.5 198.2 115.9 198.3 117.2 199C119.9 200.4 119.7 204.2 116.9 205.4C116.1 205.7 31.7 205.8 14.2 205.5ZM546.3 205.2C543.8 204 543.7 200.4 546 199C547.2 198.3 655.3 198.2 656.5 198.9C658.8 200.3 658.8 203.9 656.5 205.1C655.3 205.7 547.6 205.9 546.3 205.2ZM502.9 151C499.7 150.7 494.7 149.5 492.3 148.5C491.7 148.2 491.1 148 491 148C489.2 148 481.3 142.7 478.5 139.6C471.2 131.4 468 116.3 471.6 106.8C471.8 106.3 472 105.5 472.1 105.1C474.5 94.1 488.6 85 505.8 83.2C516.4 82.2 520.2 82.3 535.6 84C541.3 84.6 541 84.8 540.4 81.6C539.2 74.5 534.3 69.8 526.4 68C519.6 66.4 507.4 67.6 500.2 70.7C499.9 70.9 498.8 71.3 497.9 71.6C495.7 72.5 494 73.2 493.4 73.5C487.8 76.7 484.4 75.9 482.6 71.1C482.2 70 481.5 68.3 481.1 67.2C479.6 64 479.3 63.4 478.6 61.8C478.3 60.9 477.8 59.8 477.6 59.5C476.6 57.5 477.3 55.3 479.6 53.8C480.7 53 487.6 49 487.9 49C487.9 49 488.8 48.6 489.8 48.1C495 45.7 500.1 44 504.8 43.1C505.8 42.9 507.2 42.7 507.8 42.5C515.7 40.7 532.1 41.3 539.4 43.7C559.1 49.9 568.4 61.4 570 81.3C570.6 89.5 570.2 146 569.5 147C567.8 149.4 567.7 149.5 555.6 149.5C542 149.5 541.6 149.3 541.4 142.6C541.3 139.7 540.9 139.1 539.9 140.3C538.7 141.7 534 144.9 531 146.4C530.2 146.7 529.2 147.2 528.7 147.5C528.2 147.8 527.6 148 527.3 148C527.1 148 526.6 148.2 526.2 148.4C522.5 150.3 510.2 151.7 502.9 151ZM212.1 150.9C211.8 150.8 210.7 150.6 209.5 150.4C203.7 149.3 198.5 147.2 194.6 144.3C193.1 143.1 189.2 138.9 188.5 137.6C188.1 136.8 187.5 136 187.4 135.8C186.2 134.2 183.8 127.5 182.9 123.1C182.8 122.4 182.6 112.1 182.6 96.3C182.5 82.2 182.4 70.6 182.4 70.5C182.3 70.4 179.7 70.3 176.7 70.2C167.7 70 168 70.4 167.9 57C167.9 46.6 167.9 46.7 169.3 45.1C170.5 43.7 170.9 43.7 176.6 43.5C183.3 43.3 182.5 44.9 182.5 32C182.5 14.7 181.2 16 197.6 15.9C213.7 15.9 212.1 14.2 212.2 30.8C212.4 42.9 212.4 42.9 213 43.2C213.4 43.4 216.6 43.5 224.4 43.5C240.7 43.5 239.8 42.7 239.8 56.7C239.8 71.1 240.7 70.2 224 70.2C215.7 70.2 212.8 70.3 212.6 70.5C212 71.1 212.1 113.9 212.6 116.2C214.3 123.6 221.3 125.8 232.1 122.2C235.5 121.1 238 122.5 238 125.7C238 126.4 238.2 127.5 238.4 128.4C238.5 129.2 238.8 130.6 238.9 131.4C238.9 132.2 239.2 133.9 239.5 135.2C239.8 136.6 240 138 240 138.5C240 138.9 240.2 140.1 240.4 141C241 143.5 239.8 146.3 237.9 146.9C237.6 147 236.9 147.2 236.4 147.5C234.9 148.1 233.8 148.5 232.2 148.9C231.5 149.1 230.5 149.4 230.1 149.5C226.9 150.5 214.7 151.4 212.1 150.9ZM43.8 149.1C42.5 148.7 41.4 147.8 40.7 146.4C40.3 145.5 40.2 144.2 40.2 91C40.2 36.5 40.2 36.5 39.6 35.9C38.9 35.3 38.9 35.3 21.5 35.2C-1.7 35.1 0.4 36.5 0.5 21C0.5 8.6 0.6 8.2 3.9 6.5C5.7 5.6 105.1 5.7 107 6.7C109.9 8.2 109.9 7.8 109.9 20.2C110.1 36.7 112.2 35.1 89.5 35.2C72.4 35.3 72.4 35.3 71.7 35.9C71 36.6 71 36.6 71 90.8C71 150.6 71.1 145.8 69.4 147.7C67.8 149.5 67.5 149.5 55.4 149.5C47.2 149.5 44.6 149.4 43.8 149.1ZM125.6 149.2C124.6 148.8 123.3 147.6 122.7 146.4C122 144.8 122 48.2 122.7 46.6C124.1 43.6 124.5 43.5 137.2 43.5C150.2 43.5 150.6 43.6 151.9 46.7C152.4 47.7 152.4 144 152 145.6C151.6 147.1 149.7 148.8 148 149.2C146.3 149.6 126.7 149.6 125.6 149.2ZM261 149.1C259.6 148.7 258.2 147.3 257.8 145.8C257.4 144.4 257.4 49 257.8 47.3C258.7 43.8 259.8 43.5 272.7 43.5C285.3 43.5 286.2 43.7 287.2 47.2C287.7 48.9 287.6 144.3 287.1 145.8C286.6 147.3 285.2 148.7 283.7 149.1C281.9 149.7 262.7 149.6 261 149.1ZM313.9 149.2C312.6 148.7 311.1 147.2 310.8 145.9C310.4 144.3 310.4 11.5 310.7 10C311.1 8.6 312.1 7.5 313.7 6.6C315.4 5.7 338.3 5.7 340.1 6.6C342.9 8 342.8 7.9 348.3 18.8C350 22.2 351.7 25.4 352.1 26.1C352.5 26.8 354.2 30.2 356 33.6C357.8 37.1 359.8 40.9 360.5 42.2C361.2 43.6 362.6 46.3 363.6 48.4C364.7 50.4 366.2 53.4 367 54.9C369.2 59 369.4 59.4 372.9 66.1C375.8 71.9 378 76.1 379.6 79.1C380 79.8 380.2 80.5 380.2 80.6C380.2 82.3 381.6 81.8 382.6 79.7C383.1 78.7 384 77 384.5 76C385.1 75 386.7 72 388 69.4C389.3 66.8 390.8 64 391.2 63.2C391.6 62.5 392.3 61.2 392.8 60.4C393.2 59.5 394.7 56.7 396 54.1C397.3 51.5 399 48.2 399.7 46.9C400.5 45.5 402.2 42.1 403.6 39.4C406.1 34.5 408.6 29.7 410 27.1C410.4 26.4 411.8 23.7 413.1 21.1C414.4 18.5 416.2 15.1 417 13.6C417.8 12.1 418.7 10.5 418.9 10.1C419.3 9.2 421.2 7 421.6 7C421.7 7 422.2 6.8 422.6 6.6C423.9 5.8 446.7 5.8 448.5 6.5C450.1 7.2 450.9 8.1 451.5 9.8C452.3 12.1 452.3 143.8 451.5 145.8C450.1 149.4 449.7 149.5 436.3 149.5C424.9 149.5 424.5 149.4 423.1 148.2C421.2 146.7 421.4 150.3 421.2 107.5C421.1 69.8 421.1 69.1 420.6 69.1C420.3 69.1 420.1 69.4 420 69.8C419.8 70.4 418.4 73 417.1 75.1C416.8 75.7 416.3 76.6 416 77.1C415.7 77.7 415.2 78.7 414.8 79.4C412.9 82.6 411.6 85.1 411 86.5C410.9 86.8 410.2 88 409.6 89.1C409 90.2 408.3 91.6 408 92.1C407.7 92.7 407.2 93.6 406.9 94.1C406 95.8 403.6 100.2 402.1 103.1C401.3 104.6 400.4 106.4 400 107.1C399.7 107.7 399 108.9 398.6 109.7C398.2 110.5 397.5 111.8 397 112.6C396.6 113.5 395.1 116.2 393.9 118.6C389.7 126.8 390.3 126.5 380.9 126.5C372.1 126.6 372 126.6 369.1 120.8C368.3 119.2 367.1 117.1 366.6 116.1C365 113.3 359.8 103.2 356.6 97C356 95.8 355.4 94.7 355.2 94.4C355.1 94.2 354.9 93.8 354.8 93.6C354.6 93.3 354.2 92.5 353.7 91.8C353.3 91 352.4 89.4 351.7 88.1C351.1 86.9 350.1 85 349.5 83.9C348.9 82.8 347.8 80.8 347.1 79.4C346.4 78 345.5 76.3 345.1 75.6C344.2 74.3 342.1 70.2 341.9 69.4C341.8 69.2 341.6 69 341.3 69C340.9 69.1 340.9 71.2 340.8 107.3C340.7 144.5 340.7 145.4 340.2 146.4C339.6 147.8 338.5 148.7 337.1 149.1C335.6 149.6 315.4 149.6 313.9 149.2ZM595.1 149.2C594.1 148.9 593.1 147.9 592.4 146.6C591.8 145.5 591.4 49.5 592 47.3C592.9 43.8 594 43.5 606.6 43.5C621.3 43.5 621.4 43.6 621.6 51.9C621.6 56.4 621.9 56.7 623.3 54.4C625.2 51.5 630.7 47.1 635 45C643.6 40.8 652.4 40.4 662.3 43.9C664.8 44.8 666.8 48 665.6 49.3C665.4 49.5 665 50.7 664.8 52C664.5 53.3 663.9 56 663.4 58C662.9 60 662 63.9 661.4 66.6C659.7 73.9 658.9 74.7 654.8 72.9C641.1 67.1 626.5 74.3 622.9 88.6C621.8 93.2 621.8 94 621.8 120.3C621.8 144.1 621.7 145.3 621.3 146.3C620.7 147.6 619.3 148.9 618.1 149.2C616.8 149.6 596.2 149.6 595.1 149.2ZM521.6 126.3C533.4 124.1 540.8 117.1 540.8 108C540.8 105.2 541 105.4 535.6 105C533.3 104.8 530 104.6 528.2 104.5C508.8 103.1 500.2 106.6 500.1 115.8C500.1 121.2 503.6 124.8 510.1 126.1C511.2 126.4 512.2 126.6 512.2 126.6C512.6 127 519.4 126.7 521.6 126.3ZM133.8 34.1C132.9 33.9 130 32.8 129.3 32.3C125.8 30.2 124.1 28.6 122.8 26C118.4 17.8 121.6 6.9 129.6 3.1C142.6 -3.2 156.6 7.8 153.3 21.9C151.3 30.1 142.3 35.8 133.8 34.1ZM268.4 34C259.2 31.8 253.5 21.8 256.5 12.9C257.9 8.6 260.8 4.9 263.9 3.4C264.7 3 265.6 2.6 265.8 2.5C269.3 0.7 276.4 1 280 3.3C280.2 3.4 280.8 3.7 281.3 4C282.6 4.7 285.3 7.4 286 8.7C286.3 9.2 286.6 9.8 286.7 10C287.3 11 288 12.7 288 13.2C288 13.4 288.2 14.5 288.4 15.5C290.7 26.3 279.6 36.6 268.4 34Z"/></svg></a>
+  <nav class="nav" aria-label="Le site"><a href="/kikoukoi/">Kikoukoi</a><a href="/capacap/">Capacap</a><a class="nav__large" href="/#prix">Le prix</a><a href="/aide.html">Aide</a></nav>
 </header>
-
 <main id="contenu">
+<section class="ciel">
+  <div class="soleil" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <svg class="paysage" viewBox="0 0 1440 420" aria-hidden="true" focusable="false"><g fill="#b8441f"><path transform="translate(28 246) scale(0.91)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(86 246) scale(0.83)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(132 246) scale(1.08)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(196 246) scale(0.79)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(252 246) scale(1.02)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(1112 246) scale(0.93)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(1176 246) scale(0.78)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(1240 246) scale(1.00)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(1300 246) scale(0.77)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(1352 246) scale(0.97)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(1410 246) scale(0.78)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/></g><path fill="#b8441f" d="M0 232C190 190 420 214 640 262s430 40 800-34v192H0z"/><g fill="#7a2f22" transform="translate(74 6)"><path d="M838 330c38-62 92-92 146-92s110 34 148 92v64H838z"/><path d="M955 240v-16c0-4 3-7 7-7h15v-34a17 17 0 1 1 14 0v34h15c4 0 7 3 7 7v16z"/></g><g fill="#5c2523"><path transform="translate(4 338) scale(1.20)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(58 338) scale(1.40)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(118 338) scale(1.65)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(1262 338) scale(1.22)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(1318 338) scale(1.28)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(1378 338) scale(1.53)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/><path transform="translate(1430 338) scale(1.72)" d="M0-100 21-64H11L31-33H16L41 4H6V16H-6V4H-41L-16-33H-31L-11-64H-21Z"/></g><path fill="#5c2523" d="M0 312C240 252 470 282 760 326s480 30 680-28v122H0z"/><g transform="translate(712 344)"><circle cy="-22" r="104" fill="#7a3026"/><circle cy="-22" r="72" fill="#a8502c"/><circle cy="-22" r="44" fill="#f0a04b"/></g><path fill="#0c0a1e" d="M0 392C330 322 660 330 900 362s380 32 540 6v52H0z"/><g fill="#0c0a1e"><path transform="translate(584 344) rotate(7) scale(1.02)" d="M0-57a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9C20.1-10.1 18-3.6 11.6-3.6H-11.6c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 0-57Z"/><path transform="translate(624 345) rotate(4) scale(1.24)" d="M0-57a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9C20.1-10.1 18-3.6 11.6-3.6H-11.6c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 0-57Z"/><path transform="translate(666 346) rotate(9) scale(1.06)" d="M0-57a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9C20.1-10.1 18-3.6 11.6-3.6H-11.6c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 0-57Z"/><path transform="translate(759 352) rotate(-8) scale(1.12)" d="M0-57a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9C20.1-10.1 18-3.6 11.6-3.6H-11.6c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 0-57Z"/><path transform="translate(802 356) rotate(-4) scale(0.98)" d="M0-57a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9C20.1-10.1 18-3.6 11.6-3.6H-11.6c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 0-57Z"/><path transform="translate(843 360) rotate(-7) scale(1.2)" d="M0-57a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9C20.1-10.1 18-3.6 11.6-3.6H-11.6c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 0-57Z"/></g><g transform="translate(712 342) rotate(7)"><rect x="-13" y="-46" width="26" height="46" rx="6" fill="#0c0a1e"/><rect x="-9.5" y="-42" width="19" height="38" rx="3" fill="#fff0cf"/></g></svg>
 
-  <section class="enveloppe accroche" aria-labelledby="titre-accroche">
-    <div class="accroche__texte">
-      <p class="surtitre">Studio de jeux de société et de soirée</p>
-      <h1 id="titre-accroche">On joue ensemble, <em>pas chacun dans son écran.</em></h1>
-      <p class="chapo">TitiMar Games crée des jeux de société et de soirée pour smartphone, pensés pour réunir. <strong>Un seul téléphone fait le tour de la table</strong> : de 2 à 8 joueurs, sans connexion et sans compte à créer.</p>
-      <div class="actions">
-        <a class="bouton bouton--plein" href="kikoukoi/">Découvrir Kikoukoi <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
-        <a class="bouton bouton--trait" href="capacap/">Découvrir Capacap</a>
+  <div class="in accueil">
+    <div>
+      <p class="heure"><time datetime="20:30">20 h 30</time> les manteaux sont sur le lit</p>
+      <h1>Rangez vos téléphones. <span class="un">Sauf <span class="un__tel">un</span>.<span class="un__mot">celui qui a de la batterie</span></span></h1>
+      <p class="chapo">TitiMar Games crée des jeux de soirée qui tiennent dans un seul téléphone. On le pose sur la table, on se le passe, et la soirée part toute seule.</p>
+      <ul class="accueil__faits">
+        <li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg>2 à 8 joueurs</li>
+        <li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg>Sans connexion</li>
+        <li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg>Sans compte</li>
+      </ul>
+      <p class="accueil__act"><a class="bouton" href="#kikoukoi">Jouer une carte maintenant <svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></p>
+    </div>
+    <div class="affiches">
+      <div class="aff aff--k">
+        <a class="aff__carte" href="#kikoukoi"><i class="aff__fond"></i><img src="/assets/img/renard/accueil-400.webp" srcset="/assets/img/renard/accueil-400.webp 337w, /assets/img/renard/accueil-760.webp 641w" sizes="(max-width: 860px) 42vw, 300px" alt="" width="641" height="760" fetchpriority="high"><strong>Kikoukoi</strong><span>Devinez avant tout le monde.</span></a>
+        <div class="magasins "><span class="bientot"><i aria-hidden="true"></i>Bientôt sur Google Play</span></div>
       </div>
-      <p class="mention-store">Bientôt sur Google Play, pour Android.</p>
+      <div class="aff aff--c">
+        <a class="aff__carte" href="#capacap"><i class="aff__fond"></i><img src="/assets/img/castor/marteau-400.webp" srcset="/assets/img/castor/marteau-400.webp 401w, /assets/img/castor/marteau-760.webp 762w" sizes="(max-width: 860px) 48vw, 330px" alt="" width="762" height="760" fetchpriority="high"><strong>Capacap</strong><span>Cap ou pas cap ?</span></a>
+        <div class="magasins "><span class="bientot"><i aria-hidden="true"></i>Bientôt sur Google Play</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bande nuit" id="kikoukoi">
+  <div class="in k-accueil">
+    <div class="presente">
+      <p class="heure"><time datetime="20:47">20 h 47</time> les chips sont ouvertes</p>
+      <h2 class="h2">Kikoukoi</h2>
+      <p class="sous-titre">Le génie sait. Vous, pas encore.</p>
+      <p class="chapo">Un arbitre lit des indices, du plus obscur au plus évident, et toute la table cherche en même temps. Le premier qui trouve empoche les points. Ils fondent à chaque indice : <strong>dix au premier, un seul au dernier.</strong></p>
+      <div class="magasins "><span class="bientot"><i aria-hidden="true"></i>Bientôt sur Google Play</span></div>
+      <p class="presente__suite"><a class="lien" href="/kikoukoi/">Découvrir Kikoukoi <svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="prevenir" href="mailto:titimar.games@gmail.com?subject=Pr%C3%A9venez-moi%20pour%20Kikoukoi&amp;body=Bonjour%2C%0A%0AJe%20veux%20bien%20un%20message%20le%20jour%20o%C3%B9%20Kikoukoi%20arrive%20sur%20Google%20Play.%0A%0A%C3%80%20bient%C3%B4t%20autour%20de%20la%20table%20%21">Prévenez-moi le jour J</a></p>
+    </div>
+    <div class="dk" data-demo="kikoukoi" data-lit="1">
+  <div class="dk__scene">
+    <div class="dk__halo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="dk__perchoir"><img src="/assets/img/renard/malin-400.webp" srcset="/assets/img/renard/malin-400.webp 285w, /assets/img/renard/malin-760.webp 542w" sizes="190px" alt="" width="542" height="760" class="dk__renard" loading="lazy" decoding="async"></div>
+    <p class="dk__bulle" aria-live="polite">Dix points si vous trouvez maintenant. Je vous préviens, ça n’arrive presque jamais.</p>
+  </div>
+  <div class="dk__carte" data-plusieurs hidden></div>
+  <div class="dk__carte" data-seul>
+    <p class="dk__tete"><span class="famille famille--ki" data-f="ki" hidden><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7.6" r="3.8"/><path d="M4.6 20.2c.7-4.2 3.6-6.4 7.4-6.4s6.7 2.2 7.4 6.4"/></svg>KI ?</span><span class="famille famille--kou" data-f="kou"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.2s-6.8-6.4-6.8-11.4a6.8 6.8 0 0 1 13.6 0c0 5-6.8 11.4-6.8 11.4z"/><circle cx="12" cy="9.8" r="2.4"/></svg>KOU ?</span><span class="famille famille--koi" data-f="koi" hidden><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.9l7.9 4.5v9.2L12 21.1l-7.9-4.5V7.4z"/><path d="M4.3 7.5L12 12l7.7-4.5M12 12v9"/></svg>KOI ?</span> <span data-quoi>un lieu</span> <span class="dk__jour" data-jour>la carte du jour</span></p>
+    <ol class="fil" aria-live="polite">
+      <li class="fil__actif"><b>10</b><p>Chez moi, toutes les directions partent vers le sud.</p></li><li class="fil__futur"><b>7</b><p></p></li><li class="fil__futur"><b>4</b><p></p></li><li class="fil__futur"><b>2</b><p></p></li><li class="fil__futur"><b>1</b><p></p></li>
+    </ol>
+    <form class="dk__jeu" data-jeu>
+      <label class="vh" for="dk-reponse">Votre réponse</label>
+      <div class="cartouche"><input id="dk-reponse" name="reponse" type="text" placeholder="Votre réponse" autocomplete="off" autocapitalize="sentences" spellcheck="false" enterkeyhint="done" maxlength="60"></div>
+      <div class="dk__boutons">
+        <button class="kb kb--sombre" type="button" data-suivant>Indice suivant <small>il vaudra 7 points</small></button>
+        <button class="kb" type="submit">Valider</button>
+      </div>
+      <button class="lien dk__langue" type="button" data-langue>Je donne ma langue au renard</button>
+    </form>
+    <div class="dk__fin" data-fin hidden>
+      <div class="cartouche cartouche--reponse"><strong data-reponse tabindex="-1"></strong></div>
+      <p class="dk__score"><b data-points></b> <span data-verdict></span></p>
+      <p class="dk__savoir"><strong>En savoir +</strong> <span data-savoir></span></p>
+      <button class="lien dk__langue" type="button" data-contester hidden>Si, j’avais bon !</button>
+      <div class="dk__boutons">
+        <button class="kb kb--sombre" type="button" data-partager><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="2.6"/><circle cx="17.5" cy="5.6" r="2.6"/><circle cx="17.5" cy="18.4" r="2.6"/><path d="M8.3 10.8l6.9-3.9M8.3 13.2l6.9 3.9"/></svg><span>Défier quelqu’un</span></button>
+        <button class="kb" type="button" data-autre>Une autre carte</button>
+      </div>
+    </div>
+    <noscript><details class="dk__sans"><summary>Voir la réponse</summary><p>Le pôle Nord.</p></details></noscript>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin" id="capacap">
+  <div class="in c-accueil">
+    <div class="dc" data-demo="capacap">
+  <div class="dc__scene">
+    <div class="dc__ondes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="dc__bulle" aria-live="polite">Approchez. Je ne mords que le bois. Votre voisin vous annonce deux thèmes : lequel ?</p>
+    <div class="dc__perchoir"><img src="/assets/img/castor/accueil-400.webp" srcset="/assets/img/castor/accueil-400.webp 324w, /assets/img/castor/accueil-760.webp 615w" sizes="220px" alt="" width="615" height="760" class="dc__castor" loading="lazy" decoding="async"></div>
+  </div>
+  <div class="dc__pupitre">
+    <p class="dc__tete"><span data-rang>Question 1 sur 3</span><strong data-total>0 point</strong></p>
+    <div class="dc__ecran" data-ecran tabindex="-1">
+      <div class="plaques">
+        <button class="plaque" type="button" style="--t:#2e9be0" data-theme="geographie">Géographie</button>
+        <button class="plaque" type="button" style="--t:#e0c93c" data-theme="insolite">Insolite &amp; Culture G</button>
+      </div>
+    </div>
+    <noscript><p>Cette partie se joue avec JavaScript. Sans lui, la règle tient en deux mots : cap, ou pas cap.</p></noscript>
+  </div>
+</div>
+
+    <div class="presente">
+      <p class="heure"><time datetime="21:32">21 h 32</time> quelqu’un reprend du dessert</p>
+      <h2 class="h2">Capacap</h2>
+      <p class="sous-titre">Savoir, c’est bien. Oser, c’est mieux.</p>
+      <p class="chapo">Votre voisin tient le téléphone et vous juge. <strong>Cap !</strong> vous répondez seul, pour trois points. <strong>Pas cap !</strong> on vous souffle quatre propositions, pour un seul. Et la manche se termine aux enchères : combien de bonnes réponses promettez-vous ?</p>
+      <div class="magasins "><span class="bientot"><i aria-hidden="true"></i>Bientôt sur Google Play</span></div>
+      <p class="presente__suite"><a class="lien" href="/capacap/">Découvrir Capacap <svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="prevenir" href="mailto:titimar.games@gmail.com?subject=Pr%C3%A9venez-moi%20pour%20Capacap&amp;body=Bonjour%2C%0A%0AJe%20veux%20bien%20un%20message%20le%20jour%20o%C3%B9%20Capacap%20arrive%20sur%20Google%20Play.%0A%0A%C3%80%20bient%C3%B4t%20autour%20de%20la%20table%20%21">Prévenez-moi le jour J</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="bande bande--ronde addition" id="prix">
+  <div class="in">
+    <div class="addition__haut">
+      <div>
+        <p class="heure"><time datetime="22:50">22 h 50</time> on fait les comptes</p>
+        <h2 class="h2">L’addition, s’il vous plaît.</h2>
+        <p class="chapo"><strong>4,99 € par jeu, une seule fois.</strong> Une personne l’achète, sur un seul téléphone, et toute la table joue avec tout le contenu. Pas d’abonnement, pas de publicité.</p>
+      </div>
+      <div class="partage" data-partage>
+        <div class="table6" data-table>
+          <div class="table6__plateau"></div>
+          <svg class="pion table6__pion" style="--c:#e24c5b;left:50.0%;top:87.0%;z-index:97" viewBox="0 0 44 60" aria-hidden="true" focusable="false"><path d="M22 3a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9 2.9 4.8.6 11.4-5.6 11.4H10.4c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 22 3z"/></svg><svg class="pion table6__pion" style="--c:#2e9be0;left:12.76%;top:68.5%;z-index:79" viewBox="0 0 44 60" aria-hidden="true" focusable="false"><path d="M22 3a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9 2.9 4.8.6 11.4-5.6 11.4H10.4c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 22 3z"/></svg><svg class="pion table6__pion" style="--c:#2fbf5f;left:12.76%;top:31.5%;z-index:42" viewBox="0 0 44 60" aria-hidden="true" focusable="false"><path d="M22 3a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9 2.9 4.8.6 11.4-5.6 11.4H10.4c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 22 3z"/></svg><svg class="pion table6__pion" style="--c:#a85be0;left:50.0%;top:13.0%;z-index:23" viewBox="0 0 44 60" aria-hidden="true" focusable="false"><path d="M22 3a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9 2.9 4.8.6 11.4-5.6 11.4H10.4c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 22 3z"/></svg><svg class="pion table6__pion" style="--c:#ffd23f;left:87.24%;top:31.5%;z-index:41" viewBox="0 0 44 60" aria-hidden="true" focusable="false"><path d="M22 3a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9 2.9 4.8.6 11.4-5.6 11.4H10.4c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 22 3z"/></svg><svg class="pion table6__pion" style="--c:#17bfa6;left:87.24%;top:68.5%;z-index:78" viewBox="0 0 44 60" aria-hidden="true" focusable="false"><path d="M22 3a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9 2.9 4.8.6 11.4-5.6 11.4H10.4c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 22 3z"/></svg><svg class="pion table6__pion" style="--c:#ff8fb8;left:50%;top:50%;z-index:0" viewBox="0 0 44 60" aria-hidden="true" focusable="false"><path d="M22 3a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9 2.9 4.8.6 11.4-5.6 11.4H10.4c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 22 3z"/></svg><svg class="pion table6__pion" style="--c:#fff0cf;left:50%;top:50%;z-index:0" viewBox="0 0 44 60" aria-hidden="true" focusable="false"><path d="M22 3a11.5 11.5 0 0 1 7.6 20.2c2.4 8.6 5.4 15 9.6 21.9 2.9 4.8.6 11.4-5.6 11.4H10.4c-6.2 0-8.5-6.6-5.6-11.4 4.2-6.9 7.2-13.3 9.6-21.9A11.5 11.5 0 0 1 22 3z"/></svg>
+          <p class="table6__prix"><strong data-part>0,83 €</strong><span>par personne</span></p>
+        </div>
+        <fieldset class="combien">
+          <legend>Vous êtes combien autour de la table ?</legend>
+          <div><label><input type="radio" name="combien" value="2"><span>2</span></label><label><input type="radio" name="combien" value="3"><span>3</span></label><label><input type="radio" name="combien" value="4"><span>4</span></label><label><input type="radio" name="combien" value="5"><span>5</span></label><label><input type="radio" name="combien" value="6" checked><span>6</span></label><label><input type="radio" name="combien" value="7"><span>7</span></label><label><input type="radio" name="combien" value="8"><span>8</span></label></div>
+        </fieldset>
+        <p class="partage__mot" data-mot aria-live="polite">À six, chacun laisse 0,83 € et personne ne discute le pourboire.</p>
+      </div>
     </div>
 
-    <figure class="tablee">
-      <svg class="tablee__svg" viewBox="0 0 400 400" role="img" aria-labelledby="tablee-titre">
-        <title id="tablee-titre">Six joueurs autour d'une table ronde ; un seul téléphone passe de l'un à l'autre.</title>
-        <circle class="tablee__plateau" cx="200" cy="200" r="122"/>
-        <circle class="tablee__lisere" cx="200" cy="200" r="111"/>
-        <circle class="tablee__ronde" cx="200" cy="200" r="94"/>
-        <path class="tablee__fleche" d="M-5-6 3 0-5 6" transform="translate(247 118.6) rotate(30)"/>
-        <path class="tablee__fleche" d="M-5-6 3 0-5 6" transform="translate(153 281.4) rotate(210)"/>
-
-        <g class="place" style="--i:0" transform="translate(200 40)">
-          <circle class="place__halo" r="33"/>
-          <circle class="place__pion" r="26" fill="#A85BE0"/>
-          <text class="place__emoji">🐙</text>
-        </g>
-        <g class="place" style="--i:1" transform="translate(338.6 120)">
-          <circle class="place__halo" r="33"/>
-          <circle class="place__pion" r="26" fill="#2E9BE0"/>
-          <text class="place__emoji">🎈</text>
-        </g>
-        <g class="place" style="--i:2" transform="translate(338.6 280)">
-          <circle class="place__halo" r="33"/>
-          <circle class="place__pion" r="26" fill="#34C759"/>
-          <text class="place__emoji">🌵</text>
-        </g>
-        <g class="place place--face" style="--i:3" transform="translate(200 360)">
-          <circle class="place__halo" r="33"/>
-          <circle class="place__pion" r="26" fill="#E0C93C"/>
-          <text class="place__emoji">🦊</text>
-        </g>
-        <g class="place" style="--i:4" transform="translate(61.4 280)">
-          <circle class="place__halo" r="33"/>
-          <circle class="place__pion" r="26" fill="#17BFA6"/>
-          <text class="place__emoji">🐳</text>
-        </g>
-        <g class="place" style="--i:5" transform="translate(61.4 120)">
-          <circle class="place__halo" r="33"/>
-          <circle class="place__pion" r="26" fill="#E24C5B"/>
-          <text class="place__emoji">🧐</text>
-        </g>
-
-        <g class="telephone">
-          <rect class="telephone__coque" x="178" y="162" width="44" height="76" rx="10"/>
-          <rect class="telephone__ecran" x="181.5" y="167" width="37" height="66" rx="6.5"/>
-          <circle class="telephone__camera" cx="200" cy="164.6" r="1.2"/>
-          <text class="telephone__q" x="200" y="205" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="30">?</text>
-          <rect x="186" y="216" width="8" height="9" rx="2.5" fill="#E9A93C"/>
-          <rect x="196" y="216" width="8" height="9" rx="2.5" fill="#3C9BE0"/>
-          <rect x="206" y="216" width="8" height="9" rx="2.5" fill="#2FBF8F"/>
-        </g>
-      </svg>
-      <figcaption>Un seul téléphone, qui fait le tour de la table.</figcaption>
-    </figure>
-  </section>
-
-  <section class="jeux" aria-labelledby="titre-jeux">
-    <div class="enveloppe jeux__tete">
-      <p class="surtitre">Nos deux premiers jeux</p>
-      <h2 class="titre-section" id="titre-jeux">Deux jeux pour commencer.</h2>
-      <p class="intro">Deux façons de faire parler une tablée : deviner avant les autres, ou oser annoncer ce qu'on sait. Ils sortiront ensemble.</p>
+    <div class="tickets">
+      <article class="ticket-ombre"><div class="ticket ticket--k">
+        <h3><img src="/assets/img/kikoukoi/icone.webp" alt="" width="56" height="56" loading="lazy">Kikoukoi <small>version complète</small></h3>
+        <dl>
+          <div><dt>Cartes</dt><dd>2 000</dd></div>
+          <div><dt>Thèmes</dt><dd>12</dd></div>
+          <div><dt>Niveaux</dt><dd>3</dd></div>
+          <div><dt>Abonnement</dt><dd>aucun</dd></div>
+          <div><dt>Publicité</dt><dd>aucune</dd></div>
+          <div class="ticket__total"><dt>Total</dt><dd>4,99 €</dd></div>
+        </dl>
+        <p>À quatre, c’est <strong>100 parties sans jamais revoir une carte</strong>. Cinq centimes la partie.<a class="renvoi" href="#compte" aria-label="Voir le compte">*</a></p>
+      </div></article>
+      <article class="ticket-ombre"><div class="ticket ticket--c">
+        <h3><img src="/assets/img/capacap/icone.webp" alt="" width="56" height="56" loading="lazy">Capacap <small>version complète</small></h3>
+        <dl>
+          <div><dt>Questions</dt><dd>7 200</dd></div>
+          <div><dt>Thèmes</dt><dd>15</dd></div>
+          <div><dt>Sous-thèmes</dt><dd>près de 700</dd></div>
+          <div><dt>Abonnement</dt><dd>aucun</dd></div>
+          <div><dt>Publicité</dt><dd>aucune</dd></div>
+          <div class="ticket__total"><dt>Total</dt><dd>4,99 €</dd></div>
+        </dl>
+        <p>À quatre, c’est <strong>de quoi remplir 200 parties</strong>. Deux centimes et demi la partie.<a class="renvoi" href="#compte" aria-label="Voir le compte">*</a></p>
+      </div></article>
+      <article class="coupon">
+        <h3>Et d’abord, c’est gratuit.</h3>
+        <p>On télécharge, on joue, on décide ensuite. L’essai offre :</p>
+        <ul>
+          <li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span><strong>80 cartes</strong> de Kikoukoi, sur 4 thèmes</span></li>
+          <li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span><strong>300 questions</strong> de Capacap, sur 5 thèmes</span></li>
+        </ul>
+        <p class="coupon__pub">En échange, une bannière publicitaire reste en bas de l’écran pendant les parties. La version complète l’enlève.</p>
+      </article>
     </div>
 
-    <article class="salle salle--kikoukoi" id="kikoukoi" aria-labelledby="titre-kikoukoi">
-      <div class="enveloppe salle__in">
-        <div class="salle__texte">
-          <p class="salle__genre">Jeu de devinettes · 2 à 8 joueurs</p>
-          <h3 class="salle__nom" id="titre-kikoukoi">Kikoukoi</h3>
-          <p class="cri" aria-label="Ki ? Kou ? Koi ?"><span class="ki">KI ?</span> <span class="kou">KOU ?</span> <span class="koi">KOI ?</span></p>
-          <p class="salle__pitch">Le premier qui trouve marque ce que vaut l'indice. Tout l'art est de trouver tôt.</p>
-          <p>Un arbitre tient le téléphone et lit les indices, du plus flou au plus clair. Trouvée au premier, la réponse vaut 10 points ; au dernier, elle n'en vaut plus qu'un. Attendre d'être sûr, c'est laisser les autres passer devant.</p>
-          <ul class="familles" aria-label="Les trois familles de cartes">
-            <li><b class="ki">KI</b> une personne</li>
-            <li><b class="kou">KOU</b> un lieu</li>
-            <li><b class="koi">KOI</b> une chose</li>
-          </ul>
-          <dl class="boite">
-            <div><dt>Joueurs</dt><dd>2 à 8</dd></div>
-            <div><dt>Téléphone</dt><dd>1 seul</dd></div>
-            <div><dt>Connexion</dt><dd>aucune</dd></div>
-            <div><dt>Cartes</dt><dd>2 000</dd></div>
-          </dl>
-          <div class="actions">
-            <a class="bouton bouton--lampe" href="kikoukoi/">Voir le jeu et l'essayer <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
-          </div>
-        </div>
+    <div class="rayons">
+      <h3>Douze thèmes chez l’un, quinze chez l’autre.</h3>
+      <div class="rayon"><p>Kikoukoi</p><ul><li style="--t:#2e9be0">Géographie, Voyages & Monde</li><li style="--t:#7fbf3c">Nature, Animaux & Environnement</li><li style="--t:#e24c5b">Cinéma, Séries & Animation</li><li style="--t:#a85be0">Musique, Spectacle & Médias</li><li style="--t:#b07a3c">Histoire & Civilisations</li><li style="--t:#17bfa6">Sciences, Médecine & Espace</li><li style="--t:#3cc8e0">Technologie, Inventions & Transports</li><li style="--t:#5b6ce0">Jeux vidéo & Geek</li><li style="--t:#34c759">Sport, Compétition & Exploits</li><li style="--t:#d9713c">Littérature, BD, Mythes & Imaginaire</li><li style="--t:#e0a93c">Arts, Architecture, Mode & Patrimoine</li><li style="--t:#c64f7a">Cuisine, Société & Culture populaire</li></ul></div>
+      <div class="rayon"><p>Capacap</p><ul><li style="--t:#e24c5b">Cinéma &amp; Séries</li><li style="--t:#2e9be0">Géographie</li><li style="--t:#e0c93c">Insolite &amp; Culture G</li><li style="--t:#a85be0">Musique</li><li style="--t:#34c759">Sport</li><li style="--t:#7fbf3c">Animaux</li><li style="--t:#e0a93c">Art &amp; Monuments</li><li style="--t:#e05ba8">Célébrités &amp; People</li><li style="--t:#c64f7a">Cuisine &amp; Gastronomie</li><li style="--t:#b07a3c">Histoire</li><li style="--t:#5b6ce0">Jeux vidéo &amp; Geek</li><li style="--t:#d9713c">Littérature &amp; BD</li><li style="--t:#8c7ae0">Mythologie &amp; Croyances</li><li style="--t:#17bfa6">Sciences &amp; Nature</li><li style="--t:#3cc8e0">Technologie &amp; Web</li></ul></div>
+    </div>
+    <p class="compte" id="compte">* Prix de chaque jeu, toutes taxes comprises ; Google Play affiche le montant exact avant de payer. Kikoukoi : à quatre, en cinq manches, une partie se joue en 20 cartes, et aucune ne revient avant que toutes soient sorties, tous thèmes et niveaux cochés. Capacap : à quatre, en quatre manches, une partie pose 36 questions au plus.</p>
+  </div>
+</section>
 
-        <div class="salle__scene">
-          <div class="k-mini" role="img" aria-label="Écran d'arbitre de Kikoukoi : deux indices lus, la réponse cachée, le génie qui rit.">
-            <div class="k-mini__haut"><span class="k-puce k-puce--koi">KOI</span> Nature, Animaux &amp; Environnement</div>
-            <ol class="k-fil">
-              <li class="est-passe"><span class="k-fil__pts">10</span><span class="k-tuile">Mon système digestif ressemble encore à celui d'un carnivore.</span></li>
-              <li class="est-courant"><span class="k-fil__pts">7</span><span class="k-tuile">Mes petits naissent roses, aveugles et étonnamment minuscules.</span></li>
-              <li><span class="k-fil__pts">4</span><span class="k-tuile"></span></li>
-              <li><span class="k-fil__pts">2</span><span class="k-tuile"></span></li>
-              <li><span class="k-fil__pts">1</span><span class="k-tuile"></span></li>
-            </ol>
-            <div class="k-cartouche"><span>Réponse</span><b>• • •</b></div>
-          </div>
-          <img class="k-genie" src="assets/img/kikoukoi/genie-palier8.webp" alt="" width="248" height="384" loading="lazy">
-        </div>
+<section class="bande bande--ronde studio" id="studio">
+  <div class="in">
+    <div class="studio__haut">
+      <img src="/assets/img/renard.webp" alt="L&#x27;emblème de TitiMar Games : un renard assis devant un soleil couchant" width="724" height="795" class="studio__embleme" loading="lazy" decoding="async">
+      <div>
+        <p class="heure"><time datetime="23:40">23 h 40</time> il faut vraiment qu’on y aille</p>
+        <h2 class="h2">L’écran n’est qu’un prétexte.</h2>
+        <p class="chapo">TitiMar Games est un studio français indépendant. Il fabrique des jeux de société et de soirée, et rien d’autre : des jeux pour des gens réunis dans la même pièce, qui se regardent, se chambrent et réclament la revanche.</p>
+        <p class="chapo">Kikoukoi et Capacap ouvrent la collection. Les suivants garderont la même règle : <strong>un téléphone, une table, et personne sur le côté.</strong></p>
       </div>
+    </div>
+    <article class="notice">
+      <h3>Règle du jeu <span>version maison</span></h3>
+      <dl>
+        <div><dt>But du jeu</dt><dd>Réunir des gens autour d’une table et les faire rire. Les points, on en reparlera demain.</dd></div>
+        <div><dt>Matériel</dt><dd>Un téléphone, une table, de deux à huit personnes. Rien à déballer, rien à trier, aucune pièce perdue sous le canapé.</dd></div>
+        <div><dt>Mise en place</dt><dd>Une minute. Personne ne lit la notice à voix haute : on apprend en jouant.</dd></div>
+        <div><dt>Interdits</dt><dd>Ni compte à créer, ni abonnement. Vos prénoms et vos scores restent chez vous, nous n’en recevons rien.</dd></div>
+        <div><dt>Fin de la partie</dt><dd>Quand les voisins frappent au mur, ou quand le téléphone n’a plus de batterie.</dd></div>
+      </dl>
     </article>
-
-    <article class="salle salle--capacap" id="capacap" aria-labelledby="titre-capacap">
-      <div class="enveloppe salle__in">
-        <div class="salle__texte">
-          <p class="salle__genre">Quiz et enchères · 2 à 8 joueurs</p>
-          <h3 class="salle__nom" id="titre-capacap">Capacap</h3>
-          <p class="ruban">Le quizz des courageux</p>
-          <p class="salle__pitch">On ne gagne pas en sachant tout. On gagne en annonçant juste.</p>
-          <p>Cinq thèmes s'affichent, les questions restent cachées. Chacun annonce combien de bonnes réponses il se sent capable d'aligner, de 1 à 5, ou passe. Le dernier en lice relève le défi : s'il tient parole, il marque et le deuxième perd sa mise. Sinon, c'est l'inverse.</p>
-          <dl class="boite">
-            <div><dt>Joueurs</dt><dd>2 à 8</dd></div>
-            <div><dt>Téléphone</dt><dd>1 seul</dd></div>
-            <div><dt>Connexion</dt><dd>aucune</dd></div>
-            <div><dt>Questions</dt><dd>7 200</dd></div>
-          </dl>
-          <div class="actions">
-            <a class="bouton bouton--bois" href="capacap/">Voir le jeu et l'essayer <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
-          </div>
-        </div>
-
-        <div class="salle__scene">
-          <div class="c-mini" role="img" aria-label="Écran d'enchère de Capacap : cinq thèmes, une mise de 2 en cours, les boutons 3, 4, 5 et Passer.">
-            <p class="c-mini__titre">À toi d'annoncer</p>
-            <p class="c-mini__etat">Mise en cours : <b>2</b>, par Max</p>
-            <ul class="c-paquet">
-              <li><span>Géographie</span><b>Les montagnes</b></li>
-              <li><span>Musique</span><b>Les instruments</b></li>
-              <li><span>Sport</span><b>Le rugby</b></li>
-              <li><span>Insolite</span><b>Les records</b></li>
-              <li><span>Cinéma</span><b>Studio Ghibli</b></li>
-            </ul>
-            <div class="c-offres">
-              <span class="c-offre">3</span>
-              <span class="c-offre">4</span>
-              <span class="c-offre">5</span>
-              <span class="c-offre c-offre--passer">Passer</span>
-            </div>
-          </div>
-          <img class="c-castor" src="assets/img/capacap/castor-pense.webp" alt="" width="237" height="324" loading="lazy">
-        </div>
-      </div>
-    </article>
-  </section>
-
-  <section class="enveloppe ligne" id="principes" aria-labelledby="titre-principes">
-    <div class="ligne__tete">
-      <p class="surtitre">Notre ligne</p>
-      <h2 class="titre-section" id="titre-principes">Ce qui guide chacun de nos jeux.</h2>
+    <div class="ecrire">
+      <h3>Une idée, un bug, une réponse contestable ?</h3>
+      <p>Écrivez-nous. C’est la personne qui fabrique les jeux qui répond.</p>
+      <a class="bouton" href="mailto:titimar.games@gmail.com"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.4"/><path d="M3.8 7.4l8.2 5.8 8.2-5.8"/></svg>titimar.games@gmail.com</a>
     </div>
-    <ul class="principes">
-      <li class="principe">
-        <svg class="ico" aria-hidden="true"><use href="#i-tablee"/></svg>
-        <h3>Un téléphone pour toute la table</h3>
-        <p>Personne n'installe rien, personne ne reste sur la touche : un seul appareil suffit, il passe de main en main. Les regards se croisent au lieu de plonger chacun dans son écran.</p>
-      </li>
-      <li class="principe">
-        <svg class="ico" aria-hidden="true"><use href="#i-hors-ligne"/></svg>
-        <h3>Rien ne quitte votre téléphone</h3>
-        <p>Pas de compte, et le jeu tourne entièrement hors ligne. Joueurs, scores et parties restent sur l'appareil. En chalet comme dans le train, on joue.</p>
-      </li>
-      <li class="principe">
-        <svg class="ico" aria-hidden="true"><use href="#i-billet"/></svg>
-        <h3>Un essai gratuit, puis un seul achat</h3>
-        <p>Chaque jeu s'essaie gratuitement, avec une partie de son contenu et un bandeau publicitaire. Si la table accroche, un achat unique débloque tout et retire la publicité. Ni abonnement, ni monnaie virtuelle.</p>
-      </li>
-      <li class="principe">
-        <svg class="ico" aria-hidden="true"><use href="#i-main"/></svg>
-        <h3>Des règles qui s'apprennent en jouant</h3>
-        <p>Les règles se découvrent en manipulant de petites démonstrations, pas en lisant un livret. La première partie démarre en quelques minutes, même avec des invités qui découvrent.</p>
-      </li>
-    </ul>
-  </section>
+  </div>
+</section>
 
-  <section class="studio" id="studio" aria-labelledby="titre-studio">
-    <div class="enveloppe studio__in">
-      <img class="studio__renard" src="assets/img/renard.webp" alt="L'emblème de TitiMar Games : un renard devant un soleil couchant et des sapins." width="724" height="795" loading="lazy">
-      <div class="studio__texte">
-        <p class="surtitre">Le studio</p>
-        <h2 class="titre-section" id="titre-studio">Des jeux pour se retrouver.</h2>
-        <p><strong>TitiMar Games est un studio français indépendant, spécialisé dans les jeux de société et de soirée.</strong> Nous concevons des jeux qui se jouent autour d'une table, entre amis, entre collègues ou en famille, et qui donnent une bonne raison de lever les yeux de son téléphone… en n'en gardant qu'un.</p>
-        <p>Notre façon de faire : des règles courtes, des parties qui démarrent vite, un contenu écrit et relu à la main, et des réglages pour que chaque tablée trouve son rythme, des curieux aux plus aguerris.</p>
-        <h3>Où l'on va</h3>
-        <p>Kikoukoi et Capacap ouvrent le catalogue, d'abord sur Android. D'autres jeux de soirée suivront, avec la même règle : un seul téléphone, et toute la table dans la partie.</p>
-        <h3>Pourquoi un renard ?</h3>
-        <p>Parce qu'un bon jeu de soirée demande un peu de ruse. Vous le retrouverez d'ailleurs, coiffé d'un turban, dans la lampe de Kikoukoi.</p>
+<section class="bande derniere" id="derniere">
+  <div class="derniere__lune" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="in">
+    <p class="heure"><time datetime="00:12">00 h 12</time> les manteaux sont mis, et pourtant</p>
+    <h2 class="h2">Allez, une dernière ?</h2>
+    <div class="derniere__jeux">
+      <div>
+        <a class="derniere__lien" href="/kikoukoi/"><img src="/assets/img/renard/suppliant-400.webp" srcset="/assets/img/renard/suppliant-400.webp 289w, /assets/img/renard/suppliant-760.webp 550w" sizes="(max-width: 700px) 42vw, 260px" alt="" width="550" height="760" loading="lazy" decoding="async"><span class="conte">Kikoukoi</span></a>
+        <div class="magasins "><span class="bientot"><i aria-hidden="true"></i>Bientôt sur Google Play</span></div>
+      </div>
+      <div>
+        <a class="derniere__lien" href="/capacap/"><img src="/assets/img/castor/pouce-400.webp" srcset="/assets/img/castor/pouce-400.webp 429w, /assets/img/castor/pouce-760.webp 815w" sizes="(max-width: 700px) 46vw, 290px" alt="" width="815" height="760" loading="lazy" decoding="async"><span class="enchere">Capacap</span></a>
+        <div class="magasins "><span class="bientot"><i aria-hidden="true"></i>Bientôt sur Google Play</span></div>
       </div>
     </div>
-  </section>
-
-  <section class="enveloppe contact" id="contact" aria-labelledby="titre-contact">
-    <div class="contact__in">
-      <p class="surtitre">Contact</p>
-      <h2 class="titre-section" id="titre-contact">Une question, une idée, un souci d'achat ?</h2>
-      <a class="contact__adresse" href="mailto:titimar.games@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-courrier"/></svg><span>titimar.games@gmail.com</span></a>
-      <p>Nous répondons à chaque message. Pour un achat, indiquez le jeu concerné et la date : la réponse n'en sera que plus rapide.</p>
-    </div>
-  </section>
+  </div>
+</section>
 
 </main>
-
 <footer class="pied">
-  <div class="enveloppe pied__in">
-    <div class="pied__marque">
-      <a class="marque" href="./" aria-label="TitiMar Games, accueil">
-        <img class="marque__renard" src="assets/img/renard-400.webp" alt="" width="364" height="400" loading="lazy">
-        <span class="marque__mot" aria-hidden="true"></span>
-      </a>
-      <p>Jeux de société et de soirée pour smartphone.</p>
-    </div>
-    <nav aria-labelledby="pied-jeux">
-      <h2 id="pied-jeux">Les jeux</h2>
-      <ul>
-        <li><a href="kikoukoi/">Kikoukoi</a></li>
-        <li><a href="capacap/">Capacap</a></li>
-      </ul>
+  <div class="pied__in">
+    <a class="pied__marque" href="/" aria-label="TitiMar Games, l'accueil"><svg class="mot" viewBox="0 0 666 230" role="img" aria-label="TitiMar Games"><path fill-rule="evenodd" d="M487.8 229C481.8 228.4 477.6 226.5 473.3 222.4C470.9 220 471.1 219.4 475.8 214.7C477.6 212.9 477.5 212.9 479.8 214.8C487.6 221.2 498.5 220.8 498.5 214.1C498.5 211.4 496.8 210.2 489.5 208.1C478.9 205 475.9 203 473.8 197.4C469 184.5 485.2 173.4 499.7 179.7C504 181.5 508 184.3 508 185.4C508 185.8 504.3 190.5 503.2 191.6C502.2 192.5 501.5 192.4 499.6 190.9C492.8 185.4 482.5 187.1 484 193.5C484.4 195.5 486.3 196.6 491.8 198.1C505.1 201.8 509 205.3 509.1 213.6C509.1 222.5 500.3 230 490.5 229.2C490.3 229.2 489.1 229.1 487.8 229ZM172 228.5C146 222.9 145.9 185.4 171.9 178.6C179.2 176.7 189.5 179.1 194.7 183.8C197.2 186.1 197.1 186.3 193 190.6C190.5 193.2 190.2 193.2 188.1 191.6C181.9 186.6 173.6 186.6 168.3 191.5C156.7 202.2 165.9 222 181 218.9C186.1 217.8 188 216.1 188 212.8C188 209.7 188.3 209.8 182.9 209.7C177.4 209.5 177.8 209.8 177.8 205.2C177.8 201.3 177.9 200.9 179.1 200.5C180.4 200.1 196.7 200.4 197.4 200.9C198.2 201.5 198.2 201.7 198.2 211.1L198.2 219.9L196.4 221.6C189.9 227.7 180.6 230.4 172 228.5ZM232.3 228.1C231.6 227.6 231.6 226.2 232.4 224.6C232.7 223.9 233 223.3 233 223.2C233 223.1 233.2 222.5 233.5 221.9C233.7 221.3 234.2 220.1 234.6 219.2C234.9 218.3 235.4 217.3 235.6 216.9C235.8 216.5 236 216 236 215.8C236 215.6 236.2 215.1 236.5 214.6C236.8 214.1 237 213.5 237 213.3C237 213.2 237.2 212.5 237.5 211.9C237.8 211.4 238.5 209.5 239.1 207.9C240.3 204.8 240.9 203.4 241.3 202.7C241.4 202.5 242.7 199.1 244.3 195.1C247 188.4 247.9 186.2 248.5 184.9C248.7 184.4 249.3 182.9 249.8 181.3C250.7 178.9 253.6 178.2 259.2 178.9C260.5 179 262 180.5 262 181.7C262 181.9 262.2 182.4 262.4 182.8C262.6 183.3 262.9 184.1 263.1 184.6C263.3 185.2 263.7 186.2 264 186.9C264.3 187.7 264.7 188.8 265 189.5C265.3 190.2 265.7 191.3 266 192C266.3 192.7 266.7 193.8 267 194.5C267.3 195.2 267.7 196.3 268 197.1C268.3 197.8 268.7 198.8 268.9 199.4C269.1 199.9 269.4 200.7 269.6 201.2C269.8 201.6 270 202 270 202.2C270 202.3 270.2 202.8 270.5 203.4C270.8 203.9 271 204.5 271 204.6C271 204.8 271.2 205.3 271.5 205.9C271.7 206.4 272.2 207.6 272.5 208.4C272.8 209.2 273.3 210.4 273.5 211.1C273.8 211.7 274.2 212.8 274.5 213.5C274.8 214.2 275.2 215.3 275.5 215.9C275.8 216.6 276.3 217.9 276.6 218.9C277 219.8 277.4 221 277.6 221.4C277.8 221.8 278.3 222.9 278.6 223.8C278.9 224.7 279.4 225.7 279.6 226.1C280.5 227.9 279.2 228.5 274.3 228.5C269.7 228.5 269.5 228.4 268.6 226.4C267.2 223.1 267 222.7 267 222.4C267 222.2 266.7 221.3 266.2 220.5L265.5 219L256 219C245 219 245.6 218.9 244.7 221.3C244.3 222.3 243.8 223.7 243.5 224.4C243.3 225.1 243 225.9 242.9 226.2C242.5 228.2 241.6 228.5 237.1 228.5C233.7 228.5 232.8 228.4 232.3 228.1ZM315.6 228.3C314 227.6 314.1 229.3 314.2 203.6C314.2 177.8 314.1 179.2 315.8 178.9C316.2 178.8 318.3 178.8 320.5 178.9C325.2 179.1 324.8 178.9 326.8 182.4C327.4 183.6 328.1 184.8 328.3 185C328.4 185.2 328.7 185.8 329 186.2C329.2 186.7 329.8 187.8 330.2 188.6C331.3 190.5 332.4 192.6 333.4 194.4C334.6 196.7 336.3 199.7 337 201.1C337.4 201.8 337.9 202.8 338.1 203.2C339.1 205.3 339.5 205.4 340.4 203.6C340.8 202.8 341.8 201 342.6 199.6C343.4 198.2 344 196.9 344 196.8C344 196.7 344.1 196.5 344.3 196.3C344.6 196 345.9 193.7 347.1 191.5C347.4 190.9 348 189.6 348.5 188.8C349 187.9 349.8 186.5 350.2 185.7C350.6 185 351.3 183.7 351.8 182.9C352.2 182.1 352.7 181.2 352.9 181C353.9 179.1 354.1 179.1 358.5 178.9C365.6 178.6 364.7 175.4 364.7 203.3C364.8 231.5 365.4 228.5 359.3 228.5C353.8 228.5 354.3 229.9 354.3 212.9C354.4 200.4 354.3 199.2 354 199.2C353.5 199.3 353.3 199.5 352.5 201.2C352.2 202 351.5 203.3 350.9 204.1C350.4 204.8 350 205.5 350 205.6C350 205.7 349.1 207.3 348.1 209.2C347 211.1 345.8 213.2 345.4 214C345 214.8 344.4 215.8 344.1 216.4C343.8 216.9 343.3 217.8 343 218.2C342.2 219.7 338.5 220.4 336.8 219.5C336.4 219.3 332.4 212.6 330.4 208.8C329.7 207.3 329 206 327.9 204.2C327.5 203.6 326.9 202.5 326.6 201.8C325.6 199.8 325 199 324.6 199C324.2 199 323.9 199.7 324.2 200C324.3 200.3 324.3 227.1 324.1 227.6C323.8 228.4 317.2 228.9 315.6 228.3ZM403.8 228.2C402.7 227.8 402.7 227.6 402.8 203.2C402.9 181.1 402.9 179.7 403.3 179.3C403.8 178.9 432.7 178.5 434.9 178.9C436.2 179.1 436.5 179.9 436.5 183.7C436.5 188.7 437.7 188.2 424.4 188.2C413.9 188.2 413.5 188.3 413.3 188.7C412.8 189.5 412.9 197.9 413.3 198.2C413.6 198.4 416.4 198.5 423 198.5C434.6 198.5 433.8 198.1 433.8 203.2C433.8 208.3 434.5 208 423 208C414.2 208 413.5 208 413.3 208.4C412.9 209.2 412.9 218.1 413.3 218.6C413.7 218.9 415.4 218.9 424.5 219C430.4 219 435.4 219.1 435.6 219.2C437.4 219.9 437.2 227.6 435.3 228.3C434.5 228.6 404.6 228.6 403.8 228.2ZM262 208.9C262 208.7 261.8 208 261.5 207.4C261.3 206.8 260.8 205.7 260.5 204.9C260.2 204.1 259.8 202.9 259.5 202.3C259.2 201.7 259 201.1 259 201C259 200.8 258.8 200.2 258.5 199.7C257.7 197.8 256.8 195.2 256.8 194.8C256.8 193.8 256 193.4 255.5 194C255.2 194.3 255 194.7 255 195C255 195.2 254.8 195.7 254.6 196.1C254.4 196.5 253.9 197.6 253.6 198.5C253.3 199.4 252.8 200.7 252.5 201.4C252.2 202.1 252 202.7 252 202.9C252 203 251.8 203.6 251.5 204.1C251.2 204.7 251 205.3 251 205.5C251 205.7 250.7 206.5 250.3 207.3C249.3 209.6 249.2 209.5 256.1 209.4C261.5 209.4 261.9 209.3 262 208.9ZM14.2 205.5C6.2 205.4 6.1 205.4 5 204.1C3.7 202.7 4.4 199.8 6.3 198.9C7.5 198.2 115.9 198.3 117.2 199C119.9 200.4 119.7 204.2 116.9 205.4C116.1 205.7 31.7 205.8 14.2 205.5ZM546.3 205.2C543.8 204 543.7 200.4 546 199C547.2 198.3 655.3 198.2 656.5 198.9C658.8 200.3 658.8 203.9 656.5 205.1C655.3 205.7 547.6 205.9 546.3 205.2ZM502.9 151C499.7 150.7 494.7 149.5 492.3 148.5C491.7 148.2 491.1 148 491 148C489.2 148 481.3 142.7 478.5 139.6C471.2 131.4 468 116.3 471.6 106.8C471.8 106.3 472 105.5 472.1 105.1C474.5 94.1 488.6 85 505.8 83.2C516.4 82.2 520.2 82.3 535.6 84C541.3 84.6 541 84.8 540.4 81.6C539.2 74.5 534.3 69.8 526.4 68C519.6 66.4 507.4 67.6 500.2 70.7C499.9 70.9 498.8 71.3 497.9 71.6C495.7 72.5 494 73.2 493.4 73.5C487.8 76.7 484.4 75.9 482.6 71.1C482.2 70 481.5 68.3 481.1 67.2C479.6 64 479.3 63.4 478.6 61.8C478.3 60.9 477.8 59.8 477.6 59.5C476.6 57.5 477.3 55.3 479.6 53.8C480.7 53 487.6 49 487.9 49C487.9 49 488.8 48.6 489.8 48.1C495 45.7 500.1 44 504.8 43.1C505.8 42.9 507.2 42.7 507.8 42.5C515.7 40.7 532.1 41.3 539.4 43.7C559.1 49.9 568.4 61.4 570 81.3C570.6 89.5 570.2 146 569.5 147C567.8 149.4 567.7 149.5 555.6 149.5C542 149.5 541.6 149.3 541.4 142.6C541.3 139.7 540.9 139.1 539.9 140.3C538.7 141.7 534 144.9 531 146.4C530.2 146.7 529.2 147.2 528.7 147.5C528.2 147.8 527.6 148 527.3 148C527.1 148 526.6 148.2 526.2 148.4C522.5 150.3 510.2 151.7 502.9 151ZM212.1 150.9C211.8 150.8 210.7 150.6 209.5 150.4C203.7 149.3 198.5 147.2 194.6 144.3C193.1 143.1 189.2 138.9 188.5 137.6C188.1 136.8 187.5 136 187.4 135.8C186.2 134.2 183.8 127.5 182.9 123.1C182.8 122.4 182.6 112.1 182.6 96.3C182.5 82.2 182.4 70.6 182.4 70.5C182.3 70.4 179.7 70.3 176.7 70.2C167.7 70 168 70.4 167.9 57C167.9 46.6 167.9 46.7 169.3 45.1C170.5 43.7 170.9 43.7 176.6 43.5C183.3 43.3 182.5 44.9 182.5 32C182.5 14.7 181.2 16 197.6 15.9C213.7 15.9 212.1 14.2 212.2 30.8C212.4 42.9 212.4 42.9 213 43.2C213.4 43.4 216.6 43.5 224.4 43.5C240.7 43.5 239.8 42.7 239.8 56.7C239.8 71.1 240.7 70.2 224 70.2C215.7 70.2 212.8 70.3 212.6 70.5C212 71.1 212.1 113.9 212.6 116.2C214.3 123.6 221.3 125.8 232.1 122.2C235.5 121.1 238 122.5 238 125.7C238 126.4 238.2 127.5 238.4 128.4C238.5 129.2 238.8 130.6 238.9 131.4C238.9 132.2 239.2 133.9 239.5 135.2C239.8 136.6 240 138 240 138.5C240 138.9 240.2 140.1 240.4 141C241 143.5 239.8 146.3 237.9 146.9C237.6 147 236.9 147.2 236.4 147.5C234.9 148.1 233.8 148.5 232.2 148.9C231.5 149.1 230.5 149.4 230.1 149.5C226.9 150.5 214.7 151.4 212.1 150.9ZM43.8 149.1C42.5 148.7 41.4 147.8 40.7 146.4C40.3 145.5 40.2 144.2 40.2 91C40.2 36.5 40.2 36.5 39.6 35.9C38.9 35.3 38.9 35.3 21.5 35.2C-1.7 35.1 0.4 36.5 0.5 21C0.5 8.6 0.6 8.2 3.9 6.5C5.7 5.6 105.1 5.7 107 6.7C109.9 8.2 109.9 7.8 109.9 20.2C110.1 36.7 112.2 35.1 89.5 35.2C72.4 35.3 72.4 35.3 71.7 35.9C71 36.6 71 36.6 71 90.8C71 150.6 71.1 145.8 69.4 147.7C67.8 149.5 67.5 149.5 55.4 149.5C47.2 149.5 44.6 149.4 43.8 149.1ZM125.6 149.2C124.6 148.8 123.3 147.6 122.7 146.4C122 144.8 122 48.2 122.7 46.6C124.1 43.6 124.5 43.5 137.2 43.5C150.2 43.5 150.6 43.6 151.9 46.7C152.4 47.7 152.4 144 152 145.6C151.6 147.1 149.7 148.8 148 149.2C146.3 149.6 126.7 149.6 125.6 149.2ZM261 149.1C259.6 148.7 258.2 147.3 257.8 145.8C257.4 144.4 257.4 49 257.8 47.3C258.7 43.8 259.8 43.5 272.7 43.5C285.3 43.5 286.2 43.7 287.2 47.2C287.7 48.9 287.6 144.3 287.1 145.8C286.6 147.3 285.2 148.7 283.7 149.1C281.9 149.7 262.7 149.6 261 149.1ZM313.9 149.2C312.6 148.7 311.1 147.2 310.8 145.9C310.4 144.3 310.4 11.5 310.7 10C311.1 8.6 312.1 7.5 313.7 6.6C315.4 5.7 338.3 5.7 340.1 6.6C342.9 8 342.8 7.9 348.3 18.8C350 22.2 351.7 25.4 352.1 26.1C352.5 26.8 354.2 30.2 356 33.6C357.8 37.1 359.8 40.9 360.5 42.2C361.2 43.6 362.6 46.3 363.6 48.4C364.7 50.4 366.2 53.4 367 54.9C369.2 59 369.4 59.4 372.9 66.1C375.8 71.9 378 76.1 379.6 79.1C380 79.8 380.2 80.5 380.2 80.6C380.2 82.3 381.6 81.8 382.6 79.7C383.1 78.7 384 77 384.5 76C385.1 75 386.7 72 388 69.4C389.3 66.8 390.8 64 391.2 63.2C391.6 62.5 392.3 61.2 392.8 60.4C393.2 59.5 394.7 56.7 396 54.1C397.3 51.5 399 48.2 399.7 46.9C400.5 45.5 402.2 42.1 403.6 39.4C406.1 34.5 408.6 29.7 410 27.1C410.4 26.4 411.8 23.7 413.1 21.1C414.4 18.5 416.2 15.1 417 13.6C417.8 12.1 418.7 10.5 418.9 10.1C419.3 9.2 421.2 7 421.6 7C421.7 7 422.2 6.8 422.6 6.6C423.9 5.8 446.7 5.8 448.5 6.5C450.1 7.2 450.9 8.1 451.5 9.8C452.3 12.1 452.3 143.8 451.5 145.8C450.1 149.4 449.7 149.5 436.3 149.5C424.9 149.5 424.5 149.4 423.1 148.2C421.2 146.7 421.4 150.3 421.2 107.5C421.1 69.8 421.1 69.1 420.6 69.1C420.3 69.1 420.1 69.4 420 69.8C419.8 70.4 418.4 73 417.1 75.1C416.8 75.7 416.3 76.6 416 77.1C415.7 77.7 415.2 78.7 414.8 79.4C412.9 82.6 411.6 85.1 411 86.5C410.9 86.8 410.2 88 409.6 89.1C409 90.2 408.3 91.6 408 92.1C407.7 92.7 407.2 93.6 406.9 94.1C406 95.8 403.6 100.2 402.1 103.1C401.3 104.6 400.4 106.4 400 107.1C399.7 107.7 399 108.9 398.6 109.7C398.2 110.5 397.5 111.8 397 112.6C396.6 113.5 395.1 116.2 393.9 118.6C389.7 126.8 390.3 126.5 380.9 126.5C372.1 126.6 372 126.6 369.1 120.8C368.3 119.2 367.1 117.1 366.6 116.1C365 113.3 359.8 103.2 356.6 97C356 95.8 355.4 94.7 355.2 94.4C355.1 94.2 354.9 93.8 354.8 93.6C354.6 93.3 354.2 92.5 353.7 91.8C353.3 91 352.4 89.4 351.7 88.1C351.1 86.9 350.1 85 349.5 83.9C348.9 82.8 347.8 80.8 347.1 79.4C346.4 78 345.5 76.3 345.1 75.6C344.2 74.3 342.1 70.2 341.9 69.4C341.8 69.2 341.6 69 341.3 69C340.9 69.1 340.9 71.2 340.8 107.3C340.7 144.5 340.7 145.4 340.2 146.4C339.6 147.8 338.5 148.7 337.1 149.1C335.6 149.6 315.4 149.6 313.9 149.2ZM595.1 149.2C594.1 148.9 593.1 147.9 592.4 146.6C591.8 145.5 591.4 49.5 592 47.3C592.9 43.8 594 43.5 606.6 43.5C621.3 43.5 621.4 43.6 621.6 51.9C621.6 56.4 621.9 56.7 623.3 54.4C625.2 51.5 630.7 47.1 635 45C643.6 40.8 652.4 40.4 662.3 43.9C664.8 44.8 666.8 48 665.6 49.3C665.4 49.5 665 50.7 664.8 52C664.5 53.3 663.9 56 663.4 58C662.9 60 662 63.9 661.4 66.6C659.7 73.9 658.9 74.7 654.8 72.9C641.1 67.1 626.5 74.3 622.9 88.6C621.8 93.2 621.8 94 621.8 120.3C621.8 144.1 621.7 145.3 621.3 146.3C620.7 147.6 619.3 148.9 618.1 149.2C616.8 149.6 596.2 149.6 595.1 149.2ZM521.6 126.3C533.4 124.1 540.8 117.1 540.8 108C540.8 105.2 541 105.4 535.6 105C533.3 104.8 530 104.6 528.2 104.5C508.8 103.1 500.2 106.6 500.1 115.8C500.1 121.2 503.6 124.8 510.1 126.1C511.2 126.4 512.2 126.6 512.2 126.6C512.6 127 519.4 126.7 521.6 126.3ZM133.8 34.1C132.9 33.9 130 32.8 129.3 32.3C125.8 30.2 124.1 28.6 122.8 26C118.4 17.8 121.6 6.9 129.6 3.1C142.6 -3.2 156.6 7.8 153.3 21.9C151.3 30.1 142.3 35.8 133.8 34.1ZM268.4 34C259.2 31.8 253.5 21.8 256.5 12.9C257.9 8.6 260.8 4.9 263.9 3.4C264.7 3 265.6 2.6 265.8 2.5C269.3 0.7 276.4 1 280 3.3C280.2 3.4 280.8 3.7 281.3 4C282.6 4.7 285.3 7.4 286 8.7C286.3 9.2 286.6 9.8 286.7 10C287.3 11 288 12.7 288 13.2C288 13.4 288.2 14.5 288.4 15.5C290.7 26.3 279.6 36.6 268.4 34Z"/></svg></a>
+    <nav aria-label="Pied de page">
+      <div><strong>Les jeux</strong><a href="/kikoukoi/">Kikoukoi</a><a href="/capacap/">Capacap</a><a href="/#prix">Le prix</a></div>
+      <div><strong>Un coup de main</strong><a href="/aide.html">Aide et contact</a><a href="/aide.html#restaurer">Retrouver un achat</a><a href="mailto:titimar.games@gmail.com">Nous écrire</a></div>
+      <div><strong>Les règles écrites en petit</strong><a href="/mentions-legales.html">Mentions légales</a><a href="/conditions.html">Conditions de vente</a><a href="/kikoukoi/confidentialite.html">Confidentialité de Kikoukoi</a><a href="/capacap/confidentialite.html">Confidentialité de Capacap</a></div>
     </nav>
-    <nav aria-labelledby="pied-infos">
-      <h2 id="pied-infos">Informations</h2>
-      <ul>
-        <li><a href="mentions-legales.html">Mentions légales</a></li>
-        <li><a href="conditions.html">Conditions générales d'utilisation et de vente</a></li>
-        <li><a href="kikoukoi/confidentialite.html">Confidentialité de Kikoukoi</a></li>
-        <li><a href="capacap/confidentialite.html">Confidentialité de Capacap</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <div class="pied__fin">
-      <span>© 2026 TitiMar Games</span>
-      <span>Ce site ne dépose aucun cookie et ne mesure pas votre visite.</span>
-      <span>Android et Google Play sont des marques de Google LLC.</span>
-    </div>
+    <p class="pied__legal">© 2026 TitiMar Games, Thibaut Siniecki EI, SIREN 895 004 406. Android et Google Play sont des marques de Google LLC. Ce site ne dépose aucun cookie : il n’y a donc rien à accepter.</p>
   </div>
 </footer>
+<script type="module" src="/assets/js/commun.js?v=ffab284c"></script>
+<script type="module" src="/assets/js/accueil.js?v=ffab284c"></script>
 </body>
 </html>

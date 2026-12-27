@@ -1,0 +1,81 @@
+/* ------------------------------------------- 20 h 30, le coucher du soleil -- */
+.ciel { position: relative; overflow: clip; isolation: isolate; background: var(--feu-1); padding-top: clamp(104px, 9.5vw, 138px); }
+.soleil { position: absolute; z-index: -3; left: 72%; top: 64%; width: 0; height: 0; }
+.soleil i { position: absolute; border-radius: 50%; translate: -50% -50%; width: var(--d); aspect-ratio: 1; background: var(--c); }
+.soleil i:nth-child(1) { --d: max(2150px, 150vw); --c: var(--feu-2); }
+.soleil i:nth-child(2) { --d: max(1660px, 116vw); --c: var(--feu-3); }
+.soleil i:nth-child(3) { --d: max(1220px, 86vw); --c: var(--feu-4); }
+.soleil i:nth-child(4) { --d: max(860px, 61vw); --c: var(--feu-5); }
+.soleil i:nth-child(5) { --d: max(560px, 40vw); --c: var(--feu-6); }
+.soleil i:nth-child(6) { --d: max(320px, 23vw); --c: var(--feu-7); }
+.paysage { position: absolute; z-index: -1; left: 50%; bottom: -1px; translate: -50%; width: max(100%, 1180px); max-width: none; height: auto; }
+
+.accueil { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 56px); align-items: center; padding-bottom: clamp(150px, 17vw, 270px); }
+.accueil h1 { font: 800 clamp(45px, 7vw, 106px)/.97 var(--studio); letter-spacing: -.045em; margin-top: .22em; }
+.un { position: relative; display: inline-block; white-space: nowrap; }
+.un__tel {
+  display: inline-block; position: relative; background: var(--feu-7); border: .075em solid var(--encre); border-radius: .25em; padding: .05em .2em .07em .17em; line-height: .92;
+  rotate: -5deg; letter-spacing: -.03em; margin-left: .03em; transform-origin: 40% 90%;
+}
+.un__tel::before { content: ""; position: absolute; left: 50%; top: .055em; width: .22em; height: .05em; border-radius: 9px; background: var(--encre); translate: -50%; }
+.accueil .un__mot { position: absolute; left: calc(100% + .5em); bottom: .5em; font: 640 clamp(14px, 1.1vw, 17px)/1.2 var(--texte-f); letter-spacing: 0; rotate: -5deg; white-space: nowrap; }
+.accueil .chapo { margin-top: 1.15em; max-width: 29em; font-weight: 480; }
+.accueil__faits { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 24px; font-weight: 680; }
+.accueil__faits li { display: flex; align-items: center; gap: .5em; }
+.accueil__faits .ico { color: var(--encre); }
+.accueil__act { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 28px; align-items: center; }
+
+.affiches { display: flex; justify-content: center; padding-top: clamp(56px, 5.6vw, 84px); }
+.aff { flex: 0 1 312px; display: grid; justify-items: center; gap: 26px; min-width: 0; }
+.aff--k { z-index: 2; margin-right: clamp(5px, .7vw, 10px); }
+.aff--c { margin-top: 34px; margin-left: clamp(5px, .7vw, 10px); }
+.aff__carte {
+  position: relative; display: flex; flex-direction: column; justify-content: flex-end; width: 100%; aspect-ratio: .73; isolation: isolate; text-decoration: none;
+  border: clamp(4px, .4vw, 5.5px) solid var(--encre); border-radius: clamp(22px, 2.2vw, 32px); padding: clamp(13px, 1.4vw, 22px); transition: rotate .35s var(--ressort), translate .35s var(--ressort);
+}
+.aff--k .aff__carte { rotate: -4.5deg; background: #141032; color: #f4f1ff; }
+.aff--c .aff__carte { rotate: 4.5deg; background: #fbf6ec; }
+.aff__carte:hover { rotate: 0deg; translate: 0 -8px; }
+.aff__fond { position: absolute; inset: 0; z-index: -2; border-radius: clamp(18px, 1.8vw, 26px); }
+.aff--k .aff__fond { background: radial-gradient(circle at 50% 39%, #6048c0 0 17%, #47349a 17.4% 30%, #322676 30.4% 45%, #231b54 45.4% 62%, #171239 62.4%); }
+.aff--c .aff__fond { background: radial-gradient(circle at 50% 39%, #eab75b 0 17%, #f2cb83 17.4% 30%, #f6ddab 30.4% 45%, #f9e9cd 45.4% 62%, #fbf6ec 62.4%); }
+.aff__carte img { position: absolute; z-index: -1; left: 50%; bottom: 27%; translate: -50%; height: 84%; width: auto; max-width: none; }
+.aff--c .aff__carte img { bottom: 28%; height: 78%; translate: -48%; }
+.aff__carte strong { font-size: clamp(25px, 2.7vw, 40px); line-height: 1; }
+.aff--k strong { font-family: var(--conte); font-weight: 700; letter-spacing: .01em; }
+.aff--c strong { font-family: var(--enchere); font-weight: 700; letter-spacing: -.02em; color: #9c5a00; }
+.aff__carte span { font-size: clamp(14.5px, 1.2vw, 17.5px); line-height: 1.28; font-weight: 560; margin-top: .45em; }
+.affiches .magasins { justify-content: center; }
+.affiches .bientot { background: var(--encre); color: #fff; box-shadow: none; white-space: nowrap; font-size: clamp(13.5px, 1vw, 16px); }
+
+@media (max-width: 860px) {
+  .ciel { padding-top: 96px; }
+  .soleil { left: 50%; top: 76%; }
+  .accueil { grid-template-columns: 1fr; padding-bottom: 176px; }
+  .accueil .un__mot { white-space: normal; width: 7.6em; bottom: .3em; }
+  .affiches .bientot { white-space: normal; text-align: left; font-size: 14px; border-radius: 18px; padding: .65em .95em; max-width: 9.6em; }
+  .affiches { padding-top: 58px; }
+  .aff { gap: 20px; }
+  .aff__carte img { bottom: 34%; height: 76%; }
+  .aff--c .aff__carte img { bottom: 32%; height: 72%; }
+  .aff--c { margin-top: 22px; }
+  .accueil .chapo { font-size: 18px; }
+  .accueil__faits { gap: 4px 18px; margin-top: 16px; font-size: 16px; }
+  .accueil__act { margin-top: 20px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .un__tel { animation: vibre 1.1s 1.2s both; }
+  .un__tel:hover, .un__tel.sonne { animation: vibre-encore .9s; }
+  .aff--k .aff__carte { animation: pose-k .8s var(--ressort) backwards; }
+  .aff--c .aff__carte { animation: pose-c .8s .12s var(--ressort) backwards; }
+  @supports (animation-timeline: scroll()) {
+    .soleil { animation: coucher linear both; animation-timeline: scroll(root); animation-range: 0 95vh; }
+    .ciel::after { content: ""; position: absolute; inset: 0; z-index: -2; background: #2a0f2e; opacity: 0; animation: tombe linear both; animation-timeline: scroll(root); animation-range: 10vh 100vh; }
+  }
+}
+@keyframes vibre { 0%, 60%, 100% { transform: none; } 6%, 18%, 30%, 42% { transform: rotate(-4deg) translateX(-.012em); } 12%, 24%, 36%, 48% { transform: rotate(4deg) translateX(.012em); } }
+@keyframes vibre-encore { 0%, 100% { transform: none; } 10%, 30%, 50%, 70% { transform: rotate(-4deg); } 20%, 40%, 60%, 80% { transform: rotate(4deg); } }
+@keyframes pose-k { from { rotate: -13deg; translate: -30px 46px; } }
+@keyframes pose-c { from { rotate: 13deg; translate: 30px 46px; } }
+@keyframes coucher { to { translate: 0 46vh; } }
+@keyframes tombe { to { opacity: .62; } }

@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /source/
+Disallow: /outils/
 
 Sitemap: https://titimar-games.github.io/sitemap.xml

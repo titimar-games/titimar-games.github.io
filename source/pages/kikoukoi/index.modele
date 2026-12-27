@@ -1,0 +1,127 @@
+nom: kikoukoi
+titre: Kikoukoi, le jeu de devinettes où il faut trouver tôt
+description: Une personne, un lieu ou une chose : devinez avant tout le monde. Kikoukoi se joue de 2 à 8 sur un seul téléphone, sans connexion. Essayez une vraie carte dans votre navigateur.
+partage: kikoukoi
+univers: u-nuit
+couleur: #0c0a1e
+polices: fraunces-700 figtree-var
+scripts: commun kikoukoi
+jeu: kikoukoi
+---
+<section class="kh nuit">
+  <div class="in kh__in">
+    <h1 class="kh__nom" aria-label="Kikoukoi"><span style="--f:var(--ki)">Ki<small>une personne</small></span><span style="--f:var(--kou)">kou<small>un lieu</small></span><span style="--f:var(--koi)">koi<small>une chose</small></span></h1>
+    <div class="kh__scene">
+      <div class="kh__halo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      {{ image('renard/accueil', alt='Le renard génie de Kikoukoi, sorti de sa lampe', tailles='(max-width: 860px) 62vw, 460px', presse=True) }}
+    </div>
+    <div class="kh__texte">
+      <p class="sous-titre">Devinez avant tout le monde.</p>
+      <p class="chapo">Un arbitre lit des indices, du plus obscur au plus évident, et toute la table cherche en même temps. Trouvez au premier et vous raflez <strong>dix points</strong>. Attendez le dernier, il n'en reste <strong>qu'un</strong>.</p>
+      {{ magasin('kikoukoi') }}
+      <p class="presente__suite"><a class="lien" href="#jouer">Jouer une carte {{ icone('bas') }}</a>{{ prevenir('kikoukoi') }}</p>
+      <ul class="faits"><li>2 à 8 joueurs</li><li>Un seul téléphone</li><li>Sans connexion</li><li>Dès 13 ans</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="bande bande--ronde nuit nuit--2" id="jouer">
+  <div class="in k-accueil">
+    <div class="presente">
+      <h2 class="h2 h2--page">Une carte, là, tout de suite.</h2>
+      <p class="chapo">De vraies cartes du jeu, avec la vraie règle. Seul, vous tapez votre réponse. À plusieurs, cet écran devient celui de l'arbitre.</p>
+      <fieldset class="modes" data-modes hidden>
+        <legend class="vh">Combien êtes-vous ?</legend>
+        <label><input type="radio" name="mode" value="seul" checked><span>Je suis seul</span></label>
+        <label><input type="radio" name="mode" value="plusieurs"><span>On est plusieurs</span></label>
+      </fieldset>
+    </div>
+    {{ fragment('demo-kikoukoi') }}
+  </div>
+</section>
+
+<section class="bande bande--ronde nuit" id="regle">
+  <div class="in">
+    <h2 class="h2 h2--page">Quatre gestes, et vous savez jouer.</h2>
+  </div>
+  <ol class="gestes">
+    <li>{{ ecran('kikoukoi/passation', "L'écran du jeu : « Passe le téléphone à l'arbitre du tour, Zoé »") }}<h3>On passe le téléphone à l'arbitre.</h3><p>Lui seul verra la réponse. Les autres posent leurs mains bien à plat sur la table.</p></li>
+    <li>{{ ecran('kikoukoi/indice-1', "L'écran de l'arbitre au premier indice, qui vaut dix points") }}<h3>Il lit, toute la table cherche.</h3><p>Le premier indice est tordu et vaut dix points. N'importe qui peut répondre, n'importe quand, aussi fort qu'il veut.</p></li>
+    <li>{{ ecran('kikoukoi/indice-5', "L'écran de l'arbitre au cinquième indice : la carte ne vaut plus que six points") }}<h3>Les points fondent.</h3><p>Toutes les dix secondes, un indice plus clair et un point de moins. Attendre rassure. Attendre coûte.</p></li>
+    <li>{{ ecran('kikoukoi/resultat', "L'écran du résultat : Karim trouve le pôle Nord et marque sept points") }}<h3>Le premier qui trouve rafle tout.</h3><p>L'arbitre valide, les points tombent, et c'est au suivant de lire. Un doute sur le plus rapide ? Tout se corrige.</p></li>
+  </ol>
+</section>
+
+<section class="bande bande--ronde nuit nuit--2" id="themes">
+  <div class="in">
+    <h2 class="h2 h2--page">Douze thèmes. Et vous, à dix points ?</h2>
+    <p class="chapo">Voici le premier indice de trois vraies cartes par thème, celui qui en vaut dix. Une idée ? Touchez la carte pour la retourner.</p>
+    <div class="vitrine">
+      {{ ''.join(f'<input class="vh" type="radio" name="theme" id="t{k}"{" checked" if k == 1 else ""}>' for k in range(1, 13)) }}
+      <div class="vitrine__liste">{{ ''.join(f'<label for="t{k}" style="--t:{t["c"]}">{t["nom"].replace("&", "&amp;")}</label>' for k, t in enumerate(donnees('jeu-kikoukoi')['themes'], 1)) }}</div>
+      {{ ''.join(vitrine(k, t) for k, t in enumerate(donnees('jeu-kikoukoi')['themes'], 1)) }}
+    </div>
+  </div>
+</section>
+
+<section class="bande bande--ronde nuit" id="soiree">
+  <div class="in soiree">
+    <div class="soiree__tel">{{ ecran('kikoukoi/podium', 'Le podium de fin de partie : Léa gagne avec 38 points') }}</div>
+    <div>
+      <h2 class="h2 h2--page">Votre table, vos règles.</h2>
+      <dl class="reglages">
+        <div><dt>Tous ensemble, ou chacun sa carte</dt><dd>En mêlée, le premier qui trouve empoche. En mode par joueur, la carte s'adresse à une seule personne, et son voisin l'arbitre.</dd></div>
+        <div><dt>Dix indices, ou cinq</dt><dd>La partie normale prend son temps. La rapide va droit au but, pour les soirs où il se fait tard.</dd></div>
+        <div><dt>Votre chrono</dt><dd>De 6 à 20 secondes par indice. Ou aucun chrono du tout, et l'arbitre avance à son rythme.</dd></div>
+        <div><dt>À chacun son niveau</dt><dd>En mode par joueur, l'incollable reçoit les cartes difficiles, thème par thème s'il le faut. Tout le monde peut gagner.</dd></div>
+        <div><dt>Un maître du jeu</dt><dd>Quelqu'un préfère lire plutôt que chercher ? Il arbitre toute la partie, et la table le remercie.</dd></div>
+        <div><dt>La partie vous attend</dt><dd>Elle se sauvegarde après chaque action. Le dessert arrive, on pose le téléphone, on reprend où l'on en était.</dd></div>
+      </dl>
+      <p class="titres-k">Et le palmarès s'en souvient : <strong>le Fin limier</strong> trouve dans la première moitié des indices, <strong>l'Éclair</strong> a décroché une carte à neuf ou dix points, <strong>l'Endurant</strong> en remporte plus d'une sur deux.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bande bande--ronde nuit palettes" id="ambiances" data-palettes="kikoukoi">
+  <div class="in palettes__in">
+    <div>
+      <h2 class="h2 h2--page">Seize ambiances, de la lampe de chevet au néon.</h2>
+      <p class="chapo">Huit claires, huit sombres. Choisissez-en une : la page s'habille avec vous, le jeu aussi.</p>
+      {{ palettes('kikoukoi', 'lampe') }}
+    </div>
+    <div class="palettes__tel">{{ ecran('kikoukoi/palette-lampe', 'Le jeu dans la palette choisie') }}</div>
+  </div>
+</section>
+
+<section class="bande bande--ronde nuit nuit--2" id="prix">
+  <div class="in">
+    <h2 class="h2 h2--page">Essayez. Si la table en redemande, c'est 4,99 €.</h2>
+    {{ fragment('offre', jeu='kikoukoi', essai=['<strong>80 cartes</strong>, 4 thèmes', 'KI, KOU et KOI, trois niveaux', 'Tous les modes et tous les réglages', 'Une bannière publicitaire en bas de l’écran pendant les parties'], complet=['<strong>2 000 cartes</strong>, 12 thèmes', 'KI, KOU et KOI, trois niveaux, sur chaque thème', 'Aucune publicité, aucun abonnement', 'Un seul achat, qui vous suit sur vos autres appareils Android'], compte="À quatre, 2 000 cartes font <strong>100 parties sans jamais revoir la même</strong>. Cinq centimes la partie.", detail="Quatre joueurs, cinq manches : 20 cartes par partie. Aucune carte ne revient avant que toutes soient sorties, tous thèmes et niveaux cochés.") }}
+  </div>
+</section>
+
+<section class="bande bande--ronde nuit" id="questions">
+  <div class="in faq">
+    <h2 class="h2 h2--page">Ce qu'on nous demande.</h2>
+    <div>
+      <details><summary>Combien de temps dure une partie ?</summary><p>Vous le réglez, en manches ou en points. À quatre, le jeu propose cinq manches, soit vingt cartes : comptez une petite heure. La partie rapide va deux fois plus vite.</p></details>
+      <details><summary>Faut-il un téléphone par joueur ?</summary><p>Non, justement. Il en faut un seul pour toute la table, et il passe d'arbitre en arbitre.</p></details>
+      <details><summary>Et sans réseau ?</summary><p>Tout marche : les cartes sont dans le téléphone. Internet sert à l'achat, et à la bannière publicitaire de l'essai.</p></details>
+      <details><summary>On retombe souvent sur les mêmes cartes ?</summary><p>Non. Le jeu les mélange comme un vrai paquet, et ne le remélange qu'une fois toutes les cartes sorties. Seul l'essai, avec ses 80 cartes, finit par se répéter.</p></details>
+      <details><summary>À partir de quel âge ?</summary><p>Dès 13 ans. Les cartes sont écrites pour des adolescents et des adultes, avec trois niveaux de difficulté.</p></details>
+      <details><summary>Je change de téléphone : je perds mon achat ?</summary><p>Non. Installez le jeu avec le même compte Google, ouvrez « Version complète » et touchez « J'ai déjà acheté ». <a href="/aide.html#restaurer">La marche à suivre</a> tient en trois lignes.</p></details>
+      <details><summary>Et sur iPhone ?</summary><p>Pas encore. Kikoukoi sort d'abord sur Android, à partir d'Android 7.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="bande kf nuit nuit--2">
+  <div class="kf__halo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="in kf__in">
+    {{ image('renard/suppliant', tailles='(max-width: 700px) 60vw, 330px') }}
+    <h2 class="h2">Sortez-moi de cette lampe.</h2>
+    {{ magasin('kikoukoi') }}
+    <p class="presente__suite">{{ prevenir('kikoukoi') }}<a class="lien" href="/capacap/">L'autre jeu : Capacap {{ icone('fleche') }}</a></p>
+  </div>
+</section>
+{{ barre('kikoukoi') }}

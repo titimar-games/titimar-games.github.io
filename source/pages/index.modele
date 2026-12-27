@@ -1,0 +1,176 @@
+nom: accueil
+titre: TitiMar Games : des jeux de soirée sur un seul téléphone
+description: Kikoukoi et Capacap, deux jeux de soirée de 2 à 8 joueurs qui tiennent dans un seul téléphone. Sans connexion, sans compte. Essayez une carte tout de suite, dans votre navigateur.
+partage: studio
+polices: rubik-var figtree-var fraunces-700 bricolage-700
+scripts: commun accueil
+---
+<section class="ciel">
+  <div class="soleil" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  {{ fragment('paysage') }}
+  <div class="in accueil">
+    <div>
+      <p class="heure"><time datetime="20:30">20 h 30</time> les manteaux sont sur le lit</p>
+      <h1>Rangez vos téléphones. <span class="un">Sauf <span class="un__tel">un</span>.<span class="un__mot">celui qui a de la batterie</span></span></h1>
+      <p class="chapo">TitiMar Games crée des jeux de soirée qui tiennent dans un seul téléphone. On le pose sur la table, on se le passe, et la soirée part toute seule.</p>
+      <ul class="accueil__faits">
+        <li>{{ icone('coche') }}2 à 8 joueurs</li>
+        <li>{{ icone('coche') }}Sans connexion</li>
+        <li>{{ icone('coche') }}Sans compte</li>
+      </ul>
+      <p class="accueil__act"><a class="bouton" href="#kikoukoi">Jouer une carte maintenant {{ icone('bas') }}</a></p>
+    </div>
+    <div class="affiches">
+      <div class="aff aff--k">
+        <a class="aff__carte" href="#kikoukoi"><i class="aff__fond"></i>{{ image('renard/accueil', tailles='(max-width: 860px) 42vw, 300px', presse=True) }}<strong>Kikoukoi</strong><span>Devinez avant tout le monde.</span></a>
+        {{ magasin('kikoukoi') }}
+      </div>
+      <div class="aff aff--c">
+        <a class="aff__carte" href="#capacap"><i class="aff__fond"></i>{{ image('castor/marteau', tailles='(max-width: 860px) 48vw, 330px', presse=True) }}<strong>Capacap</strong><span>Cap ou pas cap ?</span></a>
+        {{ magasin('capacap') }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bande nuit" id="kikoukoi">
+  <div class="in k-accueil">
+    <div class="presente">
+      <p class="heure"><time datetime="20:47">20 h 47</time> les chips sont ouvertes</p>
+      <h2 class="h2">Kikoukoi</h2>
+      <p class="sous-titre">Le génie sait. Vous, pas encore.</p>
+      <p class="chapo">Un arbitre lit des indices, du plus obscur au plus évident, et toute la table cherche en même temps. Le premier qui trouve empoche les points. Ils fondent à chaque indice : <strong>dix au premier, un seul au dernier.</strong></p>
+      {{ magasin('kikoukoi') }}
+      <p class="presente__suite"><a class="lien" href="/kikoukoi/">Découvrir Kikoukoi {{ icone('fleche') }}</a>{{ prevenir('kikoukoi') }}</p>
+    </div>
+    {{ fragment('demo-kikoukoi') }}
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin" id="capacap">
+  <div class="in c-accueil">
+    {{ fragment('demo-capacap') }}
+    <div class="presente">
+      <p class="heure"><time datetime="21:32">21 h 32</time> quelqu'un reprend du dessert</p>
+      <h2 class="h2">Capacap</h2>
+      <p class="sous-titre">Savoir, c'est bien. Oser, c'est mieux.</p>
+      <p class="chapo">Votre voisin tient le téléphone et vous juge. <strong>Cap !</strong> vous répondez seul, pour trois points. <strong>Pas cap !</strong> on vous souffle quatre propositions, pour un seul. Et la manche se termine aux enchères : combien de bonnes réponses promettez-vous ?</p>
+      {{ magasin('capacap') }}
+      <p class="presente__suite"><a class="lien" href="/capacap/">Découvrir Capacap {{ icone('fleche') }}</a>{{ prevenir('capacap') }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="bande bande--ronde addition" id="prix">
+  <div class="in">
+    <div class="addition__haut">
+      <div>
+        <p class="heure"><time datetime="22:50">22 h 50</time> on fait les comptes</p>
+        <h2 class="h2">L'addition, s'il vous plaît.</h2>
+        <p class="chapo"><strong>4,99 € par jeu, une seule fois.</strong> Une personne l'achète, sur un seul téléphone, et toute la table joue avec tout le contenu. Pas d'abonnement, pas de publicité.</p>
+      </div>
+      <div class="partage" data-partage>
+        <div class="table6" data-table>
+          <div class="table6__plateau"></div>
+          {{ ''.join(pion('table6__pion', f'--c:{c};left:{x}%;top:{y}%;z-index:{z}') for c, x, y, z in pions_table(6)) }}
+          <p class="table6__prix"><strong data-part>0,83 €</strong><span>par personne</span></p>
+        </div>
+        <fieldset class="combien">
+          <legend>Vous êtes combien autour de la table ?</legend>
+          <div>{{ ''.join(f'<label><input type="radio" name="combien" value="{n}"{" checked" if n == 6 else ""}><span>{n}</span></label>' for n in range(2, 9)) }}</div>
+        </fieldset>
+        <p class="partage__mot" data-mot aria-live="polite">À six, chacun laisse 0,83 € et personne ne discute le pourboire.</p>
+      </div>
+    </div>
+
+    <div class="tickets">
+      <article class="ticket-ombre"><div class="ticket ticket--k">
+        <h3><img src="/assets/img/kikoukoi/icone.webp" alt="" width="56" height="56" loading="lazy">Kikoukoi <small>version complète</small></h3>
+        <dl>
+          <div><dt>Cartes</dt><dd>2 000</dd></div>
+          <div><dt>Thèmes</dt><dd>12</dd></div>
+          <div><dt>Niveaux</dt><dd>3</dd></div>
+          <div><dt>Abonnement</dt><dd>aucun</dd></div>
+          <div><dt>Publicité</dt><dd>aucune</dd></div>
+          <div class="ticket__total"><dt>Total</dt><dd>4,99 €</dd></div>
+        </dl>
+        <p>À quatre, c'est <strong>100 parties sans jamais revoir une carte</strong>. Cinq centimes la partie.<a class="renvoi" href="#compte" aria-label="Voir le compte">*</a></p>
+      </div></article>
+      <article class="ticket-ombre"><div class="ticket ticket--c">
+        <h3><img src="/assets/img/capacap/icone.webp" alt="" width="56" height="56" loading="lazy">Capacap <small>version complète</small></h3>
+        <dl>
+          <div><dt>Questions</dt><dd>7 200</dd></div>
+          <div><dt>Thèmes</dt><dd>15</dd></div>
+          <div><dt>Sous-thèmes</dt><dd>près de 700</dd></div>
+          <div><dt>Abonnement</dt><dd>aucun</dd></div>
+          <div><dt>Publicité</dt><dd>aucune</dd></div>
+          <div class="ticket__total"><dt>Total</dt><dd>4,99 €</dd></div>
+        </dl>
+        <p>À quatre, c'est <strong>de quoi remplir 200 parties</strong>. Deux centimes et demi la partie.<a class="renvoi" href="#compte" aria-label="Voir le compte">*</a></p>
+      </div></article>
+      <article class="coupon">
+        <h3>Et d'abord, c'est gratuit.</h3>
+        <p>On télécharge, on joue, on décide ensuite. L'essai offre :</p>
+        <ul>
+          <li>{{ icone('coche') }}<span><strong>80 cartes</strong> de Kikoukoi, sur 4 thèmes</span></li>
+          <li>{{ icone('coche') }}<span><strong>300 questions</strong> de Capacap, sur 5 thèmes</span></li>
+        </ul>
+        <p class="coupon__pub">En échange, une bannière publicitaire reste en bas de l'écran pendant les parties. La version complète l'enlève.</p>
+      </article>
+    </div>
+
+    <div class="rayons">
+      <h3>Douze thèmes chez l'un, quinze chez l'autre.</h3>
+      <div class="rayon"><p>Kikoukoi</p><ul>{{ ''.join(f'<li style="--t:{t["c"]}">{t["nom"]}</li>' for t in donnees('jeu-kikoukoi')['themes']) }}</ul></div>
+      <div class="rayon"><p>Capacap</p><ul>{{ ''.join(f'<li style="--t:{t["c"]}">{t["nom"].replace("&", "&amp;")}</li>' for t in donnees('jeu-capacap')['themes']) }}</ul></div>
+    </div>
+    <p class="compte" id="compte">* Prix de chaque jeu, toutes taxes comprises ; Google Play affiche le montant exact avant de payer. Kikoukoi : à quatre, en cinq manches, une partie se joue en 20 cartes, et aucune ne revient avant que toutes soient sorties, tous thèmes et niveaux cochés. Capacap : à quatre, en quatre manches, une partie pose 36 questions au plus.</p>
+  </div>
+</section>
+
+<section class="bande bande--ronde studio" id="studio">
+  <div class="in">
+    <div class="studio__haut">
+      {{ image('renard', classe='studio__embleme', alt="L'emblème de TitiMar Games : un renard assis devant un soleil couchant") }}
+      <div>
+        <p class="heure"><time datetime="23:40">23 h 40</time> il faut vraiment qu'on y aille</p>
+        <h2 class="h2">L'écran n'est qu'un prétexte.</h2>
+        <p class="chapo">TitiMar Games est un studio français indépendant. Il fabrique des jeux de société et de soirée, et rien d'autre : des jeux pour des gens réunis dans la même pièce, qui se regardent, se chambrent et réclament la revanche.</p>
+        <p class="chapo">Kikoukoi et Capacap ouvrent la collection. Les suivants garderont la même règle : <strong>un téléphone, une table, et personne sur le côté.</strong></p>
+      </div>
+    </div>
+    <article class="notice">
+      <h3>Règle du jeu <span>version maison</span></h3>
+      <dl>
+        <div><dt>But du jeu</dt><dd>Réunir des gens autour d'une table et les faire rire. Les points, on en reparlera demain.</dd></div>
+        <div><dt>Matériel</dt><dd>Un téléphone, une table, de deux à huit personnes. Rien à déballer, rien à trier, aucune pièce perdue sous le canapé.</dd></div>
+        <div><dt>Mise en place</dt><dd>Une minute. Personne ne lit la notice à voix haute : on apprend en jouant.</dd></div>
+        <div><dt>Interdits</dt><dd>Ni compte à créer, ni abonnement. Vos prénoms et vos scores restent chez vous, nous n'en recevons rien.</dd></div>
+        <div><dt>Fin de la partie</dt><dd>Quand les voisins frappent au mur, ou quand le téléphone n'a plus de batterie.</dd></div>
+      </dl>
+    </article>
+    <div class="ecrire">
+      <h3>Une idée, un bug, une réponse contestable ?</h3>
+      <p>Écrivez-nous. C'est la personne qui fabrique les jeux qui répond.</p>
+      <a class="bouton" href="mailto:{{ SITE['courriel'] }}">{{ icone('courrier') }}{{ SITE['courriel'] }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="bande derniere" id="derniere">
+  <div class="derniere__lune" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="in">
+    <p class="heure"><time datetime="00:12">00 h 12</time> les manteaux sont mis, et pourtant</p>
+    <h2 class="h2">Allez, une dernière ?</h2>
+    <div class="derniere__jeux">
+      <div>
+        <a class="derniere__lien" href="/kikoukoi/">{{ image('renard/suppliant', tailles='(max-width: 700px) 42vw, 260px') }}<span class="conte">Kikoukoi</span></a>
+        {{ magasin('kikoukoi') }}
+      </div>
+      <div>
+        <a class="derniere__lien" href="/capacap/">{{ image('castor/pouce', tailles='(max-width: 700px) 46vw, 290px') }}<span class="enchere">Capacap</span></a>
+        {{ magasin('capacap') }}
+      </div>
+    </div>
+  </div>
+</section>

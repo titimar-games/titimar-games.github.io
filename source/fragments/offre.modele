@@ -1,0 +1,17 @@
+<div class="offre">
+  <div class="offre__carte">
+    <h3>L'essai</h3>
+    <p class="offre__prix">Gratuit</p>
+    <ul>{{ ''.join(f"<li>{icone('coche')}<span>{x}</span></li>" for x in essai) }}</ul>
+  </div>
+  <div class="offre__carte offre__carte--tout">
+    <h3>La version complète</h3>
+    <p class="offre__prix">4,99 € <small>une seule fois</small></p>
+    <ul>{{ ''.join(f"<li>{icone('coche')}<span>{x}</span></li>" for x in complet) }}</ul>
+  </div>
+  <div class="offre__compte">
+    <p>{{ compte }}</p>
+    {{ magasin(jeu) }}
+    <p class="compte">{{ detail }} Prix toutes taxes comprises ; Google Play affiche le montant exact avant de payer. <a href="/conditions.html">Conditions de vente</a>.</p>
+  </div>
+</div>

@@ -1,0 +1,42 @@
+/* ---------------------------------------------------- 23 h 40, le studio -- */
+.studio { background: var(--papier); padding-bottom: clamp(90px, 11vw, 170px); }
+.studio__haut { display: grid; grid-template-columns: minmax(0, .62fr) minmax(0, 1fr); gap: 34px clamp(34px, 6vw, 96px); align-items: center; }
+.studio__embleme { width: min(100%, 420px); justify-self: center; }
+.studio .h2 { margin-top: .28em; }
+.studio .chapo { margin-top: 1em; }
+
+/* La feuille pliée qu'on trouve au fond des boîtes. */
+.notice { position: relative; margin-top: clamp(54px, 7vw, 100px); background: #fff; border: 4px solid var(--encre); border-radius: 10px; padding: clamp(24px, 3.4vw, 50px); box-shadow: 0 10px 0 #e4d8bf; rotate: -.6deg; background-image: linear-gradient(90deg, #0000 calc(33.33% - 26px), rgb(11 15 26 / .075) 33.33%, #0000 calc(33.33% + 1px), #0000 calc(66.66% - 1px), rgb(11 15 26 / .06) 66.66%, #0000 calc(66.66% + 26px)); }
+.notice h3 { font: 800 clamp(29px, 3.6vw, 50px)/1 var(--studio); letter-spacing: -.035em; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; }
+.notice h3 span { font: 700 .4em/1.2 var(--texte-f); letter-spacing: 0; color: #a63d1c; }
+.notice dl { display: grid; grid-template-columns: repeat(6, 1fr); gap: 28px clamp(24px, 3.4vw, 54px); margin-top: clamp(24px, 3vw, 40px); }
+.notice dl div { grid-column: span 2; }
+.notice dl div:nth-child(n+4) { grid-column: span 3; border-top: 2px dashed #cfc6b8; padding-top: 24px; }
+.notice dt { font: 800 clamp(20px, 1.5vw, 23px)/1.2 var(--studio); letter-spacing: -.02em; }
+.notice dd { margin-top: 6px; line-height: 1.5; }
+.ecrire { display: grid; justify-items: center; text-align: center; gap: 12px; margin-top: clamp(60px, 7vw, 104px); }
+.ecrire h3 { font: 800 clamp(26px, 3.2vw, 44px)/1.05 var(--studio); letter-spacing: -.03em; }
+.ecrire .bouton { margin-top: 10px; }
+
+/* ------------------------------------------------- 00 h 12, une dernière -- */
+.derniere { background: var(--nuit); color: #fff; overflow: clip; text-align: center; padding-bottom: clamp(60px, 7vw, 100px); --anneau: #ffd08a; }
+.derniere::before { content: ""; position: absolute; z-index: -1; left: 50%; top: -1px; translate: -50%; width: 116%; height: clamp(30px, 5.4vw, 84px); background: var(--papier); border-radius: 0 0 50% 50% / 0 0 100% 100%; }
+.derniere .heure { justify-content: center; }
+.derniere .h2 { margin-top: .26em; }
+.derniere__lune { position: absolute; z-index: -2; left: 50%; bottom: -8%; width: 0; height: 0; }
+.derniere__lune i { position: absolute; border-radius: 50%; translate: -50% -50%; aspect-ratio: 1; }
+.derniere__lune i:nth-child(1) { width: max(1180px, 88vw); background: #15112f; }
+.derniere__lune i:nth-child(2) { width: max(900px, 68vw); background: #2a1c40; }
+.derniere__lune i:nth-child(3) { width: max(660px, 51vw); background: #7a3a3e; }
+.derniere__lune i:nth-child(4) { width: max(470px, 37vw); background: var(--feu-5); }
+.derniere__jeux { display: flex; justify-content: center; gap: clamp(8px, 3vw, 44px); margin-top: clamp(16px, 2vw, 30px); }
+.derniere__jeux > div { display: grid; justify-items: center; align-content: end; gap: 14px; flex: 0 1 300px; min-width: 0; }
+.derniere__lien { display: grid; justify-items: center; text-decoration: none; color: var(--encre); font-size: clamp(25px, 2.6vw, 36px); transition: translate .3s var(--ressort); }
+.derniere__lien:hover { translate: 0 -6px; }
+.derniere__lien img { height: clamp(190px, 25vw, 300px); width: auto; }
+.derniere__lien span { background: var(--feu-7); border: 3.5px solid var(--encre); border-radius: 14px; padding: .18em .55em .26em; margin-top: -12px; position: relative; }
+.derniere .magasins { justify-content: center; }
+.derniere .bientot { background: var(--encre); box-shadow: none; }
+@media (max-width: 1000px) { .notice dl { grid-template-columns: 1fr 1fr; } .notice dl div, .notice dl div:nth-child(n+4) { grid-column: auto; border: 0; padding: 0; } .notice dl div:last-child { grid-column: 1 / -1; } .notice { background-image: linear-gradient(90deg, #0000 calc(50% - 26px), rgb(11 15 26 / .07) 50%, #0000 calc(50% + 1px)); } }
+@media (max-width: 760px) { .studio__haut { grid-template-columns: 1fr; } .studio__embleme { width: min(66%, 270px); justify-self: start; } }
+@media (max-width: 620px) { .notice dl { grid-template-columns: 1fr; gap: 20px; } .notice { background-image: none; } .derniere .bientot { white-space: normal; font-size: 14px; border-radius: 18px; max-width: 9.8em; text-align: left; } }
