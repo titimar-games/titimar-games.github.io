@@ -54,6 +54,8 @@ class Page(HTMLParser):
             self.ressources += [x.split()[0] for x in (a.get("srcset") or "").split(",") if x.strip()]
         if nom == "img":
             self.images.append(a)
+            if self.pile:  # une image donne son nom au lien qui la contient
+                self.pile[-1][2] += " " + a.get("alt", "")
         if nom == "meta":
             self.meta[a.get("name") or a.get("property") or a.get("http-equiv") or "charset"] = a.get("content", "")
         if "style" in a:

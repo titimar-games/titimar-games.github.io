@@ -1,7 +1,7 @@
 // La carte à plusieurs : cet écran devient celui de l'arbitre.
-import jeu from './donnees-kikoukoi.js?v=215b4d22';
-import { duJour, POINTS, QUOI } from './carte-kikoukoi.js?v=215b4d22';
-import { calme, confettis, fr, h, points, poser, regarder } from './outils.js?v=215b4d22';
+import jeu from './donnees-kikoukoi.js?v=346aed42';
+import { duJour, POINTS, QUOI } from './carte-kikoukoi.js?v=346aed42';
+import { calme, confettis, fr, h, points, poser, regarder } from './outils.js?v=346aed42';
 
 const PAS = 10000;
 
@@ -82,7 +82,7 @@ export function monter(racine) {
   function finir(gain) {
     arreter(); reveil(false);
     dire(gain ? (gain >= 7 ? `${points(gain)} ! Méfiez-vous de cette personne.` : `${points(gain)}. À qui le tour de lire ?`) : 'Personne ? Je me sens presque coupable.');
-    poser(renard, gain ? (gain >= 7 ? 'confettis' : 'victoire') : 'bras-croises');
+    poser(renard, gain ? (gain >= 7 ? 'confettis' : 'victoire') : 'triste');
     if (gain) confettis(renard, ['#e9a93c', '#3c9be0', '#2fbf8f', '#a98cff', '#ffd08a']);
     const reponse = h('strong', { tabindex: '-1' }, carte.r);
     carte$.replaceChildren(

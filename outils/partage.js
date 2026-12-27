@@ -27,7 +27,7 @@ const images = {
     <h1 class="t">Rangez vos<br>téléphones.<br>Sauf <b>un</b>.</h1>
     <div class="c" style="left:908px;top:150px;rotate:5deg"><div class="f" style="background:#fbf6ec">${anneaux(113, 160, '#e9b65b', [[330, .16], [230, .24], [140, .36]])}</div>
       <img src="${SITE}/assets/img/castor/marteau-760.webp" style="height:250px;left:-22px;top:4px">
-      <strong style="color:#a35c00;font-family:var(--enchere);letter-spacing:-.04em">Capacap</strong></div>
+      <strong style="left:50px;color:#a35c00;font-family:var(--enchere);letter-spacing:-.04em">Capacap</strong></div>
     <div class="c" style="left:690px;top:112px;rotate:-5deg"><div class="f" style="background:#1b1145">${anneaux(113, 160, '#7b5cf0', [[330, .22], [230, .3], [140, .45]])}</div>
       <img src="${SITE}/assets/img/renard/accueil-760.webp" style="height:306px;left:-9px;top:-40px">
       <strong style="color:#f4f1ff;font-family:var(--conte)">Kikoukoi</strong></div>

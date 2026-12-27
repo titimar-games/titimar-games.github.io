@@ -1,6 +1,10 @@
 // Frottez la lampe : le renard lâche un premier indice, puis la réponse, puis un autre.
-import jeu from './donnees-kikoukoi.js?v=215b4d22';
-import { fr, h, melanger, poser } from './outils.js?v=215b4d22';
+import jeu from './donnees-kikoukoi.js?v=346aed42';
+import { fr, h, melanger, poser } from './outils.js?v=346aed42';
+
+// ses têtes quand il demande, puis quand il répond
+const DEMANDE = ['magie', 'malin', 'langue', 'pensif', 'clin', 'perplexe'];
+const REPOND = ['pouce', 'fier', 'rieur', 'attendri', 'victoire', 'emerveille'];
 
 const QUI = { ki: 'Qui suis-je ?', kou: 'Où est-ce ?', koi: 'Que suis-je ?' };
 
@@ -18,11 +22,11 @@ export function monter(scene) {
   }
 
   function frotter() {
-    if (cache) { dire(`C'était : ${pioche[k].r}.`, 'Un autre ?'); poser(img, k % 2 ? 'rieur' : 'pouce'); }
+    if (cache) { dire(`C'était : ${pioche[k].r}.`, 'Un autre ?'); poser(img, REPOND[k % REPOND.length]); }
     else {
       k = (k + 1) % pioche.length;
       dire(`« ${pioche[k].i} » ${QUI[pioche[k].f]}`, 'Voir la réponse');
-      poser(img, k % 2 ? 'malin' : 'magie');
+      poser(img, DEMANDE[k % DEMANDE.length]);
     }
     cache = !cache;
   }

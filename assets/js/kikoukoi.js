@@ -1,7 +1,7 @@
-import { monter as seul } from './carte-kikoukoi.js?v=215b4d22';
-import { monter as plusieurs } from './a-plusieurs.js?v=215b4d22';
-import { monter as palettes } from './palettes.js?v=215b4d22';
-import { monter as lampe } from './lampe.js?v=215b4d22';
+import { monter as seul } from './carte-kikoukoi.js?v=346aed42';
+import { monter as plusieurs } from './a-plusieurs.js?v=346aed42';
+import { monter as palettes } from './palettes.js?v=346aed42';
+import { monter as lampe } from './lampe.js?v=346aed42';
 
 const racine = document.querySelector('[data-demo="kikoukoi"]');
 const carteSeule = seul(racine), table = plusieurs(racine);

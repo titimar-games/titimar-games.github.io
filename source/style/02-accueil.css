@@ -54,6 +54,7 @@
   .accueil { grid-template-columns: 1fr; padding-bottom: 176px; }
   .accueil .un__mot { white-space: normal; width: 7.6em; bottom: .3em; }
   .affiches .bientot { white-space: normal; text-align: left; font-size: 14px; border-radius: 18px; padding: .65em .95em; max-width: 9.6em; }
+  .affiches .badge { --hb: clamp(52px, 16.2vw, 77px); }
   .affiches { padding-top: 58px; }
   .aff { gap: 20px; }
   .aff__carte img { bottom: 34%; height: 76%; }
@@ -79,3 +80,7 @@
 @keyframes pose-c { from { rotate: 13deg; translate: 30px 46px; } }
 @keyframes coucher { to { translate: 0 46vh; } }
 @keyframes tombe { to { opacity: .62; } }
+@media (max-width: 350px) {
+  .aff__carte img { bottom: 41%; height: 66%; }
+  .aff--c .aff__carte img { bottom: 42%; height: 60%; }
+}

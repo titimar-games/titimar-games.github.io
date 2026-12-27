@@ -105,9 +105,9 @@
 .inst h1 { font-size: clamp(42px, 6.4vw, 96px); line-height: .98; }
 .inst .chapo { margin-top: 1em; }
 .inst .magasins { margin-top: 28px; }
-.inst .badge img { height: 100px; }
+.inst .badge { --hb: 100px; }
 .inst__perso { position: relative; } .inst__perso > img { height: clamp(220px, 32vw, 440px); width: auto; }
-.viser { display: grid; grid-template-columns: auto minmax(0, 15em); gap: 18px; align-items: center; margin-top: 30px; font-weight: 640; line-height: 1.4; }
+.viser { display: grid; justify-content: start; grid-template-columns: auto minmax(0, 15em); gap: 18px; align-items: center; margin-top: 30px; font-weight: 640; line-height: 1.4; }
 .viser img { width: 132px; height: 132px; border-radius: 14px; background: #fff; padding: 9px; }
 @media (max-width: 860px), (hover: none) { .viser { display: none; } }
 @media (max-width: 760px) { .inst__in { grid-template-columns: minmax(0, 1fr); } .inst__perso { order: -1; justify-self: center; } }

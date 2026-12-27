@@ -82,7 +82,7 @@ export function monter(racine) {
   function finir(gain) {
     arreter(); reveil(false);
     dire(gain ? (gain >= 7 ? `${points(gain)} ! Méfiez-vous de cette personne.` : `${points(gain)}. À qui le tour de lire ?`) : 'Personne ? Je me sens presque coupable.');
-    poser(renard, gain ? (gain >= 7 ? 'confettis' : 'victoire') : 'bras-croises');
+    poser(renard, gain ? (gain >= 7 ? 'confettis' : 'victoire') : 'triste');
     if (gain) confettis(renard, ['#e9a93c', '#3c9be0', '#2fbf8f', '#a98cff', '#ffd08a']);
     const reponse = h('strong', { tabindex: '-1' }, carte.r);
     carte$.replaceChildren(

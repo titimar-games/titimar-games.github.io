@@ -71,8 +71,8 @@ strong { font-weight: 720; }
 .lien .ico { transition: translate .16s; }
 .lien:hover .ico { translate: 3px 0; }
 .magasins { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
-.badge { display: block; margin: -9px -10px; border-radius: 16px; transition: translate .16s; }
-.badge img { height: 77px; width: auto; }
+.badge { --hb: 77px; display: block; margin: calc(var(--hb) * -.116) 0; border-radius: 16px; transition: translate .16s; }
+.magasins .badge img { width: calc(var(--hb) * 2.584); height: auto; max-width: 100%; translate: none; position: static; }
 .badge:hover { translate: 0 -2px; }
 .bientot {
   display: inline-flex; align-items: center; gap: .6em; font-weight: 680; font-size: .94em; line-height: 1.2; min-height: 48px; padding: .7em 1.15em; border-radius: 999px;
@@ -161,6 +161,7 @@ strong { font-weight: 720; }
   .accueil { grid-template-columns: 1fr; padding-bottom: 176px; }
   .accueil .un__mot { white-space: normal; width: 7.6em; bottom: .3em; }
   .affiches .bientot { white-space: normal; text-align: left; font-size: 14px; border-radius: 18px; padding: .65em .95em; max-width: 9.6em; }
+  .affiches .badge { --hb: clamp(52px, 16.2vw, 77px); }
   .affiches { padding-top: 58px; }
   .aff { gap: 20px; }
   .aff__carte img { bottom: 34%; height: 76%; }
@@ -186,6 +187,10 @@ strong { font-weight: 720; }
 @keyframes pose-c { from { rotate: 13deg; translate: 30px 46px; } }
 @keyframes coucher { to { translate: 0 46vh; } }
 @keyframes tombe { to { opacity: .62; } }
+@media (max-width: 350px) {
+  .aff__carte img { bottom: 41%; height: 66%; }
+  .aff--c .aff__carte img { bottom: 42%; height: 60%; }
+}
 .nuit {
   --fond: #0c0a1e; --surface: #141032; --carte: #1e1848; --accent: #a98cff; --texte: #f1eeff; --sourdine: #aaa2d4; --sur-accent: #0b0f1a; --filet: #342b70;
   --anneau: #ffd08a; background: var(--fond); color: var(--texte);
@@ -823,9 +828,9 @@ main { overflow-x: clip; }
 .inst h1 { font-size: clamp(42px, 6.4vw, 96px); line-height: .98; }
 .inst .chapo { margin-top: 1em; }
 .inst .magasins { margin-top: 28px; }
-.inst .badge img { height: 100px; }
+.inst .badge { --hb: 100px; }
 .inst__perso { position: relative; } .inst__perso > img { height: clamp(220px, 32vw, 440px); width: auto; }
-.viser { display: grid; grid-template-columns: auto minmax(0, 15em); gap: 18px; align-items: center; margin-top: 30px; font-weight: 640; line-height: 1.4; }
+.viser { display: grid; justify-content: start; grid-template-columns: auto minmax(0, 15em); gap: 18px; align-items: center; margin-top: 30px; font-weight: 640; line-height: 1.4; }
 .viser img { width: 132px; height: 132px; border-radius: 14px; background: #fff; padding: 9px; }
 @media (max-width: 860px), (hover: none) { .viser { display: none; } }
 @media (max-width: 760px) { .inst__in { grid-template-columns: minmax(0, 1fr); } .inst__perso { order: -1; justify-self: center; } }

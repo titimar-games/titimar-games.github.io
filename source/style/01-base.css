@@ -81,8 +81,9 @@ strong { font-weight: 720; }
 .lien:hover .ico { translate: 3px 0; }
 
 .magasins { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
-.badge { display: block; margin: -9px -10px; border-radius: 16px; transition: translate .16s; }
-.badge img { height: 77px; width: auto; }
+/* L'image officielle porte ses marges de respiration en haut et en bas. */
+.badge { --hb: 77px; display: block; margin: calc(var(--hb) * -.116) 0; border-radius: 16px; transition: translate .16s; }
+.magasins .badge img { width: calc(var(--hb) * 2.584); height: auto; max-width: 100%; translate: none; position: static; }
 .badge:hover { translate: 0 -2px; }
 .bientot {
   display: inline-flex; align-items: center; gap: .6em; font-weight: 680; font-size: .94em; line-height: 1.2; min-height: 48px; padding: .7em 1.15em; border-radius: 999px;

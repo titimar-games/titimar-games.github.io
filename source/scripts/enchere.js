@@ -52,7 +52,7 @@ export function monter(racine) {
 
   barreaux.forEach((li, k) => {
     const b = li.lastElementChild;
-    b.setAttribute('aria-label', `Annoncer ${MOTS[k + 1]}`);
+    b.setAttribute('aria-label', `Annoncer ${k + 1}`);
     b.addEventListener('click', () => { fermer(); annoncer(VOUS, k + 1); });
   });
   const fermer = () => barreaux.forEach((li) => { li.lastElementChild.disabled = true; });

@@ -1,6 +1,6 @@
 // Trois questions de Capacap : on choisit son thème, puis son courage.
-import jeu from './donnees-capacap.js?v=215b4d22';
-import { confettis, fr, h, juger, melanger, partager, points, poser, regarder, souris } from './outils.js?v=215b4d22';
+import jeu from './donnees-capacap.js?v=346aed42';
+import { confettis, fr, h, juger, melanger, partager, points, poser, regarder, souris } from './outils.js?v=346aed42';
 
 export const theme = (id) => jeu.themes.find((t) => t.id === id);
 const LIBRES = jeu.themes.filter((t) => t.libre).map((t) => t.id);

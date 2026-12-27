@@ -11,3 +11,12 @@ if (barre) {
   });
   document.querySelectorAll('.magasins').forEach((m) => veilleur.observe(m));
 }
+
+// Une rangée qui défile du doigt doit aussi défiler au clavier.
+const rangees = document.querySelectorAll('.gestes, .vitrine__liste');
+if (rangees.length) {
+  const mesurer = () => rangees.forEach((r) => {
+    if (r.scrollWidth > r.clientWidth + 1) r.tabIndex = 0; else r.removeAttribute('tabindex');
+  });
+  new ResizeObserver(mesurer).observe(document.documentElement);
+}
