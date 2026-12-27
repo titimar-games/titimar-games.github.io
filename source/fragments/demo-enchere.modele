@@ -1,0 +1,17 @@
+<div class="de" data-demo="enchere">
+  <div class="de__castor">
+    <div class="dc__ondes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    {{ image('castor/accueil', classe='dc__castor', tailles='240px') }}
+    <p class="dc__bulle" aria-live="polite">La séance est ouverte. Vous parlez le premier, et le premier ne peut pas se défiler.</p>
+  </div>
+  <div class="de__table">
+    <ol class="echelle" aria-label="L'échelle des enchères">
+      {{ ''.join(f'<li style="--n:{n}"><span class="echelle__qui"></span><button type="button" disabled>{n}</button></li>' for n in range(1, 6)) }}
+    </ol>
+    <div class="de__ecran" data-ecran tabindex="-1">
+      <p class="de__quoi">Les cinq sous-thèmes</p>
+      <ul class="de__lots">{{ ''.join(f'<li style="--t:{c}">{s}</li>' for s, c in (("Le cinéma muet", "#e24c5b"), ("Les drapeaux", "#2e9be0"), ("Les expressions françaises", "#e0c93c"), ("Les tubes de l'été", "#a85be0"), ("Les expressions du sport", "#34c759"))) }}</ul>
+      <noscript><p>Cette enchère se joue avec JavaScript.</p></noscript>
+    </div>
+  </div>
+</div>

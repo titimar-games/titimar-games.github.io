@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/polices/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=ffab284c">
+<link rel="stylesheet" href="/assets/site.css?v=e5765a05">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="TitiMar Games">
@@ -36,7 +36,7 @@
 <section class="kh nuit">
   <div class="in kh__in">
     <h1 class="kh__nom" aria-label="Kikoukoi"><span style="--f:var(--ki)">Ki<small>une personne</small></span><span style="--f:var(--kou)">kou<small>un lieu</small></span><span style="--f:var(--koi)">koi<small>une chose</small></span></h1>
-    <div class="kh__scene">
+    <div class="kh__scene" data-lampe>
       <div class="kh__halo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
       <img src="/assets/img/renard/accueil-400.webp" srcset="/assets/img/renard/accueil-400.webp 337w, /assets/img/renard/accueil-760.webp 641w" sizes="(max-width: 860px) 62vw, 460px" alt="Le renard génie de Kikoukoi, sorti de sa lampe" width="641" height="760" fetchpriority="high">
     </div>
@@ -44,6 +44,7 @@
       <p class="sous-titre">Devinez avant tout le monde.</p>
       <p class="chapo">Un arbitre lit des indices, du plus obscur au plus évident, et toute la table cherche en même temps. Trouvez au premier et vous raflez <strong>dix points</strong>. Attendez le dernier, il n’en reste <strong>qu’un</strong>.</p>
       <div class="magasins "><span class="bientot"><i aria-hidden="true"></i>Bientôt sur Google Play</span></div>
+      <p class="kh__prix">L’essai est gratuit. La version complète coûte 4,99 €, une seule fois.</p>
       <p class="presente__suite"><a class="lien" href="#jouer">Jouer une carte <svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a><a class="prevenir" href="mailto:titimar.games@gmail.com?subject=Pr%C3%A9venez-moi%20pour%20Kikoukoi&amp;body=Bonjour%2C%0A%0AJe%20veux%20bien%20un%20message%20le%20jour%20o%C3%B9%20Kikoukoi%20arrive%20sur%20Google%20Play.%0A%0A%C3%80%20bient%C3%B4t%20autour%20de%20la%20table%20%21">Prévenez-moi le jour J</a></p>
       <ul class="faits"><li>2 à 8 joueurs</li><li>Un seul téléphone</li><li>Sans connexion</li><li>Dès 13 ans</li></ul>
     </div>
@@ -104,17 +105,28 @@
     <h2 class="h2 h2--page">Quatre gestes, et vous savez jouer.</h2>
   </div>
   <ol class="gestes">
-    <li><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/kikoukoi/passation.webp" alt="L&#x27;écran du jeu : « Passe le téléphone à l&#x27;arbitre du tour, Zoé »" width="640" height="1387" loading="lazy" decoding="async"></div></div><h3>On passe le téléphone à l’arbitre.</h3><p>Lui seul verra la réponse. Les autres posent leurs mains bien à plat sur la table.</p></li>
-    <li><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/kikoukoi/indice-1.webp" alt="L&#x27;écran de l&#x27;arbitre au premier indice, qui vaut dix points" width="640" height="1387" loading="lazy" decoding="async"></div></div><h3>Il lit, toute la table cherche.</h3><p>Le premier indice est tordu et vaut dix points. N’importe qui peut répondre, n’importe quand, aussi fort qu’il veut.</p></li>
-    <li><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/kikoukoi/indice-5.webp" alt="L&#x27;écran de l&#x27;arbitre au cinquième indice : la carte ne vaut plus que six points" width="640" height="1387" loading="lazy" decoding="async"></div></div><h3>Les points fondent.</h3><p>Toutes les dix secondes, un indice plus clair et un point de moins. Attendre rassure. Attendre coûte.</p></li>
-    <li><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/kikoukoi/resultat.webp" alt="L&#x27;écran du résultat : Karim trouve le pôle Nord et marque sept points" width="640" height="1387" loading="lazy" decoding="async"></div></div><h3>Le premier qui trouve rafle tout.</h3><p>L’arbitre valide, les points tombent, et c’est au suivant de lire. Un doute sur le plus rapide ? Tout se corrige.</p></li>
+    <li><div class="scene"><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/kikoukoi/passation.webp" alt="L&#x27;écran du jeu : « Passe le téléphone à l&#x27;arbitre du tour, Zoé »" width="640" height="1387" loading="lazy" decoding="async"></div></div>
+      <p class="replique" style="--j:var(--zoe);top:64%;left:9%"><b>Zoé</b> Personne ne se penche.</p></div>
+      <h3>On passe le téléphone à l’arbitre.</h3><p>Lui seul verra la réponse. Les autres jurent de ne pas regarder.</p></li>
+    <li><div class="scene"><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/kikoukoi/indice-1.webp" alt="L&#x27;écran de Zoé, l&#x27;arbitre, au premier indice : « Chez moi, toutes les directions terrestres pointent théoriquement vers le sud. » Il vaut dix points." width="640" height="1387" loading="lazy" decoding="async"></div></div>
+      <p class="replique" style="--j:var(--hugo);top:36%;right:-5%"><b>Hugo</b> L’Australie !</p>
+      <p class="replique" style="--j:var(--zoe);top:52%;left:15%"><b>Zoé</b> Non.</p></div>
+      <h3>Il lit, toute la table cherche.</h3><p>Le premier indice est tordu et vaut dix points. Répondez quand vous voulez, aussi fort que vous voulez.</p></li>
+    <li><div class="scene"><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/kikoukoi/indice-3.webp" alt="Le même écran au troisième indice : « Je ne repose pas sur un continent rocheux permanent. » La carte ne vaut plus que huit points." width="640" height="1387" loading="lazy" decoding="async"></div></div>
+      <p class="replique" style="--j:var(--ines);top:41%;right:-5%"><b>Inès</b> L’Antarctique !</p>
+      <p class="replique" style="--j:var(--zoe);top:57%;left:15%"><b>Zoé</b> Tu écoutes quand je lis ?</p></div>
+      <h3>Les points fondent.</h3><p>Toutes les dix secondes, un indice plus clair et un point de moins. Attendre rassure. Attendre coûte.</p></li>
+    <li><div class="scene"><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/kikoukoi/resultat.webp" alt="L&#x27;écran du résultat : Karim trouve le pôle Nord au quatrième indice et marque sept points" width="640" height="1387" loading="lazy" decoding="async"></div></div>
+      <p class="replique" style="--j:var(--karim);top:58.4%;left:7%"><b>Karim</b> LE PÔLE NORD !</p>
+      <p class="replique" style="--j:var(--hugo);top:68.6%;right:-5%"><b>Hugo</b> J’allais le dire.</p></div>
+      <h3>Le premier qui trouve rafle tout.</h3><p>Sept points pour Karim, et c’est au suivant de lire. Un doute sur le plus rapide ? L’arbitre peut tout corriger.</p></li>
   </ol>
 </section>
 
 <section class="bande bande--ronde nuit nuit--2" id="themes">
   <div class="in">
-    <h2 class="h2 h2--page">Douze thèmes. Et vous, à dix points ?</h2>
-    <p class="chapo">Voici le premier indice de trois vraies cartes par thème, celui qui en vaut dix. Une idée ? Touchez la carte pour la retourner.</p>
+    <h2 class="h2 h2--page">Trouveriez-vous au premier indice ?</h2>
+    <p class="chapo">Douze thèmes, trois vraies cartes pour chacun, et seulement le premier indice : celui qui vaut dix points. Une idée ? Retournez la carte.</p>
     <div class="vitrine">
       <input class="vh" type="radio" name="theme" id="t1" checked><input class="vh" type="radio" name="theme" id="t2"><input class="vh" type="radio" name="theme" id="t3"><input class="vh" type="radio" name="theme" id="t4"><input class="vh" type="radio" name="theme" id="t5"><input class="vh" type="radio" name="theme" id="t6"><input class="vh" type="radio" name="theme" id="t7"><input class="vh" type="radio" name="theme" id="t8"><input class="vh" type="radio" name="theme" id="t9"><input class="vh" type="radio" name="theme" id="t10"><input class="vh" type="radio" name="theme" id="t11"><input class="vh" type="radio" name="theme" id="t12">
       <div class="vitrine__liste"><label for="t1" style="--t:#2e9be0">Géographie, Voyages &amp; Monde</label><label for="t2" style="--t:#7fbf3c">Nature, Animaux &amp; Environnement</label><label for="t3" style="--t:#e24c5b">Cinéma, Séries &amp; Animation</label><label for="t4" style="--t:#a85be0">Musique, Spectacle &amp; Médias</label><label for="t5" style="--t:#b07a3c">Histoire &amp; Civilisations</label><label for="t6" style="--t:#17bfa6">Sciences, Médecine &amp; Espace</label><label for="t7" style="--t:#3cc8e0">Technologie, Inventions &amp; Transports</label><label for="t8" style="--t:#5b6ce0">Jeux vidéo &amp; Geek</label><label for="t9" style="--t:#34c759">Sport, Compétition &amp; Exploits</label><label for="t10" style="--t:#d9713c">Littérature, BD, Mythes &amp; Imaginaire</label><label for="t11" style="--t:#e0a93c">Arts, Architecture, Mode &amp; Patrimoine</label><label for="t12" style="--t:#c64f7a">Cuisine, Société &amp; Culture populaire</label></div>
@@ -166,6 +178,11 @@
     <p class="offre__prix">4,99 € <small>une seule fois</small></p>
     <ul><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span><strong>2 000 cartes</strong>, 12 thèmes</span></li><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span>KI, KOU et KOI, trois niveaux, sur chaque thème</span></li><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span>Aucune publicité, aucun abonnement</span></li><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span>Un seul achat, qui vous suit sur vos autres appareils Android</span></li></ul>
   </div>
+  <figure class="mur mur--k">
+  <div class="mur__cartes" role="img" aria-label="Deux mille petites cartes. Les quatre-vingts de l'essai sont éclairées."><i></i></div>
+  <figcaption>Elles sont toutes là : deux mille rectangles, deux mille cartes. Ceux qui brillent, c’est l’essai. Tout le reste s’ouvre d’un coup, pour <strong>4,99 €</strong>.</figcaption>
+</figure>
+
   <div class="offre__compte">
     <p>À quatre, 2 000 cartes font <strong>100 parties sans jamais revoir la même</strong>. Cinq centimes la partie.</p>
     <div class="magasins "><span class="bientot"><i aria-hidden="true"></i>Bientôt sur Google Play</span></div>
@@ -178,7 +195,7 @@
 
 <section class="bande bande--ronde nuit" id="questions">
   <div class="in faq">
-    <h2 class="h2 h2--page">Ce qu’on nous demande.</h2>
+    <h2 class="h2 h2--page">Vous alliez justement demander.</h2>
     <div>
       <details><summary>Combien de temps dure une partie ?</summary><p>Vous le réglez, en manches ou en points. À quatre, le jeu propose cinq manches, soit vingt cartes : comptez une petite heure. La partie rapide va deux fois plus vite.</p></details>
       <details><summary>Faut-il un téléphone par joueur ?</summary><p>Non, justement. Il en faut un seul pour toute la table, et il passe d’arbitre en arbitre.</p></details>
@@ -214,7 +231,7 @@
     <p class="pied__legal">© 2026 TitiMar Games, Thibaut Siniecki EI, SIREN 895 004 406. Android et Google Play sont des marques de Google LLC. Ce site ne dépose aucun cookie : il n’y a donc rien à accepter.</p>
   </div>
 </footer>
-<script type="module" src="/assets/js/commun.js?v=ffab284c"></script>
-<script type="module" src="/assets/js/kikoukoi.js?v=ffab284c"></script>
+<script type="module" src="/assets/js/commun.js?v=e5765a05"></script>
+<script type="module" src="/assets/js/kikoukoi.js?v=e5765a05"></script>
 </body>
 </html>

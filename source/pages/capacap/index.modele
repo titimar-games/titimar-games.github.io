@@ -1,0 +1,144 @@
+nom: capacap
+titre: Capacap, le quizz où il faut oser
+description: Cap de répondre seul, pour trois points ? Capacap est un quizz de soirée avec enchères et paris, de 2 à 8 joueurs, sur un seul téléphone et sans connexion. Jouez une enchère dans votre navigateur.
+partage: capacap
+univers: u-parchemin
+couleur: #fbf6ec
+polices: bricolage-700 figtree-var
+scripts: commun capacap
+jeu: capacap
+---
+<section class="ch parchemin">
+  <div class="in">
+    <h1 class="ch__nom" aria-label="Capacap"><span>Cap</span><i>a</i><span>cap</span></h1>
+    <div class="c-accueil ch__in">
+      {{ fragment('demo-capacap') }}
+      <div class="presente">
+        <p class="sous-titre">Savoir, c'est bien. Oser, c'est mieux.</p>
+        <p class="chapo">Répondez seul pour <strong>trois points</strong>, ou demandez quatre propositions pour <strong>un seul</strong>. Puis vient l'enchère : annoncez combien de bonnes réponses vous tiendrez, pendant que toute la table parie sur votre chute.</p>
+        {{ magasin('capacap') }}
+        <p class="kh__prix">L'essai est gratuit. La version complète coûte 4,99 €, une seule fois.</p>
+        <p class="presente__suite"><a class="lien" href="#encheres">Tenter une enchère {{ icone('bas') }}</a>{{ prevenir('capacap') }}</p>
+        <ul class="faits"><li>2 à 8 joueurs</li><li>Un seul téléphone</li><li>Sans connexion</li><li>Dès 13 ans</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin parchemin--2" id="regle">
+  <div class="in">
+    <h2 class="h2 h2--page">Une manche, en quatre temps.</h2>
+  </div>
+  <ol class="gestes">
+    <li><div class="scene">{{ ecran('capacap/choix', "L'écran du jeu : Karim juge, Zoé doit choisir entre Cinéma et Sport") }}
+      <p class="replique" style="--j:var(--karim);top:35%;left:8%"><b>Karim</b> Cinéma, ou sport ?</p>
+      <p class="replique" style="--j:var(--zoe);top:82%;right:-5%"><b>Zoé</b> Sport. Je crois.</p></div>
+      <h3>Votre voisin vous annonce deux thèmes.</h3><p>Il tient le téléphone, il est votre juge. Vous choisissez, puis le sous-thème se dévoile. Un peu tard pour changer d'avis.</p></li>
+    <li><div class="scene">{{ ecran('capacap/cap', "L'écran du sous-thème « Les expressions du sport », avec deux boutons : Cap ! pour trois points, Pas cap ! pour un point") }}
+      <p class="replique" style="--j:var(--zoe);top:59%;right:-5%"><b>Zoé</b> Cap. Enfin, plutôt cap.</p></div>
+      <h3>Cap, ou pas cap ?</h3><p>Cap, vous répondez sans aide : trois points. Pas cap, on vous lit quatre propositions : un point. Se tromper ne coûte rien.</p></li>
+    <li><div class="scene">{{ ecran('capacap/encheres', "L'écran des enchères : Léa a dit un, Karim a dit deux, Inès peut monter à trois, quatre ou cinq, ou dire Pas cap !") }}
+      <p class="replique" style="--j:var(--lea);top:56.5%;left:4%"><b>Léa</b> Trois.</p>
+      <p class="replique" style="--j:var(--karim);top:49%;right:-5%"><b>Karim</b> Quatre !</p></div>
+      <h3>Tout le monde aux enchères.</h3><p>Cinq questions, sans propositions. Combien en promettez-vous ? Le plus courageux joue pour toute la table.</p></li>
+    <li><div class="scene">{{ ecran('capacap/paris', "L'écran des paris : « Alors, qui croit en Karim ? » Hugo vote Cap, Inès vote Pas cap") }}
+      <p class="replique" style="--j:var(--ines);top:72.5%;left:7%"><b>Inès</b> Il va se planter.</p>
+      <p class="replique" style="--j:var(--karim);top:82%;right:-5%"><b>Karim</b> Je suis là, hein.</p></div>
+      <h3>Et les autres parient.</h3><p>Cap ou pas cap de tenir parole ? Bien parié, un point de plus. Mal parié, un de moins. Personne ne s'ennuie pendant votre tour.</p></li>
+  </ol>
+</section>
+
+<section class="bande bande--ronde velours" id="encheres">
+  <div class="in">
+    <div class="velours__tete">
+      <h2 class="h2 h2--page">Combien en promettez-vous ?</h2>
+      <p class="chapo">C'est le cœur du jeu. Vous connaissez les cinq sous-thèmes, pas les questions. Tenez votre annonce, vous l'empochez. Ratez-la, vous la perdez. La table est prête : Léa, Karim et Zoé jouent contre vous.</p>
+    </div>
+    {{ fragment('demo-enchere') }}
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin" id="themes">
+  <div class="in">
+    <h2 class="h2 h2--page">Quinze thèmes, 480 questions chacun.</h2>
+    <p class="chapo">Un petit carré, une question. Il y en a 7 200 sur ce mur, et les plus foncés sont dans l'essai gratuit. Touchez un thème pour voir ce qu'il cache.</p>
+    <div class="etal">
+      {{ ''.join(f'<input class="vh" type="radio" name="theme" id="t{k}"{" checked" if k == 1 else ""}>' for k in range(1, 16)) }}
+      <div class="etal__murs">{{ ''.join(f'<label for="t{k}" style="--t:{t["c"]}"{" class=libre" if t["libre"] else ""}><i></i>{t["nom"].replace("&", "&amp;")}</label>' for k, t in enumerate(donnees('jeu-capacap')['themes'], 1)) }}</div>
+      {{ ''.join(rayon_capacap(k, t) for k, t in enumerate(donnees('jeu-capacap')['themes'], 1)) }}
+    </div>
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin parchemin--2" id="soiree">
+  <div class="in soiree">
+    <div class="soiree__tel">{{ ecran('capacap/podium', 'Le podium de fin de partie : Léa gagne avec 24 points') }}</div>
+    <div>
+      <h2 class="h2 h2--page">Votre table, vos règles.</h2>
+      <dl class="reglages">
+        <div><dt>En manches, ou en points</dt><dd>Un nombre de tours fixé d'avance, ou le premier arrivé au score que vous choisissez.</dd></div>
+        <div><dt>À chacun son niveau</dt><dd>La même difficulté pour tous, ou un niveau par personne, thème par thème. Le fort en histoire n'a plus d'excuse.</dd></div>
+        <div><dt>Le juge, c'est vous</dt><dd>Presque juste, est-ce juste ? Le téléphone donne la réponse, votre voisin tranche.</dd></div>
+        <div><dt>Un chrono, ou la paix</dt><dd>Un compte à rebours par question, si vous le souhaitez. Il sonne, il ne décide de rien.</dd></div>
+        <div><dt>Vos thèmes</dt><dd>Cochez ceux qui vous plaisent, trois au minimum. Personne n'est obligé d'aimer le sport.</dd></div>
+        <div><dt>La partie vous attend</dt><dd>Elle se sauvegarde après chaque action. On la reprend demain, ou au prochain dîner.</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="in">
+    <h2 class="h2 h2--page titres__h">Et le palmarès n'oublie personne.</h2>
+    <ul class="titres">
+      <li><strong>Le Flambeur</strong><span>Plus de trois annoncés en moyenne aux enchères. Ses amis l'adorent, surtout quand il tombe.</span></li>
+      <li><strong>Le Sniper</strong><span>Plus de 80 % de réussite en réponse directe. Ne l'invitez plus.</span></li>
+      <li><strong>Le Prudent</strong><span>Plus de 70 % de réponses sur propositions. Il attache sa ceinture dans le canapé.</span></li>
+      <li><strong>L'Opportuniste</strong><span>Le plus de points gagnés en finissant deuxième des enchères. C'est un métier.</span></li>
+      <li><strong>Le Généraliste</strong><span>La réussite la plus régulière d'un thème à l'autre. Bon partout, ou moyen partout.</span></li>
+      <li><strong>Le Spécialiste</strong><span>Un thème où il brille, un thème où il coule. L'écart fait plaisir à voir.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin palettes" id="ambiances" data-palettes="capacap">
+  <div class="in palettes__in">
+    <div>
+      <h2 class="h2 h2--page">Seize tenues pour la même salle des ventes.</h2>
+      <p class="chapo">Huit claires, huit sombres. Choisissez-en une : la page l'essaie pour vous.</p>
+      {{ palettes('capacap', 'bois') }}
+    </div>
+    <div class="palettes__tel">{{ ecran('capacap/palette-bois', 'Le jeu dans la palette choisie') }}</div>
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin parchemin--2" id="prix">
+  <div class="in">
+    <h2 class="h2 h2--page">4,99 €. Une fois, deux fois… non, une seule.</h2>
+    {{ fragment('offre', jeu='capacap', mur='', essai=['<strong>300 questions</strong>, 5 thèmes', 'Trois niveaux de difficulté', 'Enchères, paris et tous les réglages', 'Une bannière publicitaire en bas de l’écran pendant les parties'], complet=['<strong>7 200 questions</strong>, 15 thèmes', '160 questions par niveau, dans chaque thème', 'Aucune publicité, aucun abonnement', 'Un seul achat, qui vous suit sur vos autres appareils Android'], compte="À quatre, une partie pose 36 questions au plus. 7 200 questions, c'est donc <strong>de quoi en jouer deux cents</strong>, à moins de trois centimes la partie.", detail="Quatre joueurs, quatre manches : quatre questions individuelles et cinq questions d'enchère par manche.") }}
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin" id="questions">
+  <div class="in faq">
+    <h2 class="h2 h2--page">Le juge répond.</h2>
+    <div>
+      <details><summary>Faut-il être très fort en culture générale ?</summary><p>Moins qu'en bluff. Les propositions rapportent un point à qui sait éliminer, et l'on marque aussi en pariant sur les autres.</p></details>
+      <details><summary>Combien de temps dure une partie ?</summary><p>Vous fixez le nombre de manches, ou le score à atteindre. À quatre, le jeu conseille quatre manches : de quoi remplir un après-dîner.</p></details>
+      <details><summary>Faut-il un téléphone par joueur ?</summary><p>Non. Un seul suffit pour toute la table. Il passe de main en main, et celui qui le tient juge son voisin.</p></details>
+      <details><summary>Et sans réseau ?</summary><p>Tout marche : les questions sont dans le téléphone. Internet sert à l'achat, et à la bannière publicitaire de l'essai.</p></details>
+      <details><summary>Les mêmes questions reviennent-elles ?</summary><p>Jamais deux fois dans la même partie. Et d'une partie à l'autre, le jeu garde pour plus tard celles que vous venez de voir. L'essai, avec ses 300 questions, se répète plus vite.</p></details>
+      <details><summary>À partir de quel âge ?</summary><p>Dès 13 ans. Les questions sont écrites pour des adolescents et des adultes, avec trois niveaux de difficulté.</p></details>
+      <details><summary>Je change de téléphone : je perds mon achat ?</summary><p>Non. Installez le jeu avec le même compte Google, ouvrez « Version complète » et touchez « J'ai déjà acheté ». <a href="/aide.html#restaurer">La marche à suivre</a> tient en trois lignes.</p></details>
+      <details><summary>Et sur iPhone ?</summary><p>Pas encore. Capacap sort d'abord sur Android, à partir d'Android 7.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="bande kf kf--c parchemin parchemin--2">
+  <div class="kf__halo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="in kf__in">
+    {{ image('castor/marteau', tailles='(max-width: 700px) 60vw, 330px') }}
+    <h2 class="h2">Une fois, deux fois… vous jouez ?</h2>
+    {{ magasin('capacap') }}
+    <p class="presente__suite">{{ prevenir('capacap') }}<a class="lien" href="/kikoukoi/">L'autre jeu : Kikoukoi {{ icone('fleche') }}</a></p>
+  </div>
+</section>
+{{ barre('capacap') }}

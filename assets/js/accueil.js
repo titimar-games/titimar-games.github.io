@@ -1,6 +1,6 @@
-import { monter as carte } from './carte-kikoukoi.js?v=ffab284c';
-import { monter as cap } from './cap-ou-pas-cap.js?v=ffab284c';
-import { fr, rejouer } from './outils.js?v=ffab284c';
+import { monter as carte } from './carte-kikoukoi.js?v=e5765a05';
+import { monter as cap } from './cap-ou-pas-cap.js?v=e5765a05';
+import { fr, rejouer } from './outils.js?v=e5765a05';
 
 carte(document.querySelector('[data-demo="kikoukoi"]'));
 cap(document.querySelector('[data-demo="capacap"]'));

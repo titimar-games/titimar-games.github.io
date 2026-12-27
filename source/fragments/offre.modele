@@ -9,6 +9,7 @@
     <p class="offre__prix">4,99 € <small>une seule fois</small></p>
     <ul>{{ ''.join(f"<li>{icone('coche')}<span>{x}</span></li>" for x in complet) }}</ul>
   </div>
+  {{ mur }}
   <div class="offre__compte">
     <p>{{ compte }}</p>
     {{ magasin(jeu) }}

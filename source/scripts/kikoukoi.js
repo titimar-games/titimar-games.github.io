@@ -1,6 +1,7 @@
 import { monter as seul } from './carte-kikoukoi.js';
 import { monter as plusieurs } from './a-plusieurs.js';
 import { monter as palettes } from './palettes.js';
+import { monter as lampe } from './lampe.js';
 
 const racine = document.querySelector('[data-demo="kikoukoi"]');
 const carteSeule = seul(racine), table = plusieurs(racine);
@@ -13,3 +14,4 @@ modes.addEventListener('change', (e) => {
   if (aPlusieurs) table.entrer(); else { table.sortir(); carteSeule.entrer(); }
 });
 palettes(document.querySelector('[data-palettes]'));
+lampe(document.querySelector('[data-lampe]'));

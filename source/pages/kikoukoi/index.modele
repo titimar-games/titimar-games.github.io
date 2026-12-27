@@ -11,7 +11,7 @@ jeu: kikoukoi
 <section class="kh nuit">
   <div class="in kh__in">
     <h1 class="kh__nom" aria-label="Kikoukoi"><span style="--f:var(--ki)">Ki<small>une personne</small></span><span style="--f:var(--kou)">kou<small>un lieu</small></span><span style="--f:var(--koi)">koi<small>une chose</small></span></h1>
-    <div class="kh__scene">
+    <div class="kh__scene" data-lampe>
       <div class="kh__halo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
       {{ image('renard/accueil', alt='Le renard génie de Kikoukoi, sorti de sa lampe', tailles='(max-width: 860px) 62vw, 460px', presse=True) }}
     </div>
@@ -19,6 +19,7 @@ jeu: kikoukoi
       <p class="sous-titre">Devinez avant tout le monde.</p>
       <p class="chapo">Un arbitre lit des indices, du plus obscur au plus évident, et toute la table cherche en même temps. Trouvez au premier et vous raflez <strong>dix points</strong>. Attendez le dernier, il n'en reste <strong>qu'un</strong>.</p>
       {{ magasin('kikoukoi') }}
+      <p class="kh__prix">L'essai est gratuit. La version complète coûte 4,99 €, une seule fois.</p>
       <p class="presente__suite"><a class="lien" href="#jouer">Jouer une carte {{ icone('bas') }}</a>{{ prevenir('kikoukoi') }}</p>
       <ul class="faits"><li>2 à 8 joueurs</li><li>Un seul téléphone</li><li>Sans connexion</li><li>Dès 13 ans</li></ul>
     </div>
@@ -45,17 +46,28 @@ jeu: kikoukoi
     <h2 class="h2 h2--page">Quatre gestes, et vous savez jouer.</h2>
   </div>
   <ol class="gestes">
-    <li>{{ ecran('kikoukoi/passation', "L'écran du jeu : « Passe le téléphone à l'arbitre du tour, Zoé »") }}<h3>On passe le téléphone à l'arbitre.</h3><p>Lui seul verra la réponse. Les autres posent leurs mains bien à plat sur la table.</p></li>
-    <li>{{ ecran('kikoukoi/indice-1', "L'écran de l'arbitre au premier indice, qui vaut dix points") }}<h3>Il lit, toute la table cherche.</h3><p>Le premier indice est tordu et vaut dix points. N'importe qui peut répondre, n'importe quand, aussi fort qu'il veut.</p></li>
-    <li>{{ ecran('kikoukoi/indice-5', "L'écran de l'arbitre au cinquième indice : la carte ne vaut plus que six points") }}<h3>Les points fondent.</h3><p>Toutes les dix secondes, un indice plus clair et un point de moins. Attendre rassure. Attendre coûte.</p></li>
-    <li>{{ ecran('kikoukoi/resultat', "L'écran du résultat : Karim trouve le pôle Nord et marque sept points") }}<h3>Le premier qui trouve rafle tout.</h3><p>L'arbitre valide, les points tombent, et c'est au suivant de lire. Un doute sur le plus rapide ? Tout se corrige.</p></li>
+    <li><div class="scene">{{ ecran('kikoukoi/passation', "L'écran du jeu : « Passe le téléphone à l'arbitre du tour, Zoé »") }}
+      <p class="replique" style="--j:var(--zoe);top:64%;left:9%"><b>Zoé</b> Personne ne se penche.</p></div>
+      <h3>On passe le téléphone à l'arbitre.</h3><p>Lui seul verra la réponse. Les autres jurent de ne pas regarder.</p></li>
+    <li><div class="scene">{{ ecran('kikoukoi/indice-1', "L'écran de Zoé, l'arbitre, au premier indice : « Chez moi, toutes les directions terrestres pointent théoriquement vers le sud. » Il vaut dix points.") }}
+      <p class="replique" style="--j:var(--hugo);top:36%;right:-5%"><b>Hugo</b> L'Australie !</p>
+      <p class="replique" style="--j:var(--zoe);top:52%;left:15%"><b>Zoé</b> Non.</p></div>
+      <h3>Il lit, toute la table cherche.</h3><p>Le premier indice est tordu et vaut dix points. Répondez quand vous voulez, aussi fort que vous voulez.</p></li>
+    <li><div class="scene">{{ ecran('kikoukoi/indice-3', "Le même écran au troisième indice : « Je ne repose pas sur un continent rocheux permanent. » La carte ne vaut plus que huit points.") }}
+      <p class="replique" style="--j:var(--ines);top:41%;right:-5%"><b>Inès</b> L'Antarctique !</p>
+      <p class="replique" style="--j:var(--zoe);top:57%;left:15%"><b>Zoé</b> Tu écoutes quand je lis ?</p></div>
+      <h3>Les points fondent.</h3><p>Toutes les dix secondes, un indice plus clair et un point de moins. Attendre rassure. Attendre coûte.</p></li>
+    <li><div class="scene">{{ ecran('kikoukoi/resultat', "L'écran du résultat : Karim trouve le pôle Nord au quatrième indice et marque sept points") }}
+      <p class="replique" style="--j:var(--karim);top:58.4%;left:7%"><b>Karim</b> LE PÔLE NORD !</p>
+      <p class="replique" style="--j:var(--hugo);top:68.6%;right:-5%"><b>Hugo</b> J'allais le dire.</p></div>
+      <h3>Le premier qui trouve rafle tout.</h3><p>Sept points pour Karim, et c'est au suivant de lire. Un doute sur le plus rapide ? L'arbitre peut tout corriger.</p></li>
   </ol>
 </section>
 
 <section class="bande bande--ronde nuit nuit--2" id="themes">
   <div class="in">
-    <h2 class="h2 h2--page">Douze thèmes. Et vous, à dix points ?</h2>
-    <p class="chapo">Voici le premier indice de trois vraies cartes par thème, celui qui en vaut dix. Une idée ? Touchez la carte pour la retourner.</p>
+    <h2 class="h2 h2--page">Trouveriez-vous au premier indice ?</h2>
+    <p class="chapo">Douze thèmes, trois vraies cartes pour chacun, et seulement le premier indice : celui qui vaut dix points. Une idée ? Retournez la carte.</p>
     <div class="vitrine">
       {{ ''.join(f'<input class="vh" type="radio" name="theme" id="t{k}"{" checked" if k == 1 else ""}>' for k in range(1, 13)) }}
       <div class="vitrine__liste">{{ ''.join(f'<label for="t{k}" style="--t:{t["c"]}">{t["nom"].replace("&", "&amp;")}</label>' for k, t in enumerate(donnees('jeu-kikoukoi')['themes'], 1)) }}</div>
@@ -96,13 +108,13 @@ jeu: kikoukoi
 <section class="bande bande--ronde nuit nuit--2" id="prix">
   <div class="in">
     <h2 class="h2 h2--page">Essayez. Si la table en redemande, c'est 4,99 €.</h2>
-    {{ fragment('offre', jeu='kikoukoi', essai=['<strong>80 cartes</strong>, 4 thèmes', 'KI, KOU et KOI, trois niveaux', 'Tous les modes et tous les réglages', 'Une bannière publicitaire en bas de l’écran pendant les parties'], complet=['<strong>2 000 cartes</strong>, 12 thèmes', 'KI, KOU et KOI, trois niveaux, sur chaque thème', 'Aucune publicité, aucun abonnement', 'Un seul achat, qui vous suit sur vos autres appareils Android'], compte="À quatre, 2 000 cartes font <strong>100 parties sans jamais revoir la même</strong>. Cinq centimes la partie.", detail="Quatre joueurs, cinq manches : 20 cartes par partie. Aucune carte ne revient avant que toutes soient sorties, tous thèmes et niveaux cochés.") }}
+    {{ fragment('offre', jeu='kikoukoi', essai=['<strong>80 cartes</strong>, 4 thèmes', 'KI, KOU et KOI, trois niveaux', 'Tous les modes et tous les réglages', 'Une bannière publicitaire en bas de l’écran pendant les parties'], mur=fragment('mur-kikoukoi'), complet=['<strong>2 000 cartes</strong>, 12 thèmes', 'KI, KOU et KOI, trois niveaux, sur chaque thème', 'Aucune publicité, aucun abonnement', 'Un seul achat, qui vous suit sur vos autres appareils Android'], compte="À quatre, 2 000 cartes font <strong>100 parties sans jamais revoir la même</strong>. Cinq centimes la partie.", detail="Quatre joueurs, cinq manches : 20 cartes par partie. Aucune carte ne revient avant que toutes soient sorties, tous thèmes et niveaux cochés.") }}
   </div>
 </section>
 
 <section class="bande bande--ronde nuit" id="questions">
   <div class="in faq">
-    <h2 class="h2 h2--page">Ce qu'on nous demande.</h2>
+    <h2 class="h2 h2--page">Vous alliez justement demander.</h2>
     <div>
       <details><summary>Combien de temps dure une partie ?</summary><p>Vous le réglez, en manches ou en points. À quatre, le jeu propose cinq manches, soit vingt cartes : comptez une petite heure. La partie rapide va deux fois plus vite.</p></details>
       <details><summary>Faut-il un téléphone par joueur ?</summary><p>Non, justement. Il en faut un seul pour toute la table, et il passe d'arbitre en arbitre.</p></details>

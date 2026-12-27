@@ -1,279 +1,238 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" class="u-parchemin">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Capacap · TitiMar Games</title>
-<meta name="description" content="Capacap, le quizz des courageux : un jeu de culture générale où l'on annonce, devant tout le monde, combien de bonnes réponses on se sent capable d'aligner. 2 à 8 joueurs, un seul téléphone, sans connexion.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Capacap, le quizz où il faut oser</title>
+<meta name="description" content="Cap de répondre seul, pour trois points ? Capacap est un quizz de soirée avec enchères et paris, de 2 à 8 joueurs, sur un seul téléphone et sans connexion. Jouez une enchère dans votre navigateur.">
 <link rel="canonical" href="https://titimar-games.github.io/capacap/">
-<meta name="theme-color" content="#f1e9d9">
-<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="../assets/img/favicon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-<link rel="preload" href="../assets/polices/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/polices/bricolage-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#fbf6ec">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/img/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/polices/bricolage-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=e5765a05">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="TitiMar Games">
-<meta property="og:title" content="Capacap — Le quizz des courageux">
-<meta property="og:description" content="On ne gagne pas en sachant tout. On gagne en annonçant juste.">
+<meta property="og:title" content="Capacap, le quizz où il faut oser">
+<meta property="og:description" content="Cap de répondre seul, pour trois points ? Capacap est un quizz de soirée avec enchères et paris, de 2 à 8 joueurs, sur un seul téléphone et sans connexion. Jouez une enchère dans votre navigateur.">
 <meta property="og:url" content="https://titimar-games.github.io/capacap/">
-<meta property="og:image" content="https://titimar-games.github.io/assets/img/partage.png">
+<meta property="og:image" content="https://titimar-games.github.io/assets/img/partage/capacap.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script defer src="../assets/demo-capacap.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["VideoGame", "MobileApplication"], "name": "Capacap", "url": "https://titimar-games.github.io/capacap/", "description": "Cap de répondre seul, pour trois points ? Capacap est un quizz de soirée avec enchères et paris, de 2 à 8 joueurs, sur un seul téléphone et sans connexion. Jouez une enchère dans votre navigateur.", "inLanguage": "fr", "operatingSystem": "Android 7 ou plus récent", "applicationCategory": "GameApplication", "genre": "Jeu de société", "playMode": "MultiPlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 8}, "image": "https://titimar-games.github.io/assets/img/partage/capacap.png", "publisher": {"@type": "Organization", "name": "TitiMar Games", "url": "https://titimar-games.github.io/", "logo": "https://titimar-games.github.io/assets/img/favicon-192.png", "email": "titimar.games@gmail.com"}}]}</script>
 </head>
-<body class="page-jeu page-capacap">
-<a class="passer-au-contenu" href="#contenu">Aller au contenu</a>
-
-<svg class="sprite" aria-hidden="true" focusable="false">
-  <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-</svg>
-
+<body class="page-capacap">
+<a class="passer" href="#contenu">Aller au contenu</a>
 <header class="entete">
-  <div class="enveloppe entete__in">
-    <a class="marque" href="../" aria-label="TitiMar Games, accueil">
-      <img class="marque__renard" src="../assets/img/renard-400.webp" alt="" width="364" height="400">
-      <span class="marque__mot" aria-hidden="true"></span>
-    </a>
-    <nav class="nav" aria-label="Navigation principale">
-      <a href="../kikoukoi/">Kikoukoi</a>
-      <a href="./" aria-current="page">Capacap</a>
-      <a class="nav__large" href="../#studio">Le studio</a>
-      <a class="nav__large" href="../#contact">Contact</a>
-    </nav>
-  </div>
+  <a class="entete__marque" href="/" aria-label="TitiMar Games, l'accueil"><svg class="mot" viewBox="0 0 666 230" role="img" aria-label="TitiMar Games"><path fill-rule="evenodd" d="M487.8 229C481.8 228.4 477.6 226.5 473.3 222.4C470.9 220 471.1 219.4 475.8 214.7C477.6 212.9 477.5 212.9 479.8 214.8C487.6 221.2 498.5 220.8 498.5 214.1C498.5 211.4 496.8 210.2 489.5 208.1C478.9 205 475.9 203 473.8 197.4C469 184.5 485.2 173.4 499.7 179.7C504 181.5 508 184.3 508 185.4C508 185.8 504.3 190.5 503.2 191.6C502.2 192.5 501.5 192.4 499.6 190.9C492.8 185.4 482.5 187.1 484 193.5C484.4 195.5 486.3 196.6 491.8 198.1C505.1 201.8 509 205.3 509.1 213.6C509.1 222.5 500.3 230 490.5 229.2C490.3 229.2 489.1 229.1 487.8 229ZM172 228.5C146 222.9 145.9 185.4 171.9 178.6C179.2 176.7 189.5 179.1 194.7 183.8C197.2 186.1 197.1 186.3 193 190.6C190.5 193.2 190.2 193.2 188.1 191.6C181.9 186.6 173.6 186.6 168.3 191.5C156.7 202.2 165.9 222 181 218.9C186.1 217.8 188 216.1 188 212.8C188 209.7 188.3 209.8 182.9 209.7C177.4 209.5 177.8 209.8 177.8 205.2C177.8 201.3 177.9 200.9 179.1 200.5C180.4 200.1 196.7 200.4 197.4 200.9C198.2 201.5 198.2 201.7 198.2 211.1L198.2 219.9L196.4 221.6C189.9 227.7 180.6 230.4 172 228.5ZM232.3 228.1C231.6 227.6 231.6 226.2 232.4 224.6C232.7 223.9 233 223.3 233 223.2C233 223.1 233.2 222.5 233.5 221.9C233.7 221.3 234.2 220.1 234.6 219.2C234.9 218.3 235.4 217.3 235.6 216.9C235.8 216.5 236 216 236 215.8C236 215.6 236.2 215.1 236.5 214.6C236.8 214.1 237 213.5 237 213.3C237 213.2 237.2 212.5 237.5 211.9C237.8 211.4 238.5 209.5 239.1 207.9C240.3 204.8 240.9 203.4 241.3 202.7C241.4 202.5 242.7 199.1 244.3 195.1C247 188.4 247.9 186.2 248.5 184.9C248.7 184.4 249.3 182.9 249.8 181.3C250.7 178.9 253.6 178.2 259.2 178.9C260.5 179 262 180.5 262 181.7C262 181.9 262.2 182.4 262.4 182.8C262.6 183.3 262.9 184.1 263.1 184.6C263.3 185.2 263.7 186.2 264 186.9C264.3 187.7 264.7 188.8 265 189.5C265.3 190.2 265.7 191.3 266 192C266.3 192.7 266.7 193.8 267 194.5C267.3 195.2 267.7 196.3 268 197.1C268.3 197.8 268.7 198.8 268.9 199.4C269.1 199.9 269.4 200.7 269.6 201.2C269.8 201.6 270 202 270 202.2C270 202.3 270.2 202.8 270.5 203.4C270.8 203.9 271 204.5 271 204.6C271 204.8 271.2 205.3 271.5 205.9C271.7 206.4 272.2 207.6 272.5 208.4C272.8 209.2 273.3 210.4 273.5 211.1C273.8 211.7 274.2 212.8 274.5 213.5C274.8 214.2 275.2 215.3 275.5 215.9C275.8 216.6 276.3 217.9 276.6 218.9C277 219.8 277.4 221 277.6 221.4C277.8 221.8 278.3 222.9 278.6 223.8C278.9 224.7 279.4 225.7 279.6 226.1C280.5 227.9 279.2 228.5 274.3 228.5C269.7 228.5 269.5 228.4 268.6 226.4C267.2 223.1 267 222.7 267 222.4C267 222.2 266.7 221.3 266.2 220.5L265.5 219L256 219C245 219 245.6 218.9 244.7 221.3C244.3 222.3 243.8 223.7 243.5 224.4C243.3 225.1 243 225.9 242.9 226.2C242.5 228.2 241.6 228.5 237.1 228.5C233.7 228.5 232.8 228.4 232.3 228.1ZM315.6 228.3C314 227.6 314.1 229.3 314.2 203.6C314.2 177.8 314.1 179.2 315.8 178.9C316.2 178.8 318.3 178.8 320.5 178.9C325.2 179.1 324.8 178.9 326.8 182.4C327.4 183.6 328.1 184.8 328.3 185C328.4 185.2 328.7 185.8 329 186.2C329.2 186.7 329.8 187.8 330.2 188.6C331.3 190.5 332.4 192.6 333.4 194.4C334.6 196.7 336.3 199.7 337 201.1C337.4 201.8 337.9 202.8 338.1 203.2C339.1 205.3 339.5 205.4 340.4 203.6C340.8 202.8 341.8 201 342.6 199.6C343.4 198.2 344 196.9 344 196.8C344 196.7 344.1 196.5 344.3 196.3C344.6 196 345.9 193.7 347.1 191.5C347.4 190.9 348 189.6 348.5 188.8C349 187.9 349.8 186.5 350.2 185.7C350.6 185 351.3 183.7 351.8 182.9C352.2 182.1 352.7 181.2 352.9 181C353.9 179.1 354.1 179.1 358.5 178.9C365.6 178.6 364.7 175.4 364.7 203.3C364.8 231.5 365.4 228.5 359.3 228.5C353.8 228.5 354.3 229.9 354.3 212.9C354.4 200.4 354.3 199.2 354 199.2C353.5 199.3 353.3 199.5 352.5 201.2C352.2 202 351.5 203.3 350.9 204.1C350.4 204.8 350 205.5 350 205.6C350 205.7 349.1 207.3 348.1 209.2C347 211.1 345.8 213.2 345.4 214C345 214.8 344.4 215.8 344.1 216.4C343.8 216.9 343.3 217.8 343 218.2C342.2 219.7 338.5 220.4 336.8 219.5C336.4 219.3 332.4 212.6 330.4 208.8C329.7 207.3 329 206 327.9 204.2C327.5 203.6 326.9 202.5 326.6 201.8C325.6 199.8 325 199 324.6 199C324.2 199 323.9 199.7 324.2 200C324.3 200.3 324.3 227.1 324.1 227.6C323.8 228.4 317.2 228.9 315.6 228.3ZM403.8 228.2C402.7 227.8 402.7 227.6 402.8 203.2C402.9 181.1 402.9 179.7 403.3 179.3C403.8 178.9 432.7 178.5 434.9 178.9C436.2 179.1 436.5 179.9 436.5 183.7C436.5 188.7 437.7 188.2 424.4 188.2C413.9 188.2 413.5 188.3 413.3 188.7C412.8 189.5 412.9 197.9 413.3 198.2C413.6 198.4 416.4 198.5 423 198.5C434.6 198.5 433.8 198.1 433.8 203.2C433.8 208.3 434.5 208 423 208C414.2 208 413.5 208 413.3 208.4C412.9 209.2 412.9 218.1 413.3 218.6C413.7 218.9 415.4 218.9 424.5 219C430.4 219 435.4 219.1 435.6 219.2C437.4 219.9 437.2 227.6 435.3 228.3C434.5 228.6 404.6 228.6 403.8 228.2ZM262 208.9C262 208.7 261.8 208 261.5 207.4C261.3 206.8 260.8 205.7 260.5 204.9C260.2 204.1 259.8 202.9 259.5 202.3C259.2 201.7 259 201.1 259 201C259 200.8 258.8 200.2 258.5 199.7C257.7 197.8 256.8 195.2 256.8 194.8C256.8 193.8 256 193.4 255.5 194C255.2 194.3 255 194.7 255 195C255 195.2 254.8 195.7 254.6 196.1C254.4 196.5 253.9 197.6 253.6 198.5C253.3 199.4 252.8 200.7 252.5 201.4C252.2 202.1 252 202.7 252 202.9C252 203 251.8 203.6 251.5 204.1C251.2 204.7 251 205.3 251 205.5C251 205.7 250.7 206.5 250.3 207.3C249.3 209.6 249.2 209.5 256.1 209.4C261.5 209.4 261.9 209.3 262 208.9ZM14.2 205.5C6.2 205.4 6.1 205.4 5 204.1C3.7 202.7 4.4 199.8 6.3 198.9C7.5 198.2 115.9 198.3 117.2 199C119.9 200.4 119.7 204.2 116.9 205.4C116.1 205.7 31.7 205.8 14.2 205.5ZM546.3 205.2C543.8 204 543.7 200.4 546 199C547.2 198.3 655.3 198.2 656.5 198.9C658.8 200.3 658.8 203.9 656.5 205.1C655.3 205.7 547.6 205.9 546.3 205.2ZM502.9 151C499.7 150.7 494.7 149.5 492.3 148.5C491.7 148.2 491.1 148 491 148C489.2 148 481.3 142.7 478.5 139.6C471.2 131.4 468 116.3 471.6 106.8C471.8 106.3 472 105.5 472.1 105.1C474.5 94.1 488.6 85 505.8 83.2C516.4 82.2 520.2 82.3 535.6 84C541.3 84.6 541 84.8 540.4 81.6C539.2 74.5 534.3 69.8 526.4 68C519.6 66.4 507.4 67.6 500.2 70.7C499.9 70.9 498.8 71.3 497.9 71.6C495.7 72.5 494 73.2 493.4 73.5C487.8 76.7 484.4 75.9 482.6 71.1C482.2 70 481.5 68.3 481.1 67.2C479.6 64 479.3 63.4 478.6 61.8C478.3 60.9 477.8 59.8 477.6 59.5C476.6 57.5 477.3 55.3 479.6 53.8C480.7 53 487.6 49 487.9 49C487.9 49 488.8 48.6 489.8 48.1C495 45.7 500.1 44 504.8 43.1C505.8 42.9 507.2 42.7 507.8 42.5C515.7 40.7 532.1 41.3 539.4 43.7C559.1 49.9 568.4 61.4 570 81.3C570.6 89.5 570.2 146 569.5 147C567.8 149.4 567.7 149.5 555.6 149.5C542 149.5 541.6 149.3 541.4 142.6C541.3 139.7 540.9 139.1 539.9 140.3C538.7 141.7 534 144.9 531 146.4C530.2 146.7 529.2 147.2 528.7 147.5C528.2 147.8 527.6 148 527.3 148C527.1 148 526.6 148.2 526.2 148.4C522.5 150.3 510.2 151.7 502.9 151ZM212.1 150.9C211.8 150.8 210.7 150.6 209.5 150.4C203.7 149.3 198.5 147.2 194.6 144.3C193.1 143.1 189.2 138.9 188.5 137.6C188.1 136.8 187.5 136 187.4 135.8C186.2 134.2 183.8 127.5 182.9 123.1C182.8 122.4 182.6 112.1 182.6 96.3C182.5 82.2 182.4 70.6 182.4 70.5C182.3 70.4 179.7 70.3 176.7 70.2C167.7 70 168 70.4 167.9 57C167.9 46.6 167.9 46.7 169.3 45.1C170.5 43.7 170.9 43.7 176.6 43.5C183.3 43.3 182.5 44.9 182.5 32C182.5 14.7 181.2 16 197.6 15.9C213.7 15.9 212.1 14.2 212.2 30.8C212.4 42.9 212.4 42.9 213 43.2C213.4 43.4 216.6 43.5 224.4 43.5C240.7 43.5 239.8 42.7 239.8 56.7C239.8 71.1 240.7 70.2 224 70.2C215.7 70.2 212.8 70.3 212.6 70.5C212 71.1 212.1 113.9 212.6 116.2C214.3 123.6 221.3 125.8 232.1 122.2C235.5 121.1 238 122.5 238 125.7C238 126.4 238.2 127.5 238.4 128.4C238.5 129.2 238.8 130.6 238.9 131.4C238.9 132.2 239.2 133.9 239.5 135.2C239.8 136.6 240 138 240 138.5C240 138.9 240.2 140.1 240.4 141C241 143.5 239.8 146.3 237.9 146.9C237.6 147 236.9 147.2 236.4 147.5C234.9 148.1 233.8 148.5 232.2 148.9C231.5 149.1 230.5 149.4 230.1 149.5C226.9 150.5 214.7 151.4 212.1 150.9ZM43.8 149.1C42.5 148.7 41.4 147.8 40.7 146.4C40.3 145.5 40.2 144.2 40.2 91C40.2 36.5 40.2 36.5 39.6 35.9C38.9 35.3 38.9 35.3 21.5 35.2C-1.7 35.1 0.4 36.5 0.5 21C0.5 8.6 0.6 8.2 3.9 6.5C5.7 5.6 105.1 5.7 107 6.7C109.9 8.2 109.9 7.8 109.9 20.2C110.1 36.7 112.2 35.1 89.5 35.2C72.4 35.3 72.4 35.3 71.7 35.9C71 36.6 71 36.6 71 90.8C71 150.6 71.1 145.8 69.4 147.7C67.8 149.5 67.5 149.5 55.4 149.5C47.2 149.5 44.6 149.4 43.8 149.1ZM125.6 149.2C124.6 148.8 123.3 147.6 122.7 146.4C122 144.8 122 48.2 122.7 46.6C124.1 43.6 124.5 43.5 137.2 43.5C150.2 43.5 150.6 43.6 151.9 46.7C152.4 47.7 152.4 144 152 145.6C151.6 147.1 149.7 148.8 148 149.2C146.3 149.6 126.7 149.6 125.6 149.2ZM261 149.1C259.6 148.7 258.2 147.3 257.8 145.8C257.4 144.4 257.4 49 257.8 47.3C258.7 43.8 259.8 43.5 272.7 43.5C285.3 43.5 286.2 43.7 287.2 47.2C287.7 48.9 287.6 144.3 287.1 145.8C286.6 147.3 285.2 148.7 283.7 149.1C281.9 149.7 262.7 149.6 261 149.1ZM313.9 149.2C312.6 148.7 311.1 147.2 310.8 145.9C310.4 144.3 310.4 11.5 310.7 10C311.1 8.6 312.1 7.5 313.7 6.6C315.4 5.7 338.3 5.7 340.1 6.6C342.9 8 342.8 7.9 348.3 18.8C350 22.2 351.7 25.4 352.1 26.1C352.5 26.8 354.2 30.2 356 33.6C357.8 37.1 359.8 40.9 360.5 42.2C361.2 43.6 362.6 46.3 363.6 48.4C364.7 50.4 366.2 53.4 367 54.9C369.2 59 369.4 59.4 372.9 66.1C375.8 71.9 378 76.1 379.6 79.1C380 79.8 380.2 80.5 380.2 80.6C380.2 82.3 381.6 81.8 382.6 79.7C383.1 78.7 384 77 384.5 76C385.1 75 386.7 72 388 69.4C389.3 66.8 390.8 64 391.2 63.2C391.6 62.5 392.3 61.2 392.8 60.4C393.2 59.5 394.7 56.7 396 54.1C397.3 51.5 399 48.2 399.7 46.9C400.5 45.5 402.2 42.1 403.6 39.4C406.1 34.5 408.6 29.7 410 27.1C410.4 26.4 411.8 23.7 413.1 21.1C414.4 18.5 416.2 15.1 417 13.6C417.8 12.1 418.7 10.5 418.9 10.1C419.3 9.2 421.2 7 421.6 7C421.7 7 422.2 6.8 422.6 6.6C423.9 5.8 446.7 5.8 448.5 6.5C450.1 7.2 450.9 8.1 451.5 9.8C452.3 12.1 452.3 143.8 451.5 145.8C450.1 149.4 449.7 149.5 436.3 149.5C424.9 149.5 424.5 149.4 423.1 148.2C421.2 146.7 421.4 150.3 421.2 107.5C421.1 69.8 421.1 69.1 420.6 69.1C420.3 69.1 420.1 69.4 420 69.8C419.8 70.4 418.4 73 417.1 75.1C416.8 75.7 416.3 76.6 416 77.1C415.7 77.7 415.2 78.7 414.8 79.4C412.9 82.6 411.6 85.1 411 86.5C410.9 86.8 410.2 88 409.6 89.1C409 90.2 408.3 91.6 408 92.1C407.7 92.7 407.2 93.6 406.9 94.1C406 95.8 403.6 100.2 402.1 103.1C401.3 104.6 400.4 106.4 400 107.1C399.7 107.7 399 108.9 398.6 109.7C398.2 110.5 397.5 111.8 397 112.6C396.6 113.5 395.1 116.2 393.9 118.6C389.7 126.8 390.3 126.5 380.9 126.5C372.1 126.6 372 126.6 369.1 120.8C368.3 119.2 367.1 117.1 366.6 116.1C365 113.3 359.8 103.2 356.6 97C356 95.8 355.4 94.7 355.2 94.4C355.1 94.2 354.9 93.8 354.8 93.6C354.6 93.3 354.2 92.5 353.7 91.8C353.3 91 352.4 89.4 351.7 88.1C351.1 86.9 350.1 85 349.5 83.9C348.9 82.8 347.8 80.8 347.1 79.4C346.4 78 345.5 76.3 345.1 75.6C344.2 74.3 342.1 70.2 341.9 69.4C341.8 69.2 341.6 69 341.3 69C340.9 69.1 340.9 71.2 340.8 107.3C340.7 144.5 340.7 145.4 340.2 146.4C339.6 147.8 338.5 148.7 337.1 149.1C335.6 149.6 315.4 149.6 313.9 149.2ZM595.1 149.2C594.1 148.9 593.1 147.9 592.4 146.6C591.8 145.5 591.4 49.5 592 47.3C592.9 43.8 594 43.5 606.6 43.5C621.3 43.5 621.4 43.6 621.6 51.9C621.6 56.4 621.9 56.7 623.3 54.4C625.2 51.5 630.7 47.1 635 45C643.6 40.8 652.4 40.4 662.3 43.9C664.8 44.8 666.8 48 665.6 49.3C665.4 49.5 665 50.7 664.8 52C664.5 53.3 663.9 56 663.4 58C662.9 60 662 63.9 661.4 66.6C659.7 73.9 658.9 74.7 654.8 72.9C641.1 67.1 626.5 74.3 622.9 88.6C621.8 93.2 621.8 94 621.8 120.3C621.8 144.1 621.7 145.3 621.3 146.3C620.7 147.6 619.3 148.9 618.1 149.2C616.8 149.6 596.2 149.6 595.1 149.2ZM521.6 126.3C533.4 124.1 540.8 117.1 540.8 108C540.8 105.2 541 105.4 535.6 105C533.3 104.8 530 104.6 528.2 104.5C508.8 103.1 500.2 106.6 500.1 115.8C500.1 121.2 503.6 124.8 510.1 126.1C511.2 126.4 512.2 126.6 512.2 126.6C512.6 127 519.4 126.7 521.6 126.3ZM133.8 34.1C132.9 33.9 130 32.8 129.3 32.3C125.8 30.2 124.1 28.6 122.8 26C118.4 17.8 121.6 6.9 129.6 3.1C142.6 -3.2 156.6 7.8 153.3 21.9C151.3 30.1 142.3 35.8 133.8 34.1ZM268.4 34C259.2 31.8 253.5 21.8 256.5 12.9C257.9 8.6 260.8 4.9 263.9 3.4C264.7 3 265.6 2.6 265.8 2.5C269.3 0.7 276.4 1 280 3.3C280.2 3.4 280.8 3.7 281.3 4C282.6 4.7 285.3 7.4 286 8.7C286.3 9.2 286.6 9.8 286.7 10C287.3 11 288 12.7 288 13.2C288 13.4 288.2 14.5 288.4 15.5C290.7 26.3 279.6 36.6 268.4 34Z"/></svg></a>
+  <nav class="nav" aria-label="Le site"><a href="/kikoukoi/">Kikoukoi</a><a href="/capacap/" aria-current=page>Capacap</a><a class="nav__large" href="/#prix">Le prix</a><a href="/aide.html">Aide</a></nav>
 </header>
-
 <main id="contenu">
-
-  <section class="enveloppe heros" aria-labelledby="titre-jeu">
-    <div class="heros__texte">
-      <p class="surtitre">Quiz et enchères · 2 à 8 joueurs</p>
-      <h1 class="heros__nom" id="titre-jeu">Capacap</h1>
-      <p class="ruban">Le quizz des courageux</p>
-      <p class="heros__pitch">On ne gagne pas en sachant tout. On gagne en annonçant juste.</p>
-      <p>Un jeu de culture générale où le vrai duel se joue avant la question : chacun annonce, devant tout le monde, combien de bonnes réponses il se sent capable d'aligner. Trop prudent, on laisse filer les points ; trop gourmand, on les perd.</p>
-      <div class="actions">
-        <a class="bouton bouton--bois" href="#demo">Essayer une enchère <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
-        <a class="bouton bouton--bois-trait" href="#regles">Comment on joue</a>
-      </div>
-      <p class="store"><span>Bientôt sur Google Play<small>Pour téléphones Android</small></span></p>
-    </div>
-    <img class="heros__mascotte" src="../assets/img/capacap/castor-livre.webp" alt="Le castor de Capacap, en robe de juge, lève le doigt un livre à la main." width="301" height="333">
-  </section>
-
-  <section class="enveloppe bloc" id="demo" aria-labelledby="titre-demo">
-    <div class="bloc__tete">
-      <p class="surtitre">À vous de jouer</p>
-      <h2 class="titre-section" id="titre-demo">Une enchère, comme à la table.</h2>
-      <p>Quatre joueurs, cinq thèmes, des questions encore cachées. Léa a ouvert, Max a monté, Inès a passé : c'est à vous d'annoncer.</p>
-    </div>
-
-    <div class="demo-c" data-demo-capacap>
-      <div class="demo-c__plateau">
-        <div>
-          <p class="demo-c__titre">Le paquet de l'enchère</p>
-        </div>
-        <ul class="demo-c__paquet" aria-label="Les cinq thèmes de l'enchère">
-          <li><span>Géographie</span><b>Les montagnes</b></li>
-          <li><span>Musique</span><b>Les instruments de musique</b></li>
-          <li><span>Sport</span><b>Le rugby</b></li>
-          <li><span>Insolite &amp; Culture G</span><b>Les records du monde</b></li>
-          <li><span>Cinéma &amp; Séries</span><b>Studio Ghibli</b></li>
-        </ul>
-        <ul class="demo-c__joueurs" data-joueurs aria-label="Les joueurs">
-          <li class="joueur"><b>Léa</b><span>mise 1</span></li>
-          <li class="joueur"><b>Max</b><span>mise 2</span></li>
-          <li class="joueur est-sorti"><b>Inès</b><span>a passé</span></li>
-          <li class="joueur est-actif"><b>Vous</b><span>à vous</span></li>
-        </ul>
-        <div class="demo-c__journal" data-journal aria-live="polite">
-          <p>Léa ouvre à 1, Max monte à 2, Inès passe. <strong>À vous : plus de 2, ou passer.</strong></p>
-        </div>
-        <div class="demo-c__offres" data-offres>
-          <button type="button" data-mise="3">3</button>
-          <button type="button" data-mise="4">4</button>
-          <button type="button" data-mise="5">5</button>
-          <button class="passer" type="button" data-mise="0">Passer</button>
-        </div>
-        <div class="demo-c__defi" data-defi hidden></div>
-      </div>
-      <div class="demo-c__cote" aria-hidden="true">
-        <img class="demo-c__castor" src="../assets/img/capacap/castor-pense.webp" alt="" width="237" height="324" data-castor>
-        <p class="demo-c__bulle" data-bulle>Combien en êtes-vous capable ?</p>
+<section class="ch parchemin">
+  <div class="in">
+    <h1 class="ch__nom" aria-label="Capacap"><span>Cap</span><i>a</i><span>cap</span></h1>
+    <div class="c-accueil ch__in">
+      <div class="dc" data-demo="capacap">
+  <div class="dc__scene">
+    <div class="dc__ondes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="dc__bulle" aria-live="polite">Approchez. Je ne mords que le bois. Votre voisin vous annonce deux thèmes : lequel ?</p>
+    <div class="dc__perchoir"><img src="/assets/img/castor/accueil-400.webp" srcset="/assets/img/castor/accueil-400.webp 324w, /assets/img/castor/accueil-760.webp 615w" sizes="220px" alt="" width="615" height="760" class="dc__castor" loading="lazy" decoding="async"></div>
+  </div>
+  <div class="dc__pupitre">
+    <p class="dc__tete"><span data-rang>Question 1 sur 3</span><strong data-total>0 point</strong></p>
+    <div class="dc__ecran" data-ecran tabindex="-1">
+      <div class="plaques">
+        <button class="plaque" type="button" style="--t:#2e9be0" data-theme="geographie">Géographie</button>
+        <button class="plaque" type="button" style="--t:#e0c93c" data-theme="insolite">Insolite &amp; Culture G</button>
       </div>
     </div>
-    <noscript><p class="legende-essai">La démonstration a besoin de JavaScript pour avancer.</p></noscript>
-  </section>
+    <noscript><p>Cette partie se joue avec JavaScript. Sans lui, la règle tient en deux mots : cap, ou pas cap.</p></noscript>
+  </div>
+</div>
 
-  <section class="enveloppe bloc" id="regles" aria-labelledby="titre-regles">
-    <div class="bloc__tete">
-      <p class="surtitre">Les règles</p>
-      <h2 class="titre-section" id="titre-regles">Comment on joue.</h2>
-      <p>Une manche, c'est un tour de questions, puis une enchère. Les règles s'apprennent dans le jeu, en quelques gestes.</p>
+      <div class="presente">
+        <p class="sous-titre">Savoir, c’est bien. Oser, c’est mieux.</p>
+        <p class="chapo">Répondez seul pour <strong>trois points</strong>, ou demandez quatre propositions pour <strong>un seul</strong>. Puis vient l’enchère : annoncez combien de bonnes réponses vous tiendrez, pendant que toute la table parie sur votre chute.</p>
+        <div class="magasins "><span class="bientot"><i aria-hidden="true"></i>Bientôt sur Google Play</span></div>
+        <p class="kh__prix">L’essai est gratuit. La version complète coûte 4,99 €, une seule fois.</p>
+        <p class="presente__suite"><a class="lien" href="#encheres">Tenter une enchère <svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a><a class="prevenir" href="mailto:titimar.games@gmail.com?subject=Pr%C3%A9venez-moi%20pour%20Capacap&amp;body=Bonjour%2C%0A%0AJe%20veux%20bien%20un%20message%20le%20jour%20o%C3%B9%20Capacap%20arrive%20sur%20Google%20Play.%0A%0A%C3%80%20bient%C3%B4t%20autour%20de%20la%20table%20%21">Prévenez-moi le jour J</a></p>
+        <ul class="faits"><li>2 à 8 joueurs</li><li>Un seul téléphone</li><li>Sans connexion</li><li>Dès 13 ans</li></ul>
+      </div>
     </div>
-    <ol class="etapes">
-      <li class="etape">
-        <h3>Chacun son tour, une question</h3>
-        <p>Le joueur choisit un thème à l'aveugle parmi deux et découvre le sous-thème. Il répond en direct pour 3 points, ou avec quatre propositions pour 1 point. Un autre joueur tient le téléphone et juge.</p>
-      </li>
-      <li class="etape">
-        <h3>Puis vient l'enchère</h3>
-        <p>Cinq thèmes et leurs sous-thèmes s'affichent, les questions restent cachées. Chacun annonce de 1 à 5 bonnes réponses, ou passe. Passer est définitif.</p>
-      </li>
-      <li class="etape">
-        <h3>Le dernier en lice relève le défi</h3>
-        <p>Il répond aux cinq questions, sans propositions, et doit en réussir au moins autant qu'il en a annoncé.</p>
-      </li>
-      <li class="etape">
-        <h3>Tout se joue à deux</h3>
-        <p>Défi tenu : il marque sa mise, et le deuxième enchérisseur perd la sienne. Défi raté : c'est l'inverse. Les autres ne bougent pas.</p>
-      </li>
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin parchemin--2" id="regle">
+  <div class="in">
+    <h2 class="h2 h2--page">Une manche, en quatre temps.</h2>
+  </div>
+  <ol class="gestes">
+    <li><div class="scene"><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/capacap/choix.webp" alt="L&#x27;écran du jeu : Karim juge, Zoé doit choisir entre Cinéma et Sport" width="640" height="1387" loading="lazy" decoding="async"></div></div>
+      <p class="replique" style="--j:var(--karim);top:35%;left:8%"><b>Karim</b> Cinéma, ou sport ?</p>
+      <p class="replique" style="--j:var(--zoe);top:82%;right:-5%"><b>Zoé</b> Sport. Je crois.</p></div>
+      <h3>Votre voisin vous annonce deux thèmes.</h3><p>Il tient le téléphone, il est votre juge. Vous choisissez, puis le sous-thème se dévoile. Un peu tard pour changer d’avis.</p></li>
+    <li><div class="scene"><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/capacap/cap.webp" alt="L&#x27;écran du sous-thème « Les expressions du sport », avec deux boutons : Cap ! pour trois points, Pas cap ! pour un point" width="640" height="1387" loading="lazy" decoding="async"></div></div>
+      <p class="replique" style="--j:var(--zoe);top:59%;right:-5%"><b>Zoé</b> Cap. Enfin, plutôt cap.</p></div>
+      <h3>Cap, ou pas cap ?</h3><p>Cap, vous répondez sans aide : trois points. Pas cap, on vous lit quatre propositions : un point. Se tromper ne coûte rien.</p></li>
+    <li><div class="scene"><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/capacap/encheres.webp" alt="L&#x27;écran des enchères : Léa a dit un, Karim a dit deux, Inès peut monter à trois, quatre ou cinq, ou dire Pas cap !" width="640" height="1387" loading="lazy" decoding="async"></div></div>
+      <p class="replique" style="--j:var(--lea);top:56.5%;left:4%"><b>Léa</b> Trois.</p>
+      <p class="replique" style="--j:var(--karim);top:49%;right:-5%"><b>Karim</b> Quatre !</p></div>
+      <h3>Tout le monde aux enchères.</h3><p>Cinq questions, sans propositions. Combien en promettez-vous ? Le plus courageux joue pour toute la table.</p></li>
+    <li><div class="scene"><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/capacap/paris.webp" alt="L&#x27;écran des paris : « Alors, qui croit en Karim ? » Hugo vote Cap, Inès vote Pas cap" width="640" height="1387" loading="lazy" decoding="async"></div></div>
+      <p class="replique" style="--j:var(--ines);top:72.5%;left:7%"><b>Inès</b> Il va se planter.</p>
+      <p class="replique" style="--j:var(--karim);top:82%;right:-5%"><b>Karim</b> Je suis là, hein.</p></div>
+      <h3>Et les autres parient.</h3><p>Cap ou pas cap de tenir parole ? Bien parié, un point de plus. Mal parié, un de moins. Personne ne s’ennuie pendant votre tour.</p></li>
+  </ol>
+</section>
+
+<section class="bande bande--ronde velours" id="encheres">
+  <div class="in">
+    <div class="velours__tete">
+      <h2 class="h2 h2--page">Combien en promettez-vous ?</h2>
+      <p class="chapo">C’est le cœur du jeu. Vous connaissez les cinq sous-thèmes, pas les questions. Tenez votre annonce, vous l’empochez. Ratez-la, vous la perdez. La table est prête : Léa, Karim et Zoé jouent contre vous.</p>
+    </div>
+    <div class="de" data-demo="enchere">
+  <div class="de__castor">
+    <div class="dc__ondes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <img src="/assets/img/castor/accueil-400.webp" srcset="/assets/img/castor/accueil-400.webp 324w, /assets/img/castor/accueil-760.webp 615w" sizes="240px" alt="" width="615" height="760" class="dc__castor" loading="lazy" decoding="async">
+    <p class="dc__bulle" aria-live="polite">La séance est ouverte. Vous parlez le premier, et le premier ne peut pas se défiler.</p>
+  </div>
+  <div class="de__table">
+    <ol class="echelle" aria-label="L'échelle des enchères">
+      <li style="--n:1"><span class="echelle__qui"></span><button type="button" disabled>1</button></li><li style="--n:2"><span class="echelle__qui"></span><button type="button" disabled>2</button></li><li style="--n:3"><span class="echelle__qui"></span><button type="button" disabled>3</button></li><li style="--n:4"><span class="echelle__qui"></span><button type="button" disabled>4</button></li><li style="--n:5"><span class="echelle__qui"></span><button type="button" disabled>5</button></li>
     </ol>
-  </section>
-
-  <section class="enveloppe bloc" aria-labelledby="titre-reglages">
-    <div class="bloc__tete">
-      <p class="surtitre">Pour toutes les tables</p>
-      <h2 class="titre-section" id="titre-reglages">Chaque soirée trouve son rythme.</h2>
+    <div class="de__ecran" data-ecran tabindex="-1">
+      <p class="de__quoi">Les cinq sous-thèmes</p>
+      <ul class="de__lots"><li style="--t:#e24c5b">Le cinéma muet</li><li style="--t:#2e9be0">Les drapeaux</li><li style="--t:#e0c93c">Les expressions françaises</li><li style="--t:#a85be0">Les tubes de l’été</li><li style="--t:#34c759">Les expressions du sport</li></ul>
+      <noscript><p>Cette enchère se joue avec JavaScript.</p></noscript>
     </div>
-    <ul class="reglages">
-      <li class="reglage"><b>En manches ou en points</b><span>Un nombre de manches fixé d'avance, pour savoir quand on aura fini, ou un score à atteindre.</span></li>
-      <li class="reglage"><b>Cinq niveaux</b><span>Facile, moyen, difficile, et deux niveaux mixtes. Pour toute la table, ou joueur par joueur.</span></li>
-      <li class="reglage"><b>Un chrono, si l'on veut</b><span>30, 45 ou 60 secondes pour répondre, de quoi ajouter un peu de pression.</span></li>
-      <li class="reglage"><b>Un départage aux enchères</b><span>En cas d'égalité, une enchère finale entre les ex æquo désigne le vainqueur.</span></li>
-      <li class="reglage"><b>Un jeu qui pardonne</b><span>Un doigt qui dérape, un juge qui se trompe de bouton : la flèche retour défait le dernier geste.</span></li>
-      <li class="reglage"><b>Scores négatifs, ou pas</b><span>Un défi raté peut faire passer sous zéro, ou bien les scores s'arrêtent à zéro. C'est la table qui choisit.</span></li>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin" id="themes">
+  <div class="in">
+    <h2 class="h2 h2--page">Quinze thèmes, 480 questions chacun.</h2>
+    <p class="chapo">Un petit carré, une question. Il y en a 7 200 sur ce mur, et les plus foncés sont dans l’essai gratuit. Touchez un thème pour voir ce qu’il cache.</p>
+    <div class="etal">
+      <input class="vh" type="radio" name="theme" id="t1" checked><input class="vh" type="radio" name="theme" id="t2"><input class="vh" type="radio" name="theme" id="t3"><input class="vh" type="radio" name="theme" id="t4"><input class="vh" type="radio" name="theme" id="t5"><input class="vh" type="radio" name="theme" id="t6"><input class="vh" type="radio" name="theme" id="t7"><input class="vh" type="radio" name="theme" id="t8"><input class="vh" type="radio" name="theme" id="t9"><input class="vh" type="radio" name="theme" id="t10"><input class="vh" type="radio" name="theme" id="t11"><input class="vh" type="radio" name="theme" id="t12"><input class="vh" type="radio" name="theme" id="t13"><input class="vh" type="radio" name="theme" id="t14"><input class="vh" type="radio" name="theme" id="t15">
+      <div class="etal__murs"><label for="t1" style="--t:#e24c5b" class=libre><i></i>Cinéma &amp; Séries</label><label for="t2" style="--t:#2e9be0" class=libre><i></i>Géographie</label><label for="t3" style="--t:#e0c93c" class=libre><i></i>Insolite &amp; Culture G</label><label for="t4" style="--t:#a85be0" class=libre><i></i>Musique</label><label for="t5" style="--t:#34c759" class=libre><i></i>Sport</label><label for="t6" style="--t:#7fbf3c"><i></i>Animaux</label><label for="t7" style="--t:#e0a93c"><i></i>Art &amp; Monuments</label><label for="t8" style="--t:#e05ba8"><i></i>Célébrités &amp; People</label><label for="t9" style="--t:#c64f7a"><i></i>Cuisine &amp; Gastronomie</label><label for="t10" style="--t:#b07a3c"><i></i>Histoire</label><label for="t11" style="--t:#5b6ce0"><i></i>Jeux vidéo &amp; Geek</label><label for="t12" style="--t:#d9713c"><i></i>Littérature &amp; BD</label><label for="t13" style="--t:#8c7ae0"><i></i>Mythologie &amp; Croyances</label><label for="t14" style="--t:#17bfa6"><i></i>Sciences &amp; Nature</label><label for="t15" style="--t:#3cc8e0"><i></i>Technologie &amp; Web</label></div>
+      <article class="etal__rayon r1" style="--t:#e24c5b"><h3>Cinéma &amp; Séries <span class="vitrine__libre">dans l’essai gratuit</span></h3><ul><li>Les comédies françaises</li><li>Le cinéma français classique</li><li>Le cinéma muet</li><li>Les westerns</li><li>Les films d&#x27;horreur</li><li>La science-fiction au cinéma</li><li>Les comédies musicales</li><li>Les grands méchants</li><li>Les répliques célèbres</li><li>Les musiques de films</li><li>Les effets spéciaux</li><li>Le festival de Cannes</li><li>Les sitcoms</li><li>Les séries policières</li><li>Les séries fantastiques</li><li>Les séries françaises</li><li>Les acteurs internationaux</li><li>Les titres français</li><li>Les sagas d&#x27;action</li><li>Les films qui font pleurer</li><li>Les grands réalisateurs</li><li>Les acteurs français</li><li>Les séries médicales et judiciaires</li><li>Les séries à suspense</li><li>Les séries historiques</li><li>Les séries d&#x27;animation</li><li>Les personnages de séries</li><li>Les films d&#x27;animation étrangers</li><li>Les films cultes des années 1980</li><li>Le cinéma et la mer</li><li>Les récompenses du cinéma</li><li>Les séries pour ados</li><li>Les tournages et les coulisses</li><li>Les films de procès et d&#x27;enquête</li><li>Les studios et les plateformes</li><li>Le cinéma et le sport</li><li>Les films d&#x27;aventure</li><li>Les séries cultes des années 1990</li><li>Le cinéma d&#x27;animation français</li></ul></article><article class="etal__rayon r2" style="--t:#2e9be0"><h3>Géographie <span class="vitrine__libre">dans l’essai gratuit</span></h3><ul><li>Les capitales du monde</li><li>Les capitales d&#x27;Europe</li><li>Les drapeaux</li><li>Les fleuves et les lacs</li><li>Les montagnes</li><li>Les mers et les océans</li><li>Les îles du monde</li><li>Les déserts</li><li>Les volcans</li><li>Les régions françaises</li><li>Les fleuves de France</li><li>Les départements français</li><li>Les villes de France</li><li>Les montagnes de France</li><li>Le littoral français</li><li>L&#x27;Europe</li><li>L&#x27;Afrique</li><li>L&#x27;Asie</li><li>L&#x27;Amérique du Nord</li><li>L&#x27;Amérique du Sud</li><li>L&#x27;Océanie</li><li>Les pôles</li><li>Les frontières</li><li>Les langues du monde</li><li>Les monnaies</li><li>Les records de la géographie</li><li>Les grandes villes du monde</li><li>Les climats</li><li>Les cartes et l&#x27;orientation</li><li>Les surnoms des pays</li><li>Les villes d&#x27;Italie et d&#x27;Espagne</li><li>Les villes d&#x27;Europe</li><li>Les Outre-mer</li><li>Les monuments du monde</li><li>Les paysages et les reliefs</li><li>Se repérer sur la Terre</li><li>Les pays d&#x27;Amérique</li><li>Les pays d&#x27;Asie</li><li>Les pays d&#x27;Afrique</li><li>Les pays d&#x27;Europe</li></ul></article><article class="etal__rayon r3" style="--t:#e0c93c"><h3>Insolite &amp; Culture G <span class="vitrine__libre">dans l’essai gratuit</span></h3><ul><li>Les objets de la maison</li><li>Les inventions accidentelles</li><li>Les grandes inventions</li><li>Les records du monde</li><li>Les expressions françaises</li><li>Les mots et leur origine</li><li>Les marques devenues noms communs</li><li>Les couleurs</li><li>Les nombres</li><li>Le calendrier et les fêtes</li><li>Les unités de mesure</li><li>Les transports</li><li>La poste et le courrier</li><li>L&#x27;école</li><li>Les métiers d&#x27;autrefois</li><li>Les vêtements</li><li>Les symboles et les logos</li><li>Les codes et les signaux</li><li>Les gestes</li><li>Les prénoms</li><li>Le savoir-vivre</li><li>Les traditions du monde</li><li>Les objets de collection</li><li>Le temps qui passe</li><li>Le feu et l&#x27;éclairage</li><li>Le recyclage</li><li>Les distances et les tailles</li><li>Les concours insolites</li><li>Les outils et le bricolage</li><li>Les jeux de société</li><li>Les jeux d&#x27;enfants</li><li>Les superstitions</li><li>Les fêtes et les traditions</li><li>Les signes et la ponctuation</li><li>Le corps et ses réactions</li><li>Les constructions du quotidien</li><li>La vie pratique</li><li>Les sons et la musique du quotidien</li><li>Les animaux dans les expressions</li><li>Les inventions du quotidien</li><li>La géographie insolite</li><li>Le vocabulaire savant</li><li>Les bruits et les silences</li></ul></article><article class="etal__rayon r4" style="--t:#a85be0"><h3>Musique <span class="vitrine__libre">dans l’essai gratuit</span></h3><ul><li>Les instruments de musique</li><li>Le piano</li><li>La guitare</li><li>La batterie</li><li>Le vocabulaire de la musique</li><li>L&#x27;orchestre symphonique</li><li>La musique classique</li><li>L&#x27;opéra</li><li>Le jazz</li><li>Le rock</li><li>Le rap français</li><li>Le rap américain</li><li>La chanson française</li><li>Les chansons françaises cultes</li><li>La pop internationale</li><li>La musique électronique</li><li>Le reggae</li><li>La musique latine</li><li>Les groupes de légende</li><li>Les albums mythiques</li><li>Les festivals de musique</li><li>La country et le folk</li><li>Le métal</li><li>La soul et le funk</li><li>Les clips musicaux</li><li>Les hymnes nationaux</li><li>Les récompenses musicales</li><li>Les reprises célèbres</li><li>Les musiques de Noël</li><li>Le grunge</li><li>Le rock des années 2000</li><li>Le punk et le rock américain</li><li>Le rock britannique</li><li>Le rock des années 1960 et 1970</li><li>Les groupes des années 1980</li><li>Le hip-hop des années 1990</li><li>Le rap moderne</li><li>La variété française</li><li>Les guitaristes de légende</li><li>Les musiques de film</li><li>Les voix de légende</li><li>Les groupes français</li><li>Les tubes de l&#x27;été</li><li>Les surnoms des artistes</li><li>Les concerts de légende</li><li>Les débuts des artistes</li></ul></article><article class="etal__rayon r5" style="--t:#34c759"><h3>Sport <span class="vitrine__libre">dans l’essai gratuit</span></h3><ul><li>Les règles du football</li><li>Les légendes du football</li><li>La Coupe du monde de football</li><li>Les clubs de football français</li><li>Le rugby</li><li>Le tennis</li><li>Le basket-ball</li><li>Le handball</li><li>Le volley-ball</li><li>Le cyclisme</li><li>Le Tour de France</li><li>L&#x27;athlétisme</li><li>Le marathon</li><li>La natation</li><li>Les Jeux olympiques</li><li>Les Jeux paralympiques</li><li>La boxe</li><li>Le judo</li><li>Les sports d&#x27;hiver</li><li>Le ski alpin</li><li>Le rallye</li><li>Le golf</li><li>L&#x27;équitation</li><li>La voile</li><li>L&#x27;escalade</li><li>La gymnastique</li><li>Le patinage</li><li>Le tennis de table</li><li>Le badminton</li><li>Les sports américains</li><li>Les stades mythiques</li><li>Les expressions du sport</li><li>Les stars du football</li><li>L&#x27;équipe de France de football</li><li>Les grands clubs européens</li><li>Les grands entraîneurs</li><li>Les sélections nationales</li><li>Les buteurs de légende</li><li>Les gardiens de but</li><li>Les derbys et les rivalités</li><li>Les légendes du rugby</li><li>Les nations du rugby</li><li>Les champions du tennis</li><li>Les tournois du tennis</li><li>Les champions du cyclisme</li><li>Les stars de l&#x27;athlétisme</li><li>Les champions d&#x27;autres disciplines</li></ul></article><article class="etal__rayon r6" style="--t:#7fbf3c"><h3>Animaux </h3><ul><li>Chiens</li><li>Chats</li><li>Félins</li><li>Records du règne animal</li><li>La vie sous-marine</li><li>Les mammifères marins</li><li>Requins</li><li>Les oiseaux du jardin</li><li>Oiseaux du monde</li><li>Les insectes</li><li>Insectes sociaux</li><li>Araignées</li><li>Scorpions</li><li>Les serpents et les lézards</li><li>Tortues</li><li>Crocodiles</li><li>Les amphibiens</li><li>Éléphants</li><li>Ours</li><li>Primates</li><li>Animaux d&#x27;Australie</li><li>Animaux des pôles</li><li>Chevaux</li><li>Migrations animales</li><li>Le sommeil des animaux</li><li>Les défenses des animaux</li><li>Bébés animaux</li><li>Les cris des animaux</li><li>Animaux disparus</li><li>Animaux dans les expressions</li><li>Animaux devenus célèbres</li><li>Les animaux de la forêt</li><li>Les animaux de la savane</li><li>Les rapaces et les grands oiseaux</li><li>Les petites bêtes</li><li>Les races de chiens</li><li>Les races de chats</li><li>Les animaux d&#x27;Amérique du Sud</li><li>Les animaux d&#x27;Asie</li><li>Les animaux du désert</li><li>Les animaux des montagnes</li><li>Le comportement des animaux</li><li>Les capacités animales</li><li>Ce que mangent les animaux</li><li>Les animaux de compagnie</li></ul></article><article class="etal__rayon r7" style="--t:#e0a93c"><h3>Art &amp; Monuments </h3><ul><li>La Joconde</li><li>Les peintres célèbres</li><li>Les tableaux célèbres</li><li>L&#x27;impressionnisme</li><li>Les sculptures célèbres</li><li>Michel-Ange et la Renaissance</li><li>Le Louvre</li><li>Les grands musées du monde</li><li>Les monuments de Paris</li><li>Les monuments de France</li><li>Les monuments du monde</li><li>Les cathédrales et les églises</li><li>Les châteaux</li><li>Les gratte-ciel</li><li>Les ponts</li><li>L&#x27;architecture moderne</li><li>Les techniques de peinture</li><li>Le street art et l&#x27;art urbain</li><li>La photographie</li><li>La danse</li><li>Le cirque</li><li>Les métiers d&#x27;art</li><li>Les vitraux et mosaïques</li><li>Les statues commémoratives</li><li>L&#x27;art antique</li><li>L&#x27;art contemporain</li><li>Les vols d&#x27;œuvres d&#x27;art</li><li>Les jardins et les paysages</li><li>Les grands maîtres anciens</li><li>Les mouvements artistiques</li><li>Les monuments d&#x27;Europe</li><li>Le monde du musée</li><li>Les arts décoratifs</li><li>Le spectacle vivant</li><li>Les œuvres disparues</li></ul></article><article class="etal__rayon r8" style="--t:#e05ba8"><h3>Célébrités &amp; People </h3><ul><li>Vrais noms et pseudonymes</li><li>Les surnoms</li><li>Les débuts avant la gloire</li><li>Couples célèbres</li><li>Fratries et familles</li><li>Les origines et les racines</li><li>Les reconversions surprenantes</li><li>Les engagements</li><li>Les signes distinctifs</li><li>Les célébrités devenues marques</li><li>Les icônes disparues</li><li>Les familles royales</li><li>Les grandes rivalités</li><li>Les mariages célèbres</li><li>Les enfants de célébrités</li><li>Les célébrités et leurs animaux</li><li>Les mannequins</li><li>Les créateurs de mode</li><li>Les humoristes</li><li>Les animateurs de télévision</li><li>Les concours de beauté</li><li>Les présentateurs du journal télévisé</li><li>Les petites phrases célèbres</li><li>Les distinctions et les hommages</li><li>Les lieux des stars</li><li>Les stars des années 1980</li><li>La télé-réalité</li><li>Les duos célèbres</li><li>Les célébrités et la publicité</li><li>Les stars du cinéma américain</li><li>Les nouvelles générations</li><li>Les stars de la chanson</li><li>Les stars françaises</li><li>Les grandes voix françaises</li><li>Le monde du sport et la célébrité</li><li>Les objets et les signatures</li><li>Les célébrités et la cuisine</li><li>Les stars du sport devenues acteurs</li><li>Les icônes intemporelles</li><li>Les artistes de la scène</li><li>Les personnalités préférées des Français</li><li>Les acteurs de comédie</li><li>Les révélations du web</li><li>Les coulisses de la célébrité</li><li>Les magazines et la presse people</li><li>Les grands rendez-vous mondains</li></ul></article><article class="etal__rayon r9" style="--t:#c64f7a"><h3>Cuisine &amp; Gastronomie </h3><ul><li>Cuisine italienne</li><li>Pizza</li><li>Les fromages</li><li>Boulangerie</li><li>Les pâtisseries françaises</li><li>Chocolat</li><li>La cuisine française</li><li>Spécialités régionales</li><li>Cuisine japonaise</li><li>Cuisine asiatique</li><li>Cuisine latino-américaine</li><li>Cuisine orientale</li><li>Les épices et les herbes</li><li>Les fruits et les légumes</li><li>Les boissons chaudes</li><li>Les ustensiles</li><li>Les techniques de cuisson</li><li>Les œufs</li><li>Les céréales</li><li>La viande</li><li>Les produits de la mer</li><li>La restauration rapide</li><li>Les confiseries</li><li>Les grands chefs</li><li>Origines des noms de plats</li><li>Les plats du monde</li><li>Les desserts du monde</li><li>Les féculents et les légumineuses</li><li>Les boissons fraîches</li><li>Les repas et les traditions</li><li>Les métiers de la cuisine</li><li>Le petit-déjeuner</li><li>Les pains du monde</li><li>La cuisine du monde</li><li>Le sucré et le salé</li></ul></article><article class="etal__rayon r10" style="--t:#b07a3c"><h3>Histoire </h3><ul><li>La préhistoire</li><li>L&#x27;Égypte ancienne</li><li>La Grèce antique</li><li>L&#x27;Antiquité romaine</li><li>Les Gaulois</li><li>Le Moyen Âge</li><li>Les châteaux forts</li><li>Les chevaliers</li><li>Les grandes découvertes</li><li>La Renaissance</li><li>Les rois de France</li><li>Louis XIV</li><li>La Révolution française</li><li>Napoléon</li><li>Le XIXe siècle</li><li>La Première Guerre mondiale</li><li>La Seconde Guerre mondiale</li><li>Les premières civilisations</li><li>Les sept merveilles du monde</li><li>Les monarchies d&#x27;Europe</li><li>Le siècle des Lumières</li><li>Les explorateurs</li><li>Les pirates</li><li>Le Far West</li><li>Les civilisations d&#x27;Amérique</li><li>Les Vikings</li><li>Les grandes batailles</li><li>Les femmes dans l&#x27;histoire</li><li>La France contemporaine</li><li>Les présidents de la République</li><li>La Chine et le Japon</li><li>Les grandes civilisations</li><li>Les personnages du XXe siècle</li><li>La guerre froide</li><li>La conquête spatiale</li><li>Les grandes inventions</li><li>La France d&#x27;après-guerre</li><li>Les monuments et l&#x27;histoire</li><li>Les symboles de la République</li><li>La construction de l&#x27;Europe</li><li>L&#x27;histoire des sciences</li><li>Les métiers d&#x27;autrefois</li><li>La vie quotidienne d&#x27;autrefois</li><li>Les États-Unis</li><li>Les grandes périodes</li><li>Paris dans l&#x27;histoire</li><li>Les traités et les accords</li><li>Les grandes catastrophes</li><li>Les rois et les reines d&#x27;Europe</li><li>Les grandes explorations modernes</li></ul></article><article class="etal__rayon r11" style="--t:#5b6ce0"><h3>Jeux vidéo &amp; Geek </h3><ul><li>Consoles portables</li><li>Manettes</li><li>Jeux d&#x27;arcade</li><li>Jeux de course</li><li>Jeux de tir</li><li>Jeux de combat</li><li>Jeux de football</li><li>Jeux sur mobile</li><li>Musiques de jeux vidéo</li><li>Personnages de jeux vidéo</li><li>Jeux vidéo français</li><li>Réalité virtuelle</li><li>Esport</li><li>Le vocabulaire des joueurs</li><li>Adaptations au cinéma</li><li>Mèmes d&#x27;Internet</li><li>Jeux de société</li><li>Échecs</li><li>Jeux de cartes</li><li>Les sagas cultes</li><li>Les héros du jeu vidéo</li><li>Les méchants du jeu vidéo</li><li>Les jeux d&#x27;horreur</li><li>Les jeux d&#x27;aventure</li><li>Les jeux de gestion et de construction</li><li>Les jeux indépendants</li><li>Les jeux en ligne</li><li>Les jeux de survie</li><li>Les animaux du jeu vidéo</li><li>Les objets cultes</li><li>Les lieux du jeu vidéo</li><li>Les studios de jeux vidéo</li><li>Les jeux de rythme</li><li>Les jeux de sport</li><li>Les jeux de plateforme</li><li>Les jeux de rôle</li><li>Les jeux de stratégie</li><li>Les jeux d&#x27;infiltration</li></ul></article><article class="etal__rayon r12" style="--t:#d9713c"><h3>Littérature &amp; BD </h3><ul><li>Les contes de fées</li><li>Les fables de La Fontaine</li><li>La BD franco-belge</li><li>Les comics de super-héros</li><li>Les mangas</li><li>Les sagas littéraires</li><li>Les grands romans français</li><li>Victor Hugo</li><li>Les best-sellers</li><li>Les romans d&#x27;aventure</li><li>Les romans policiers</li><li>La science-fiction</li><li>Les personnages de fiction</li><li>Les poètes</li><li>Le théâtre</li><li>Molière</li><li>Les premières phrases célèbres</li><li>Les prix littéraires</li><li>Les écrivains français</li><li>Les écrivains du monde</li><li>La littérature jeunesse</li><li>Les livres et les bibliothèques</li><li>La presse</li><li>Les mots et le dictionnaire</li><li>Les BD d&#x27;humour</li><li>Les albums pour enfants</li><li>Les métiers du livre</li><li>Les mangas des années 1980 et 1990</li><li>Les héros du neuvième art</li><li>Les auteurs de bande dessinée</li><li>Les récits de guerre</li><li>Les romans étrangers</li><li>Les grands récits du monde</li><li>Les figures de style</li><li>Les poèmes célèbres</li><li>Les auteurs à succès</li><li>Les polars et les thrillers</li><li>Les mondes imaginaires</li><li>Les livres portés à l&#x27;écran</li><li>Le vocabulaire du livre</li></ul></article><article class="etal__rayon r13" style="--t:#8c7ae0"><h3>Mythologie &amp; Croyances </h3><ul><li>Les dieux grecs</li><li>Les héros grecs</li><li>Les créatures grecques</li><li>Les douze travaux d&#x27;Hercule</li><li>La guerre de Troie</li><li>L&#x27;Odyssée</li><li>Les expressions venues de la mythologie</li><li>Les dieux romains</li><li>Les dieux égyptiens</li><li>Les dieux nordiques</li><li>Les croyances celtiques</li><li>Noël</li><li>Pâques</li><li>Les anges</li><li>Les saints</li><li>Les sorcières</li><li>Les vampires</li><li>Les loups-garous</li><li>Les fantômes</li><li>Les superstitions</li><li>Les signes du zodiaque</li><li>La divination</li><li>Les légendes urbaines</li><li>Le roi Arthur</li><li>Les dragons</li><li>Halloween</li><li>Les extraterrestres</li><li>Les héros et les mortels</li><li>Les créatures fantastiques</li><li>Les tours et les temples</li><li>Les fêtes et les traditions</li><li>Les créatures des légendes</li><li>Les objets sacrés</li><li>Les rêves et le sommeil</li><li>Le zodiaque chinois</li><li>Les lieux sacrés</li><li>Les créatures aquatiques</li><li>Les sages et les fondateurs</li></ul></article><article class="etal__rayon r14" style="--t:#17bfa6"><h3>Sciences &amp; Nature </h3><ul><li>Le corps humain</li><li>La circulation du sang</li><li>Le cerveau</li><li>Les cinq sens</li><li>Le squelette</li><li>La digestion</li><li>Le système solaire</li><li>La Lune</li><li>Le Soleil</li><li>Les étoiles et l&#x27;univers</li><li>Les astronautes</li><li>La Terre</li><li>L&#x27;eau</li><li>L&#x27;air et l&#x27;atmosphère</li><li>L&#x27;énergie</li><li>La lumière</li><li>Le son</li><li>L&#x27;électricité</li><li>Les aimants</li><li>Les forces et le mouvement</li><li>Les arbres</li><li>Les fleurs et les plantes</li><li>Les champignons</li><li>Le temps et les saisons</li><li>La météo</li><li>Les roches et les minéraux</li><li>Les grands savants</li><li>La médecine</li><li>L&#x27;écologie</li><li>Les fluides du corps</li><li>Les matériaux et les métaux</li><li>Les phénomènes naturels</li><li>Sous la terre</li><li>Les inventions scientifiques</li><li>La chimie du quotidien</li><li>Le monde microscopique</li><li>L&#x27;espace et l&#x27;exploration</li><li>Les records de la nature</li></ul></article><article class="etal__rayon r15" style="--t:#3cc8e0"><h3>Technologie &amp; Web </h3><ul><li>Internet</li><li>Le smartphone</li><li>L&#x27;ordinateur</li><li>Le clavier</li><li>La souris</li><li>L&#x27;écran</li><li>Les mots de passe</li><li>Les virus informatiques</li><li>Les emojis</li><li>Le courrier électronique</li><li>L&#x27;intelligence artificielle</li><li>Les robots</li><li>Les drones</li><li>Le GPS</li><li>La photo numérique</li><li>Le streaming</li><li>La carte bancaire</li><li>Le QR code</li><li>Les pionniers de l&#x27;informatique</li><li>Le stockage de données</li><li>Les satellites</li><li>Le vocabulaire du numérique</li><li>Les objets connectés</li><li>Les batteries</li><li>Les réseaux sociaux</li><li>Les applications du quotidien</li><li>Les sites d&#x27;achat en ligne</li><li>Les navigateurs et les moteurs de recherche</li><li>Les messageries et les appels</li><li>Les raccourcis clavier</li><li>Les icônes et les symboles</li><li>Les câbles et les prises</li><li>Les formats de fichiers</li><li>Les grandes marques du numérique</li><li>Les gestes sur un smartphone</li><li>Le vocabulaire des réseaux</li><li>Les mots de tous les jours</li><li>Les métiers du numérique</li><li>Le son et la musique</li><li>La télévision à la maison</li><li>Les cartes et la navigation</li><li>La sécurité au quotidien</li><li>L&#x27;informatique au bureau</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin parchemin--2" id="soiree">
+  <div class="in soiree">
+    <div class="soiree__tel"><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/capacap/podium.webp" alt="Le podium de fin de partie : Léa gagne avec 24 points" width="640" height="1387" loading="lazy" decoding="async"></div></div></div>
+    <div>
+      <h2 class="h2 h2--page">Votre table, vos règles.</h2>
+      <dl class="reglages">
+        <div><dt>En manches, ou en points</dt><dd>Un nombre de tours fixé d’avance, ou le premier arrivé au score que vous choisissez.</dd></div>
+        <div><dt>À chacun son niveau</dt><dd>La même difficulté pour tous, ou un niveau par personne, thème par thème. Le fort en histoire n’a plus d’excuse.</dd></div>
+        <div><dt>Le juge, c’est vous</dt><dd>Presque juste, est-ce juste ? Le téléphone donne la réponse, votre voisin tranche.</dd></div>
+        <div><dt>Un chrono, ou la paix</dt><dd>Un compte à rebours par question, si vous le souhaitez. Il sonne, il ne décide de rien.</dd></div>
+        <div><dt>Vos thèmes</dt><dd>Cochez ceux qui vous plaisent, trois au minimum. Personne n’est obligé d’aimer le sport.</dd></div>
+        <div><dt>La partie vous attend</dt><dd>Elle se sauvegarde après chaque action. On la reprend demain, ou au prochain dîner.</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="in">
+    <h2 class="h2 h2--page titres__h">Et le palmarès n’oublie personne.</h2>
+    <ul class="titres">
+      <li><strong>Le Flambeur</strong><span>Plus de trois annoncés en moyenne aux enchères. Ses amis l’adorent, surtout quand il tombe.</span></li>
+      <li><strong>Le Sniper</strong><span>Plus de 80 % de réussite en réponse directe. Ne l’invitez plus.</span></li>
+      <li><strong>Le Prudent</strong><span>Plus de 70 % de réponses sur propositions. Il attache sa ceinture dans le canapé.</span></li>
+      <li><strong>L’Opportuniste</strong><span>Le plus de points gagnés en finissant deuxième des enchères. C’est un métier.</span></li>
+      <li><strong>Le Généraliste</strong><span>La réussite la plus régulière d’un thème à l’autre. Bon partout, ou moyen partout.</span></li>
+      <li><strong>Le Spécialiste</strong><span>Un thème où il brille, un thème où il coule. L’écart fait plaisir à voir.</span></li>
     </ul>
-  </section>
+  </div>
+</section>
 
-  <section class="enveloppe bloc" aria-labelledby="titre-themes">
-    <div class="bloc__tete">
-      <p class="surtitre">Le contenu</p>
-      <h2 class="titre-section" id="titre-themes">7 200 questions, quinze thèmes.</h2>
-      <p>Chaque thème compte 160 questions par niveau de difficulté, rangées par sous-thème : on sait de quoi on parlera avant d'annoncer, jamais sur quoi on tombera.</p>
+<section class="bande bande--ronde parchemin palettes" id="ambiances" data-palettes="capacap">
+  <div class="in palettes__in">
+    <div>
+      <h2 class="h2 h2--page">Seize tenues pour la même salle des ventes.</h2>
+      <p class="chapo">Huit claires, huit sombres. Choisissez-en une : la page l’essaie pour vous.</p>
+      <fieldset class="nuancier"><legend class="vh">Choisir une ambiance</legend><label style="--fond:#150B1E;--surface:#211031;--carte:#2E1745;--accent:#E9A93C;--texte:#F6F1E8;--sourdine:#9A87B0;--bord:#150B1E;--ombre:#0B0511;--sur-accent:#1A1020"><input type="radio" name="palette" value="velours"><span></span>Velours</label><label style="--fond:#0A1020;--surface:#101A2E;--carte:#19263F;--accent:#38D9C0;--texte:#EAF2FF;--sourdine:#8FA6C4;--bord:#050A16;--ombre:#03070F;--sur-accent:#061018"><input type="radio" name="palette" value="nuit"><span></span>Nuit</label><label style="--fond:#0B1710;--surface:#11241A;--carte:#183626;--accent:#D8B54A;--texte:#F0F5EC;--sourdine:#94AF97;--bord:#061009;--ombre:#040B06;--sur-accent:#08140C"><input type="radio" name="palette" value="foret"><span></span>Forêt</label><label style="--fond:#1A0A0E;--surface:#2A1016;--carte:#3B1720;--accent:#E8B44C;--texte:#FBEFE9;--sourdine:#C08E92;--bord:#140507;--ombre:#0D0304;--sur-accent:#190709"><input type="radio" name="palette" value="grenat"><span></span>Grenat</label><label style="--fond:#11151B;--surface:#1A2029;--carte:#252D38;--accent:#FF9E45;--texte:#EEF2F7;--sourdine:#9AA7B8;--bord:#0A0E12;--ombre:#06090C;--sur-accent:#0D1116"><input type="radio" name="palette" value="ardoise"><span></span>Ardoise</label><label style="--fond:#1B1409;--surface:#2A2011;--carte:#3A2D18;--accent:#F2C744;--texte:#F7F0E0;--sourdine:#B7A483;--bord:#110C05;--ombre:#0B0803;--sur-accent:#150F06"><input type="radio" name="palette" value="retro"><span></span>Rétro</label><label style="--fond:#0A0A12;--surface:#12121F;--carte:#1C1C2E;--accent:#FF4FD8;--texte:#F2F0FF;--sourdine:#9C96C8;--bord:#050509;--ombre:#030306;--sur-accent:#07070C"><input type="radio" name="palette" value="neon"><span></span>Néon</label><label style="--fond:#0F0D1F;--surface:#171533;--carte:#211E47;--accent:#B49BFF;--texte:#F0EEFC;--sourdine:#9992C4;--bord:#080714;--ombre:#050409;--sur-accent:#0B0918"><input type="radio" name="palette" value="lavande"><span></span>Lavande</label><label style="--fond:#FBF6EC;--surface:#F1E9D9;--carte:#FFFFFF;--accent:#9C5A00;--texte:#231A10;--sourdine:#665744;--bord:#231A10;--ombre:#CBBBA0;--sur-accent:#FFFAF0"><input type="radio" name="palette" value="bois" checked><span></span>Bois</label><label style="--fond:#F2F6FB;--surface:#E6EDF6;--carte:#FFFFFF;--accent:#1B5E8C;--texte:#10202E;--sourdine:#4A5D70;--bord:#10202E;--ombre:#B9C7D6;--sur-accent:#F6FAFF"><input type="radio" name="palette" value="brume"><span></span>Brume</label><label style="--fond:#F3F8F2;--surface:#E6F0E4;--carte:#FFFFFF;--accent:#2A6B33;--texte:#16241A;--sourdine:#4C6152;--bord:#16241A;--ombre:#BFD3BC;--sur-accent:#F7FCF6"><input type="radio" name="palette" value="menthe"><span></span>Menthe</label><label style="--fond:#FCF4F5;--surface:#F4E6E9;--carte:#FFFFFF;--accent:#9B3060;--texte:#2A1620;--sourdine:#6B4A56;--bord:#2A1620;--ombre:#DCC3CB;--sur-accent:#FFF7F9"><input type="radio" name="palette" value="poudre"><span></span>Poudre</label><label style="--fond:#FFF7EE;--surface:#FCE9D7;--carte:#FFFFFF;--accent:#B4520A;--texte:#2A1A0C;--sourdine:#6E5340;--bord:#2A1A0C;--ombre:#E0C6AC;--sur-accent:#FFFBF6"><input type="radio" name="palette" value="agrume"><span></span>Agrume</label><label style="--fond:#F8F5FD;--surface:#EDE5F8;--carte:#FFFFFF;--accent:#6A3FA0;--texte:#221733;--sourdine:#5E5074;--bord:#221733;--ombre:#CBBBDF;--sur-accent:#FCF9FF"><input type="radio" name="palette" value="lilas"><span></span>Lilas</label><label style="--fond:#F0F8F9;--surface:#DFEEF1;--carte:#FFFFFF;--accent:#0E6070;--texte:#0F2126;--sourdine:#47616A;--bord:#0F2126;--ombre:#B4CFD5;--sur-accent:#F5FCFD"><input type="radio" name="palette" value="glacier"><span></span>Glacier</label><label style="--fond:#F6F5F2;--surface:#E9E7E1;--carte:#FFFFFF;--accent:#4A463F;--texte:#201E1A;--sourdine:#5C574F;--bord:#201E1A;--ombre:#C9C5BC;--sur-accent:#FBFAF7"><input type="radio" name="palette" value="papier"><span></span>Papier</label></fieldset>
     </div>
-    <ul class="themes">
-      <li class="theme theme--essai">Cinéma &amp; Séries <small>essai</small></li>
-      <li class="theme theme--essai">Géographie <small>essai</small></li>
-      <li class="theme theme--essai">Insolite &amp; Culture G <small>essai</small></li>
-      <li class="theme theme--essai">Musique <small>essai</small></li>
-      <li class="theme theme--essai">Sport <small>essai</small></li>
-      <li class="theme">Animaux</li>
-      <li class="theme">Art &amp; Monuments</li>
-      <li class="theme">Célébrités &amp; People</li>
-      <li class="theme">Cuisine &amp; Gastronomie</li>
-      <li class="theme">Histoire</li>
-      <li class="theme">Jeux vidéo &amp; Geek</li>
-      <li class="theme">Littérature &amp; BD</li>
-      <li class="theme">Mythologie &amp; Croyances</li>
-      <li class="theme">Sciences &amp; Nature</li>
-      <li class="theme">Technologie &amp; Web</li>
-    </ul>
-    <p class="legende-essai">Les cinq thèmes marqués « essai » se jouent gratuitement.</p>
-  </section>
+    <div class="palettes__tel"><div class="tel "><div class="tel__ecran"><img src="/assets/img/ecrans/capacap/palette-bois.webp" alt="Le jeu dans la palette choisie" width="560" height="1214" loading="lazy" decoding="async"></div></div></div>
+  </div>
+</section>
 
-  <section class="enveloppe bloc" aria-labelledby="titre-formules">
-    <div class="bloc__tete">
-      <p class="surtitre">Essai et achat</p>
-      <h2 class="titre-section" id="titre-formules">On essaie, puis on décide.</h2>
-    </div>
-    <div class="formules">
-      <article class="formule">
-        <h3>Essai gratuit</h3>
-        <p class="formule__prix">Gratuit, sans limite de temps</p>
-        <ul>
-          <li>300 questions, dans 5 thèmes</li>
-          <li>Tous les modes de jeu</li>
-          <li>Un bandeau publicitaire en bas de l'écran</li>
-        </ul>
-      </article>
-      <article class="formule formule--complete">
-        <h3>Version complète</h3>
-        <p class="formule__prix">Un seul achat, au prix affiché sur Google Play</p>
-        <ul>
-          <li>Les 7 200 questions et les 15 thèmes</li>
-          <li>160 questions par niveau de difficulté, sur chaque thème</li>
-          <li>Plus aucune publicité</li>
-          <li>Pas d'abonnement : l'achat se retrouve sur vos autres appareils, avec le même compte Google</li>
-        </ul>
-      </article>
-    </div>
-  </section>
+<section class="bande bande--ronde parchemin parchemin--2" id="prix">
+  <div class="in">
+    <h2 class="h2 h2--page">4,99 €. Une fois, deux fois… non, une seule.</h2>
+    <div class="offre">
+  <div class="offre__carte">
+    <h3>L’essai</h3>
+    <p class="offre__prix">Gratuit</p>
+    <ul><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span><strong>300 questions</strong>, 5 thèmes</span></li><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span>Trois niveaux de difficulté</span></li><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span>Enchères, paris et tous les réglages</span></li><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span>Une bannière publicitaire en bas de l’écran pendant les parties</span></li></ul>
+  </div>
+  <div class="offre__carte offre__carte--tout">
+    <h3>La version complète</h3>
+    <p class="offre__prix">4,99 € <small>une seule fois</small></p>
+    <ul><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span><strong>7 200 questions</strong>, 15 thèmes</span></li><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span>160 questions par niveau, dans chaque thème</span></li><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span>Aucune publicité, aucun abonnement</span></li><li><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg><span>Un seul achat, qui vous suit sur vos autres appareils Android</span></li></ul>
+  </div>
+  
+  <div class="offre__compte">
+    <p>À quatre, une partie pose 36 questions au plus. 7 200 questions, c’est donc <strong>de quoi en jouer deux cents</strong>, à moins de trois centimes la partie.</p>
+    <div class="magasins "><span class="bientot"><i aria-hidden="true"></i>Bientôt sur Google Play</span></div>
+    <p class="compte">Quatre joueurs, quatre manches : quatre questions individuelles et cinq questions d’enchère par manche. Prix toutes taxes comprises ; Google Play affiche le montant exact avant de payer. <a href="/conditions.html">Conditions de vente</a>.</p>
+  </div>
+</div>
 
-  <section class="enveloppe bloc" aria-labelledby="titre-faq">
-    <div class="bloc__tete">
-      <p class="surtitre">Questions fréquentes</p>
-      <h2 class="titre-section" id="titre-faq">Avant d'annoncer.</h2>
+  </div>
+</section>
+
+<section class="bande bande--ronde parchemin" id="questions">
+  <div class="in faq">
+    <h2 class="h2 h2--page">Le juge répond.</h2>
+    <div>
+      <details><summary>Faut-il être très fort en culture générale ?</summary><p>Moins qu’en bluff. Les propositions rapportent un point à qui sait éliminer, et l’on marque aussi en pariant sur les autres.</p></details>
+      <details><summary>Combien de temps dure une partie ?</summary><p>Vous fixez le nombre de manches, ou le score à atteindre. À quatre, le jeu conseille quatre manches : de quoi remplir un après-dîner.</p></details>
+      <details><summary>Faut-il un téléphone par joueur ?</summary><p>Non. Un seul suffit pour toute la table. Il passe de main en main, et celui qui le tient juge son voisin.</p></details>
+      <details><summary>Et sans réseau ?</summary><p>Tout marche : les questions sont dans le téléphone. Internet sert à l’achat, et à la bannière publicitaire de l’essai.</p></details>
+      <details><summary>Les mêmes questions reviennent-elles ?</summary><p>Jamais deux fois dans la même partie. Et d’une partie à l’autre, le jeu garde pour plus tard celles que vous venez de voir. L’essai, avec ses 300 questions, se répète plus vite.</p></details>
+      <details><summary>À partir de quel âge ?</summary><p>Dès 13 ans. Les questions sont écrites pour des adolescents et des adultes, avec trois niveaux de difficulté.</p></details>
+      <details><summary>Je change de téléphone : je perds mon achat ?</summary><p>Non. Installez le jeu avec le même compte Google, ouvrez « Version complète » et touchez « J’ai déjà acheté ». <a href="/aide.html#restaurer">La marche à suivre</a> tient en trois lignes.</p></details>
+      <details><summary>Et sur iPhone ?</summary><p>Pas encore. Capacap sort d’abord sur Android, à partir d’Android 7.</p></details>
     </div>
-    <div class="faq">
-      <details>
-        <summary>Faut-il un téléphone par joueur ?</summary>
-        <div><p>Non. Un seul, qui circule : celui qui juge tient le téléphone, celui qui répond n'y touche pas.</p></div>
-      </details>
-      <details>
-        <summary>Faut-il une connexion Internet ?</summary>
-        <div><p>Pas pour jouer : tout le jeu fonctionne hors ligne. Une connexion sert seulement à acheter la version complète et, dans la version d'essai, à afficher le bandeau publicitaire.</p></div>
-      </details>
-      <details>
-        <summary>À partir de quel âge ?</summary>
-        <div><p>Les questions s'adressent aux adolescents et aux adultes. La classification d'âge officielle figurera sur la fiche Google Play du jeu.</p></div>
-      </details>
-      <details>
-        <summary>J'ai changé de téléphone. Dois-je racheter le jeu ?</summary>
-        <div><p>Non. L'achat est lié à votre compte Google Play : sur le nouvel appareil, ouvrez la boutique du jeu et touchez « J'ai déjà acheté ».</p></div>
-      </details>
-      <details>
-        <summary>Mes parties sont-elles envoyées quelque part ?</summary>
-        <div><p>Non. Joueurs, scores et statistiques restent sur votre téléphone, et il n'y a aucun compte à créer. Seule la version d'essai affiche de la publicité, fournie par Google AdMob : tout est détaillé dans la <a href="confidentialite.html">politique de confidentialité</a>.</p></div>
-      </details>
-      <details>
-        <summary>Une réponse me semble fausse. Comment le signaler ?</summary>
-        <div><p>Écrivez-nous à <a href="mailto:titimar.games@gmail.com">titimar.games@gmail.com</a> en citant la question et son thème : nous la corrigeons dans la mise à jour suivante.</p></div>
-      </details>
-    </div>
-    <p class="liens-jeu">
-      <a href="confidentialite.html">Politique de confidentialité de Capacap</a>
-      <a href="../conditions.html">Conditions générales</a>
-      <a href="../mentions-legales.html">Mentions légales</a>
-    </p>
-  </section>
+  </div>
+</section>
+
+<section class="bande kf kf--c parchemin parchemin--2">
+  <div class="kf__halo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="in kf__in">
+    <img src="/assets/img/castor/marteau-400.webp" srcset="/assets/img/castor/marteau-400.webp 401w, /assets/img/castor/marteau-760.webp 762w" sizes="(max-width: 700px) 60vw, 330px" alt="" width="762" height="760" loading="lazy" decoding="async">
+    <h2 class="h2">Une fois, deux fois… vous jouez ?</h2>
+    <div class="magasins "><span class="bientot"><i aria-hidden="true"></i>Bientôt sur Google Play</span></div>
+    <p class="presente__suite"><a class="prevenir" href="mailto:titimar.games@gmail.com?subject=Pr%C3%A9venez-moi%20pour%20Capacap&amp;body=Bonjour%2C%0A%0AJe%20veux%20bien%20un%20message%20le%20jour%20o%C3%B9%20Capacap%20arrive%20sur%20Google%20Play.%0A%0A%C3%80%20bient%C3%B4t%20autour%20de%20la%20table%20%21">Prévenez-moi le jour J</a><a class="lien" href="/kikoukoi/">L’autre jeu : Kikoukoi <svg class="ico " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
 
 </main>
-
 <footer class="pied">
-  <div class="enveloppe pied__in">
-    <div class="pied__marque">
-      <a class="marque" href="../" aria-label="TitiMar Games, accueil">
-        <img class="marque__renard" src="../assets/img/renard-400.webp" alt="" width="364" height="400" loading="lazy">
-        <span class="marque__mot" aria-hidden="true"></span>
-      </a>
-      <p>Jeux de société et de soirée pour smartphone.</p>
-    </div>
-    <nav aria-labelledby="pied-jeux">
-      <h2 id="pied-jeux">Les jeux</h2>
-      <ul>
-        <li><a href="../kikoukoi/">Kikoukoi</a></li>
-        <li><a href="./">Capacap</a></li>
-      </ul>
+  <div class="pied__in">
+    <a class="pied__marque" href="/" aria-label="TitiMar Games, l'accueil"><svg class="mot" viewBox="0 0 666 230" role="img" aria-label="TitiMar Games"><path fill-rule="evenodd" d="M487.8 229C481.8 228.4 477.6 226.5 473.3 222.4C470.9 220 471.1 219.4 475.8 214.7C477.6 212.9 477.5 212.9 479.8 214.8C487.6 221.2 498.5 220.8 498.5 214.1C498.5 211.4 496.8 210.2 489.5 208.1C478.9 205 475.9 203 473.8 197.4C469 184.5 485.2 173.4 499.7 179.7C504 181.5 508 184.3 508 185.4C508 185.8 504.3 190.5 503.2 191.6C502.2 192.5 501.5 192.4 499.6 190.9C492.8 185.4 482.5 187.1 484 193.5C484.4 195.5 486.3 196.6 491.8 198.1C505.1 201.8 509 205.3 509.1 213.6C509.1 222.5 500.3 230 490.5 229.2C490.3 229.2 489.1 229.1 487.8 229ZM172 228.5C146 222.9 145.9 185.4 171.9 178.6C179.2 176.7 189.5 179.1 194.7 183.8C197.2 186.1 197.1 186.3 193 190.6C190.5 193.2 190.2 193.2 188.1 191.6C181.9 186.6 173.6 186.6 168.3 191.5C156.7 202.2 165.9 222 181 218.9C186.1 217.8 188 216.1 188 212.8C188 209.7 188.3 209.8 182.9 209.7C177.4 209.5 177.8 209.8 177.8 205.2C177.8 201.3 177.9 200.9 179.1 200.5C180.4 200.1 196.7 200.4 197.4 200.9C198.2 201.5 198.2 201.7 198.2 211.1L198.2 219.9L196.4 221.6C189.9 227.7 180.6 230.4 172 228.5ZM232.3 228.1C231.6 227.6 231.6 226.2 232.4 224.6C232.7 223.9 233 223.3 233 223.2C233 223.1 233.2 222.5 233.5 221.9C233.7 221.3 234.2 220.1 234.6 219.2C234.9 218.3 235.4 217.3 235.6 216.9C235.8 216.5 236 216 236 215.8C236 215.6 236.2 215.1 236.5 214.6C236.8 214.1 237 213.5 237 213.3C237 213.2 237.2 212.5 237.5 211.9C237.8 211.4 238.5 209.5 239.1 207.9C240.3 204.8 240.9 203.4 241.3 202.7C241.4 202.5 242.7 199.1 244.3 195.1C247 188.4 247.9 186.2 248.5 184.9C248.7 184.4 249.3 182.9 249.8 181.3C250.7 178.9 253.6 178.2 259.2 178.9C260.5 179 262 180.5 262 181.7C262 181.9 262.2 182.4 262.4 182.8C262.6 183.3 262.9 184.1 263.1 184.6C263.3 185.2 263.7 186.2 264 186.9C264.3 187.7 264.7 188.8 265 189.5C265.3 190.2 265.7 191.3 266 192C266.3 192.7 266.7 193.8 267 194.5C267.3 195.2 267.7 196.3 268 197.1C268.3 197.8 268.7 198.8 268.9 199.4C269.1 199.9 269.4 200.7 269.6 201.2C269.8 201.6 270 202 270 202.2C270 202.3 270.2 202.8 270.5 203.4C270.8 203.9 271 204.5 271 204.6C271 204.8 271.2 205.3 271.5 205.9C271.7 206.4 272.2 207.6 272.5 208.4C272.8 209.2 273.3 210.4 273.5 211.1C273.8 211.7 274.2 212.8 274.5 213.5C274.8 214.2 275.2 215.3 275.5 215.9C275.8 216.6 276.3 217.9 276.6 218.9C277 219.8 277.4 221 277.6 221.4C277.8 221.8 278.3 222.9 278.6 223.8C278.9 224.7 279.4 225.7 279.6 226.1C280.5 227.9 279.2 228.5 274.3 228.5C269.7 228.5 269.5 228.4 268.6 226.4C267.2 223.1 267 222.7 267 222.4C267 222.2 266.7 221.3 266.2 220.5L265.5 219L256 219C245 219 245.6 218.9 244.7 221.3C244.3 222.3 243.8 223.7 243.5 224.4C243.3 225.1 243 225.9 242.9 226.2C242.5 228.2 241.6 228.5 237.1 228.5C233.7 228.5 232.8 228.4 232.3 228.1ZM315.6 228.3C314 227.6 314.1 229.3 314.2 203.6C314.2 177.8 314.1 179.2 315.8 178.9C316.2 178.8 318.3 178.8 320.5 178.9C325.2 179.1 324.8 178.9 326.8 182.4C327.4 183.6 328.1 184.8 328.3 185C328.4 185.2 328.7 185.8 329 186.2C329.2 186.7 329.8 187.8 330.2 188.6C331.3 190.5 332.4 192.6 333.4 194.4C334.6 196.7 336.3 199.7 337 201.1C337.4 201.8 337.9 202.8 338.1 203.2C339.1 205.3 339.5 205.4 340.4 203.6C340.8 202.8 341.8 201 342.6 199.6C343.4 198.2 344 196.9 344 196.8C344 196.7 344.1 196.5 344.3 196.3C344.6 196 345.9 193.7 347.1 191.5C347.4 190.9 348 189.6 348.5 188.8C349 187.9 349.8 186.5 350.2 185.7C350.6 185 351.3 183.7 351.8 182.9C352.2 182.1 352.7 181.2 352.9 181C353.9 179.1 354.1 179.1 358.5 178.9C365.6 178.6 364.7 175.4 364.7 203.3C364.8 231.5 365.4 228.5 359.3 228.5C353.8 228.5 354.3 229.9 354.3 212.9C354.4 200.4 354.3 199.2 354 199.2C353.5 199.3 353.3 199.5 352.5 201.2C352.2 202 351.5 203.3 350.9 204.1C350.4 204.8 350 205.5 350 205.6C350 205.7 349.1 207.3 348.1 209.2C347 211.1 345.8 213.2 345.4 214C345 214.8 344.4 215.8 344.1 216.4C343.8 216.9 343.3 217.8 343 218.2C342.2 219.7 338.5 220.4 336.8 219.5C336.4 219.3 332.4 212.6 330.4 208.8C329.7 207.3 329 206 327.9 204.2C327.5 203.6 326.9 202.5 326.6 201.8C325.6 199.8 325 199 324.6 199C324.2 199 323.9 199.7 324.2 200C324.3 200.3 324.3 227.1 324.1 227.6C323.8 228.4 317.2 228.9 315.6 228.3ZM403.8 228.2C402.7 227.8 402.7 227.6 402.8 203.2C402.9 181.1 402.9 179.7 403.3 179.3C403.8 178.9 432.7 178.5 434.9 178.9C436.2 179.1 436.5 179.9 436.5 183.7C436.5 188.7 437.7 188.2 424.4 188.2C413.9 188.2 413.5 188.3 413.3 188.7C412.8 189.5 412.9 197.9 413.3 198.2C413.6 198.4 416.4 198.5 423 198.5C434.6 198.5 433.8 198.1 433.8 203.2C433.8 208.3 434.5 208 423 208C414.2 208 413.5 208 413.3 208.4C412.9 209.2 412.9 218.1 413.3 218.6C413.7 218.9 415.4 218.9 424.5 219C430.4 219 435.4 219.1 435.6 219.2C437.4 219.9 437.2 227.6 435.3 228.3C434.5 228.6 404.6 228.6 403.8 228.2ZM262 208.9C262 208.7 261.8 208 261.5 207.4C261.3 206.8 260.8 205.7 260.5 204.9C260.2 204.1 259.8 202.9 259.5 202.3C259.2 201.7 259 201.1 259 201C259 200.8 258.8 200.2 258.5 199.7C257.7 197.8 256.8 195.2 256.8 194.8C256.8 193.8 256 193.4 255.5 194C255.2 194.3 255 194.7 255 195C255 195.2 254.8 195.7 254.6 196.1C254.4 196.5 253.9 197.6 253.6 198.5C253.3 199.4 252.8 200.7 252.5 201.4C252.2 202.1 252 202.7 252 202.9C252 203 251.8 203.6 251.5 204.1C251.2 204.7 251 205.3 251 205.5C251 205.7 250.7 206.5 250.3 207.3C249.3 209.6 249.2 209.5 256.1 209.4C261.5 209.4 261.9 209.3 262 208.9ZM14.2 205.5C6.2 205.4 6.1 205.4 5 204.1C3.7 202.7 4.4 199.8 6.3 198.9C7.5 198.2 115.9 198.3 117.2 199C119.9 200.4 119.7 204.2 116.9 205.4C116.1 205.7 31.7 205.8 14.2 205.5ZM546.3 205.2C543.8 204 543.7 200.4 546 199C547.2 198.3 655.3 198.2 656.5 198.9C658.8 200.3 658.8 203.9 656.5 205.1C655.3 205.7 547.6 205.9 546.3 205.2ZM502.9 151C499.7 150.7 494.7 149.5 492.3 148.5C491.7 148.2 491.1 148 491 148C489.2 148 481.3 142.7 478.5 139.6C471.2 131.4 468 116.3 471.6 106.8C471.8 106.3 472 105.5 472.1 105.1C474.5 94.1 488.6 85 505.8 83.2C516.4 82.2 520.2 82.3 535.6 84C541.3 84.6 541 84.8 540.4 81.6C539.2 74.5 534.3 69.8 526.4 68C519.6 66.4 507.4 67.6 500.2 70.7C499.9 70.9 498.8 71.3 497.9 71.6C495.7 72.5 494 73.2 493.4 73.5C487.8 76.7 484.4 75.9 482.6 71.1C482.2 70 481.5 68.3 481.1 67.2C479.6 64 479.3 63.4 478.6 61.8C478.3 60.9 477.8 59.8 477.6 59.5C476.6 57.5 477.3 55.3 479.6 53.8C480.7 53 487.6 49 487.9 49C487.9 49 488.8 48.6 489.8 48.1C495 45.7 500.1 44 504.8 43.1C505.8 42.9 507.2 42.7 507.8 42.5C515.7 40.7 532.1 41.3 539.4 43.7C559.1 49.9 568.4 61.4 570 81.3C570.6 89.5 570.2 146 569.5 147C567.8 149.4 567.7 149.5 555.6 149.5C542 149.5 541.6 149.3 541.4 142.6C541.3 139.7 540.9 139.1 539.9 140.3C538.7 141.7 534 144.9 531 146.4C530.2 146.7 529.2 147.2 528.7 147.5C528.2 147.8 527.6 148 527.3 148C527.1 148 526.6 148.2 526.2 148.4C522.5 150.3 510.2 151.7 502.9 151ZM212.1 150.9C211.8 150.8 210.7 150.6 209.5 150.4C203.7 149.3 198.5 147.2 194.6 144.3C193.1 143.1 189.2 138.9 188.5 137.6C188.1 136.8 187.5 136 187.4 135.8C186.2 134.2 183.8 127.5 182.9 123.1C182.8 122.4 182.6 112.1 182.6 96.3C182.5 82.2 182.4 70.6 182.4 70.5C182.3 70.4 179.7 70.3 176.7 70.2C167.7 70 168 70.4 167.9 57C167.9 46.6 167.9 46.7 169.3 45.1C170.5 43.7 170.9 43.7 176.6 43.5C183.3 43.3 182.5 44.9 182.5 32C182.5 14.7 181.2 16 197.6 15.9C213.7 15.9 212.1 14.2 212.2 30.8C212.4 42.9 212.4 42.9 213 43.2C213.4 43.4 216.6 43.5 224.4 43.5C240.7 43.5 239.8 42.7 239.8 56.7C239.8 71.1 240.7 70.2 224 70.2C215.7 70.2 212.8 70.3 212.6 70.5C212 71.1 212.1 113.9 212.6 116.2C214.3 123.6 221.3 125.8 232.1 122.2C235.5 121.1 238 122.5 238 125.7C238 126.4 238.2 127.5 238.4 128.4C238.5 129.2 238.8 130.6 238.9 131.4C238.9 132.2 239.2 133.9 239.5 135.2C239.8 136.6 240 138 240 138.5C240 138.9 240.2 140.1 240.4 141C241 143.5 239.8 146.3 237.9 146.9C237.6 147 236.9 147.2 236.4 147.5C234.9 148.1 233.8 148.5 232.2 148.9C231.5 149.1 230.5 149.4 230.1 149.5C226.9 150.5 214.7 151.4 212.1 150.9ZM43.8 149.1C42.5 148.7 41.4 147.8 40.7 146.4C40.3 145.5 40.2 144.2 40.2 91C40.2 36.5 40.2 36.5 39.6 35.9C38.9 35.3 38.9 35.3 21.5 35.2C-1.7 35.1 0.4 36.5 0.5 21C0.5 8.6 0.6 8.2 3.9 6.5C5.7 5.6 105.1 5.7 107 6.7C109.9 8.2 109.9 7.8 109.9 20.2C110.1 36.7 112.2 35.1 89.5 35.2C72.4 35.3 72.4 35.3 71.7 35.9C71 36.6 71 36.6 71 90.8C71 150.6 71.1 145.8 69.4 147.7C67.8 149.5 67.5 149.5 55.4 149.5C47.2 149.5 44.6 149.4 43.8 149.1ZM125.6 149.2C124.6 148.8 123.3 147.6 122.7 146.4C122 144.8 122 48.2 122.7 46.6C124.1 43.6 124.5 43.5 137.2 43.5C150.2 43.5 150.6 43.6 151.9 46.7C152.4 47.7 152.4 144 152 145.6C151.6 147.1 149.7 148.8 148 149.2C146.3 149.6 126.7 149.6 125.6 149.2ZM261 149.1C259.6 148.7 258.2 147.3 257.8 145.8C257.4 144.4 257.4 49 257.8 47.3C258.7 43.8 259.8 43.5 272.7 43.5C285.3 43.5 286.2 43.7 287.2 47.2C287.7 48.9 287.6 144.3 287.1 145.8C286.6 147.3 285.2 148.7 283.7 149.1C281.9 149.7 262.7 149.6 261 149.1ZM313.9 149.2C312.6 148.7 311.1 147.2 310.8 145.9C310.4 144.3 310.4 11.5 310.7 10C311.1 8.6 312.1 7.5 313.7 6.6C315.4 5.7 338.3 5.7 340.1 6.6C342.9 8 342.8 7.9 348.3 18.8C350 22.2 351.7 25.4 352.1 26.1C352.5 26.8 354.2 30.2 356 33.6C357.8 37.1 359.8 40.9 360.5 42.2C361.2 43.6 362.6 46.3 363.6 48.4C364.7 50.4 366.2 53.4 367 54.9C369.2 59 369.4 59.4 372.9 66.1C375.8 71.9 378 76.1 379.6 79.1C380 79.8 380.2 80.5 380.2 80.6C380.2 82.3 381.6 81.8 382.6 79.7C383.1 78.7 384 77 384.5 76C385.1 75 386.7 72 388 69.4C389.3 66.8 390.8 64 391.2 63.2C391.6 62.5 392.3 61.2 392.8 60.4C393.2 59.5 394.7 56.7 396 54.1C397.3 51.5 399 48.2 399.7 46.9C400.5 45.5 402.2 42.1 403.6 39.4C406.1 34.5 408.6 29.7 410 27.1C410.4 26.4 411.8 23.7 413.1 21.1C414.4 18.5 416.2 15.1 417 13.6C417.8 12.1 418.7 10.5 418.9 10.1C419.3 9.2 421.2 7 421.6 7C421.7 7 422.2 6.8 422.6 6.6C423.9 5.8 446.7 5.8 448.5 6.5C450.1 7.2 450.9 8.1 451.5 9.8C452.3 12.1 452.3 143.8 451.5 145.8C450.1 149.4 449.7 149.5 436.3 149.5C424.9 149.5 424.5 149.4 423.1 148.2C421.2 146.7 421.4 150.3 421.2 107.5C421.1 69.8 421.1 69.1 420.6 69.1C420.3 69.1 420.1 69.4 420 69.8C419.8 70.4 418.4 73 417.1 75.1C416.8 75.7 416.3 76.6 416 77.1C415.7 77.7 415.2 78.7 414.8 79.4C412.9 82.6 411.6 85.1 411 86.5C410.9 86.8 410.2 88 409.6 89.1C409 90.2 408.3 91.6 408 92.1C407.7 92.7 407.2 93.6 406.9 94.1C406 95.8 403.6 100.2 402.1 103.1C401.3 104.6 400.4 106.4 400 107.1C399.7 107.7 399 108.9 398.6 109.7C398.2 110.5 397.5 111.8 397 112.6C396.6 113.5 395.1 116.2 393.9 118.6C389.7 126.8 390.3 126.5 380.9 126.5C372.1 126.6 372 126.6 369.1 120.8C368.3 119.2 367.1 117.1 366.6 116.1C365 113.3 359.8 103.2 356.6 97C356 95.8 355.4 94.7 355.2 94.4C355.1 94.2 354.9 93.8 354.8 93.6C354.6 93.3 354.2 92.5 353.7 91.8C353.3 91 352.4 89.4 351.7 88.1C351.1 86.9 350.1 85 349.5 83.9C348.9 82.8 347.8 80.8 347.1 79.4C346.4 78 345.5 76.3 345.1 75.6C344.2 74.3 342.1 70.2 341.9 69.4C341.8 69.2 341.6 69 341.3 69C340.9 69.1 340.9 71.2 340.8 107.3C340.7 144.5 340.7 145.4 340.2 146.4C339.6 147.8 338.5 148.7 337.1 149.1C335.6 149.6 315.4 149.6 313.9 149.2ZM595.1 149.2C594.1 148.9 593.1 147.9 592.4 146.6C591.8 145.5 591.4 49.5 592 47.3C592.9 43.8 594 43.5 606.6 43.5C621.3 43.5 621.4 43.6 621.6 51.9C621.6 56.4 621.9 56.7 623.3 54.4C625.2 51.5 630.7 47.1 635 45C643.6 40.8 652.4 40.4 662.3 43.9C664.8 44.8 666.8 48 665.6 49.3C665.4 49.5 665 50.7 664.8 52C664.5 53.3 663.9 56 663.4 58C662.9 60 662 63.9 661.4 66.6C659.7 73.9 658.9 74.7 654.8 72.9C641.1 67.1 626.5 74.3 622.9 88.6C621.8 93.2 621.8 94 621.8 120.3C621.8 144.1 621.7 145.3 621.3 146.3C620.7 147.6 619.3 148.9 618.1 149.2C616.8 149.6 596.2 149.6 595.1 149.2ZM521.6 126.3C533.4 124.1 540.8 117.1 540.8 108C540.8 105.2 541 105.4 535.6 105C533.3 104.8 530 104.6 528.2 104.5C508.8 103.1 500.2 106.6 500.1 115.8C500.1 121.2 503.6 124.8 510.1 126.1C511.2 126.4 512.2 126.6 512.2 126.6C512.6 127 519.4 126.7 521.6 126.3ZM133.8 34.1C132.9 33.9 130 32.8 129.3 32.3C125.8 30.2 124.1 28.6 122.8 26C118.4 17.8 121.6 6.9 129.6 3.1C142.6 -3.2 156.6 7.8 153.3 21.9C151.3 30.1 142.3 35.8 133.8 34.1ZM268.4 34C259.2 31.8 253.5 21.8 256.5 12.9C257.9 8.6 260.8 4.9 263.9 3.4C264.7 3 265.6 2.6 265.8 2.5C269.3 0.7 276.4 1 280 3.3C280.2 3.4 280.8 3.7 281.3 4C282.6 4.7 285.3 7.4 286 8.7C286.3 9.2 286.6 9.8 286.7 10C287.3 11 288 12.7 288 13.2C288 13.4 288.2 14.5 288.4 15.5C290.7 26.3 279.6 36.6 268.4 34Z"/></svg></a>
+    <nav aria-label="Pied de page">
+      <div><strong>Les jeux</strong><a href="/kikoukoi/">Kikoukoi</a><a href="/capacap/">Capacap</a><a href="/#prix">Le prix</a></div>
+      <div><strong>Un coup de main</strong><a href="/aide.html">Aide et contact</a><a href="/aide.html#restaurer">Retrouver un achat</a><a href="mailto:titimar.games@gmail.com">Nous écrire</a></div>
+      <div><strong>Les règles écrites en petit</strong><a href="/mentions-legales.html">Mentions légales</a><a href="/conditions.html">Conditions de vente</a><a href="/kikoukoi/confidentialite.html">Confidentialité de Kikoukoi</a><a href="/capacap/confidentialite.html">Confidentialité de Capacap</a></div>
     </nav>
-    <nav aria-labelledby="pied-infos">
-      <h2 id="pied-infos">Informations</h2>
-      <ul>
-        <li><a href="../mentions-legales.html">Mentions légales</a></li>
-        <li><a href="../conditions.html">Conditions générales d'utilisation et de vente</a></li>
-        <li><a href="../kikoukoi/confidentialite.html">Confidentialité de Kikoukoi</a></li>
-        <li><a href="confidentialite.html">Confidentialité de Capacap</a></li>
-        <li><a href="../#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <div class="pied__fin">
-      <span>© 2026 TitiMar Games</span>
-      <span>Ce site ne dépose aucun cookie et ne mesure pas votre visite.</span>
-      <span>Android et Google Play sont des marques de Google LLC.</span>
-    </div>
+    <p class="pied__legal">© 2026 TitiMar Games, Thibaut Siniecki EI, SIREN 895 004 406. Android et Google Play sont des marques de Google LLC. Ce site ne dépose aucun cookie : il n’y a donc rien à accepter.</p>
   </div>
 </footer>
+<script type="module" src="/assets/js/commun.js?v=e5765a05"></script>
+<script type="module" src="/assets/js/capacap.js?v=e5765a05"></script>
 </body>
 </html>

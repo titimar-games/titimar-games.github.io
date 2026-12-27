@@ -219,6 +219,15 @@ def vitrine(k, t):
             f'<div class="cartons">{cartes}</div></article>')
 
 
+def rayon_capacap(k, t):
+    """Les sous-thèmes d'un thème de Capacap, tels qu'ils tombent dans le jeu."""
+    noms = donnees("sous-themes")[t["id"]]
+    lots = "".join(f"<li>{html.escape(n)}</li>" for n in noms)
+    libre = '<span class="vitrine__libre">dans l\'essai gratuit</span>' if t["libre"] else ""
+    return (f'<article class="etal__rayon r{k}" style="--t:{t["c"]}"><h3>{html.escape(t["nom"])} {libre}</h3>'
+            f'<ul>{lots}</ul></article>')
+
+
 def palettes(jeu, choisie):
     """Les seize ambiances d'un jeu, avec leurs vraies couleurs."""
     b = ""
@@ -377,7 +386,7 @@ def fragment(nom, **ctx):
     return rendre(texte, {**CONTEXTE, **ctx})
 
 
-CONTEXTE = dict(vitrine=vitrine, palettes=palettes, barre=barre, pions_table=pions_table, image=image, ecran=ecran, icone=icone, pion=pion, mot=mot, magasin=magasin,
+CONTEXTE = dict(vitrine=vitrine, rayon_capacap=rayon_capacap, palettes=palettes, barre=barre, pions_table=pions_table, image=image, ecran=ecran, icone=icone, pion=pion, mot=mot, magasin=magasin,
                 sorti=sorti, prevenir=prevenir, telephone=telephone, courriel=courriel,
                 mediateur=mediateur, donnees=donnees, fragment=fragment, date_fr=date_fr,
                 adresse_play=adresse_play, SITE=SITE, JEUX=JEUX, E=E, typo=typo)
