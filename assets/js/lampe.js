@@ -1,6 +1,6 @@
 // Frottez la lampe : le renard lâche un premier indice, puis la réponse, puis un autre.
-import jeu from './donnees-kikoukoi.js?v=346aed42';
-import { fr, h, melanger, poser } from './outils.js?v=346aed42';
+import jeu from './donnees-kikoukoi.js?v=8f2e7752';
+import { fr, h, melanger, poser } from './outils.js?v=8f2e7752';
 
 // ses têtes quand il demande, puis quand il répond
 const DEMANDE = ['magie', 'malin', 'langue', 'pensif', 'clin', 'perplexe'];

@@ -1,7 +1,7 @@
 // La carte à plusieurs : cet écran devient celui de l'arbitre.
-import jeu from './donnees-kikoukoi.js?v=346aed42';
-import { duJour, POINTS, QUOI } from './carte-kikoukoi.js?v=346aed42';
-import { calme, confettis, fr, h, points, poser, regarder } from './outils.js?v=346aed42';
+import jeu from './donnees-kikoukoi.js?v=8f2e7752';
+import { duJour, POINTS, QUOI } from './carte-kikoukoi.js?v=8f2e7752';
+import { calme, confettis, fr, h, points, poser, regarder } from './outils.js?v=8f2e7752';
 
 const PAS = 10000;
 

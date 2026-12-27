@@ -839,5 +839,6 @@ main { overflow-x: clip; }
   body { background: #fff; font-size: 10.5pt; color: #000; } .tt { background: none; color: #000; padding: 0; }
   .tt h1 { font-size: 26pt; } .tx { display: block; padding: 14pt 0 0; } .essentiel { box-shadow: none; }
   .tx a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8.5pt; word-break: break-all; }
-  h2, h3 { break-after: avoid; } li, .fiche > div, .encadre { break-inside: avoid; }
+  h2, h3 { break-after: avoid; } li, .fiche > div { break-inside: avoid; }
 }
+@page { margin: 16mm; }

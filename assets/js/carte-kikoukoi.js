@@ -1,6 +1,6 @@
 // La carte du jour : la vraie règle, de vraies cartes, un seul joueur.
-import jeu from './donnees-kikoukoi.js?v=346aed42';
-import { confettis, fr, hasard, juger, partager, points, poser, regarder, rejouer } from './outils.js?v=346aed42';
+import jeu from './donnees-kikoukoi.js?v=8f2e7752';
+import { confettis, fr, hasard, juger, partager, points, poser, regarder, rejouer } from './outils.js?v=8f2e7752';
 
 export const POINTS = [10, 7, 4, 2, 1];
 export const QUOI = { ki: 'une personne', kou: 'un lieu', koi: 'une chose' };
