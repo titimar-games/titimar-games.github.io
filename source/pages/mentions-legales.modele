@@ -1,0 +1,70 @@
+nom: texte
+titre: Mentions légales
+description: Qui édite TitiMar Games, Kikoukoi et Capacap, comment nous joindre, et qui héberge ce site.
+partage: studio
+polices: rubik-var figtree-var
+scripts: commun texte
+couleur: #f67f35
+date: 2026-12-27
+---
+<section class="tt">
+  <div class="in tt__in">
+    <div class="tt__texte">
+      <h1>Mentions légales</h1>
+      <p class="chapo">Qui nous sommes, où nous trouver, et qui héberge ce site.</p>
+      <p class="tt__date">Dernière mise à jour : {{ date_fr(m['date']) }}</p>
+    </div>
+    <div class="tt__perso">{{ halo('tt__halo') }}{{ image('renard/bras-croises', tailles='340px', presse=True) }}</div>
+  </div>
+</section>
+<div class="in tx">
+<!--sommaire-->
+<div class="tx__corps">
+
+<h2 id="editeur">L'éditeur</h2>
+<p>Ce site et les jeux Kikoukoi et Capacap sont édités par une entreprise individuelle, inscrite au Registre national des entreprises (RNE).</p>
+<dl class="fiche">
+  <div><dt>Nom</dt><dd>{{ E['nom'] }} {{ E['statut'] }}</dd></div>
+  <div><dt>Nom commercial</dt><dd>{{ E['enseigne'] }}</dd></div>
+  <div><dt>Adresse</dt><dd>{{ E['rue'] }}, {{ E['ville'] }}, {{ E['pays'] }}</dd></div>
+  <div><dt>Téléphone</dt><dd>{{ telephone() }}</dd></div>
+  <div><dt>E-mail</dt><dd>{{ courriel() }}</dd></div>
+  <div><dt>SIREN</dt><dd>{{ E['siren'] }}</dd></div>
+  <div><dt>SIRET</dt><dd>{{ E['siret'] }}</dd></div>
+  <div><dt>Activité</dt><dd>Édition de jeux électroniques, code APE 58.21Z</dd></div>
+  <div><dt>TVA</dt><dd>{{ tva() }}</dd></div>
+  <div><dt>Direction de la publication</dt><dd>{{ E['nom'] }}</dd></div>
+</dl>
+
+<h2 id="hebergeur">L'hébergeur</h2>
+<dl class="fiche">
+  <div><dt>Nom</dt><dd>GitHub, Inc., service GitHub Pages</dd></div>
+  <div><dt>Adresse</dt><dd>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</dd></div>
+  <div><dt>Téléphone</dt><dd><a href="tel:+18774484820">+1&nbsp;877&nbsp;448&nbsp;4820</a></dd></div>
+</dl>
+
+<h2 id="jeux">Les jeux</h2>
+<p>La distribution de Kikoukoi et de Capacap est assurée par Google Play, un service de Google Commerce Limited, 70 Sir John Rogerson's Quay, Dublin 2, D02R296, Irlande. C'est Google Play qui encaisse le prix de la version complète. La bannière de l'essai vient de Google AdMob, un service de Google Ireland Limited.</p>
+<p>Ce que vous achetez, à quel prix et avec quelles garanties : tout est dans les <a href="/conditions.html">conditions générales</a>.</p>
+
+<h2 id="donnees">Ce site et vos données</h2>
+<p>Aucun cookie, aucune mesure d'audience, aucune publicité. Les polices, les images et les parties d'essai sont servies par le site lui-même, et ce que vous tapez dans une partie d'essai ne quitte pas votre navigateur.</p>
+<p>L'hébergeur, lui, enregistre l'adresse IP des visiteurs, pour la sécurité de son service. GitHub le fait en son nom, y compris aux États-Unis, dans le cadre de protection des données conclu entre l'Union européenne et ce pays (Data Privacy Framework) et selon les clauses contractuelles types de la Commission européenne. Les détails sont dans <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">sa déclaration de confidentialité</a>.</p>
+<h3>Quand vous nous écrivez</h3>
+{{ fragment('messages') }}
+<p>Ces données relèvent de l'éditeur, présenté en haut de cette page. Vous pouvez demander à les voir, à les corriger, à les effacer ou à les récupérer, vous opposer à leur usage ou le limiter, et nous dire ce qu'elles doivent devenir après votre mort : écrivez à {{ courriel() }}. La <a href="https://www.cnil.fr/fr/plaintes">CNIL</a> reçoit les plaintes.</p>
+<p>Pour les données des jeux, chacun a sa politique de confidentialité : <a href="/kikoukoi/confidentialite.html">Kikoukoi</a> et <a href="/capacap/confidentialite.html">Capacap</a>.</p>
+
+<h2 id="propriete">À nous, et aux autres</h2>
+<p>Les noms TitiMar Games, Kikoukoi et Capacap, l'emblème, les mascottes, les textes, les cartes, les questions et les dessins de ce site et des jeux nous appartiennent, ou sont utilisés avec l'accord de leurs auteurs. Les reproduire, en entier ou en partie, demande notre autorisation écrite.</p>
+<p>Vous préparez un article, une chronique ou une vidéo ? Écrivez-nous : nous vous enverrons des images.</p>
+<p>Le site est composé avec quatre polices libres, sous licence SIL Open Font License 1.1 : <a href="/assets/polices/OFL-Rubik.txt">Rubik</a>, <a href="/assets/polices/OFL-Figtree.txt">Figtree</a>, <a href="/assets/polices/OFL-Fraunces.txt">Fraunces</a> et <a href="/assets/polices/OFL-BricolageGrotesque.txt">Bricolage Grotesque</a>. Les licences des logiciels libres qu'utilisent les jeux se lisent dans chacun d'eux.</p>
+<p>Android, Google Play et le logo Google Play sont des marques de Google LLC. iPhone, iPad et App Store sont des marques d'Apple Inc.</p>
+
+<h2 id="accessibilite">Accessibilité</h2>
+<p>Ce site se parcourt au clavier, suit le réglage « réduire les animations » de votre appareil, et reste lisible sans JavaScript. Quelque chose vous bloque quand même ? Dites-le-nous, nous corrigerons.</p>
+
+<h2 id="reclamations">Réclamations</h2>
+<p>Écrivez-nous d'abord, à {{ courriel() }} ou par courrier. Si notre réponse ne vous convient pas, vous pouvez saisir sans frais un médiateur de la consommation : ses coordonnées et la marche à suivre sont dans les <a href="/conditions.html#mediation">conditions générales</a>.</p>
+</div>
+</div>

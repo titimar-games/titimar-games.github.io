@@ -5,8 +5,8 @@
 // - le challenger gagne ou perd son annonce, le dauphin l'inverse de la sienne ;
 // - les autres parient : un point de plus, ou de moins ;
 // - on s'arrête dès que le résultat est acquis.
-import jeu from './donnees-capacap.js?v=e5765a05';
-import { calme, confettis, fr, h, hasard, juger, melanger, partager, points, poser, regarder, souris } from './outils.js?v=e5765a05';
+import jeu from './donnees-capacap.js?v=215b4d22';
+import { calme, confettis, fr, h, hasard, juger, melanger, partager, points, poser, regarder, souris } from './outils.js?v=215b4d22';
 
 const VOUS = { id: 'vous', nom: 'Vous', c: '#e9a93c' };
 const TABLE = [
@@ -18,6 +18,10 @@ const TABLE = [
 const MOTS = ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq'];
 const CROIT = [0, .95, .85, .6, .34, .16];
 
+const OUVRE = [
+  (j, n) => `${j} ouvre à ${n}. ${n === 'un' ? 'On a connu plus téméraire.' : 'Le ton est donné.'}`,
+  (j, n) => `${n} pour ${j}, qui ouvre. Qui dit mieux ?`,
+];
 const MONTE = [
   (j, n) => `${j} dit ${n}. Une fois…`,
   (j, n) => `${n} pour ${j}. Qui dit mieux ?`,
@@ -103,7 +107,7 @@ export function monter(racine) {
     annonces.set(j, n); haut = n; dessiner();
     if (n === 5) { dire(j === VOUS ? 'Cinq ! Vous. Devant témoins.' : `${j.nom} dit cinq. Quelqu'un l'arrête ? Non, c'est trop tard.`); adjuger(); return; }
     if (j === VOUS) dire(['', 'Un. On va dire que c\'est un échauffement.', 'Deux. Raisonnable.', 'Trois. La table se redresse.', 'Quatre ! Tiens donc.'][n], n > 2 ? 'pouce' : 'pense');
-    else dire(hasard(MONTE)(j.nom, MOTS[n]), 'pense');
+    else dire(hasard(annonces.size > 1 ? MONTE : OUVRE)(j.nom, MOTS[n]), 'pense');
     suivant(j);
   }
 
@@ -158,7 +162,7 @@ export function monter(racine) {
   function demander() {
     const x = paquet[rang], t = jeu.themes.find((y) => y.id === x.t);
     const tete = [
-      h('p', { class: 'de__rang' }, h('span', {}, `Question ${rang + 1} sur 5`), h('span', {}, `${justes} sur ${haut} tenue${justes > 1 ? 's' : ''}`)),
+      h('p', { class: 'de__rang' }, h('span', {}, `Question ${rang + 1} sur 5`), h('span', {}, `${justes} tenue${justes > 1 ? 's' : ''} sur ${haut}`)),
       h('p', { class: 'dc__sous', style: `--t:${t.c}` }, x.s), h('p', { class: 'dc__question', tabindex: '-1' }, x.q),
     ];
     if (challenger === VOUS) {
@@ -178,7 +182,7 @@ export function monter(racine) {
     const dit = sait ? x.r : hasard(x.c.filter((c) => c !== x.r));
     afficher(tete, h('p', { class: 'de__dit' }, pastille(challenger), h('q', {}, dit)),
       h('button', { class: 'cb', type: 'button', onclick: () => resoudre(x, sait) }, 'Alors ?'));
-    dire(hasard([`${challenger.nom} se lance.`, `${challenger.nom} a l'air sûr de son coup. C'est mauvais signe.`, 'Silence dans la salle.']), 'pense');
+    dire(hasard([`${challenger.nom} se lance.`, `${challenger.nom} sourit. C'est mauvais signe.`, 'Silence dans la salle.']), 'pense');
     regarder(ecran.children[2]);
   }
 
@@ -211,7 +215,7 @@ export function monter(racine) {
     dire(moi ? (tenu ? (haut >= 4 ? `${MOTS[haut]} promises, ${MOTS[haut]} tenues. Je m'incline.` : 'Promesse tenue. Petite promesse, mais tenue.') : 'La promesse était belle. On ne retiendra que la chute.')
       : gain > 0 ? 'Vous n\'avez rien fait et vous gagnez. C\'est tout l\'esprit du jeu.' : 'Vous n\'avez rien fait et vous perdez. C\'est aussi l\'esprit du jeu.', moi ? (tenu ? 'pouce-etoile' : 'decu') : gain > 0 ? 'pouce' : 'decu');
     const titre = h('p', { class: 'de__verdict', tabindex: '-1' }, tenu ? 'Challenge réussi' : 'Challenge raté');
-    const role = (j) => (j === challenger ? `avait annoncé ${haut}` : j === dauphin ? `dauphin, à ${annonceDe(j)}` : paris.get(j) ? 'avait dit cap' : 'avait dit pas cap');
+    const role = (j) => (j === challenger ? `annonce : ${haut}` : j === dauphin ? `dauphin, à ${annonceDe(j)}` : paris.get(j) ? 'pari : cap' : 'pari : pas cap');
     afficher(titre,
       h('ul', { class: 'de__comptes' }, [...mvt].sort((a, b) => b[1] - a[1]).map(([j, n]) => h('li', {}, pastille(j), h('span', {}, role(j)), h('b', { class: n > 0 ? 'oui' : 'non' }, signe(n))))),
       h('p', { class: 'de__total' }, 'Votre score : ', h('strong', {}, points(total))),

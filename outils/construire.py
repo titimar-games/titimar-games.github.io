@@ -45,7 +45,7 @@ def typo(t):
 
 def typo_html(page):
     """Applique `typo` au texte, jamais aux balises ni au code."""
-    out, muet = [], 0
+    out, muet, corps = [], 0, False
     for bout in re.split(r"(<!--.*?-->|<[^>]+>)", page, flags=re.S):
         if bout.startswith("<"):
             m = re.match(r"<(/?)(script|style|code|pre|textarea)\b", bout, re.I)
@@ -53,13 +53,18 @@ def typo_html(page):
                 muet += -1 if m.group(1) else 1
             out.append(bout)
         else:
-            out.append(bout if muet else typo(bout))
+            if not muet:
+                bout = typo(bout)
+                if corps:  # « e-mail » et « L. 221-28 » ne se coupent pas en fin de ligne
+                    bout = re.sub(r"(?:\w’)?\be-mail\b|\b[LRD]\. \d+(?:-\d+)+", r'<span class="ins">\g<0></span>', bout)
+            out.append(bout)
+        corps = corps or bout.startswith("<body")
     return "".join(out)
 
 
 def date_fr(iso):
     a, m, j = iso.split("-")
-    return f"{'1er' if j == '01' else int(j)} {MOIS[int(m) - 1]} {a}"
+    return f"{'1er' if j == '01' else int(j)}{INSECABLE}{MOIS[int(m) - 1]} {a}"
 
 
 # ----------------------------------------------------------------- images --
@@ -191,6 +196,14 @@ def magasin(jeu, classe=""):
     return f'<div class="magasins {classe}">{b}</div>'
 
 
+def viser(jeu):
+    """Sur un ordinateur, un code mène le téléphone droit à la fiche du jeu."""
+    if not sorti(jeu):
+        return ""
+    return (f'<p class="viser"><img src="/assets/img/codes/{jeu}.svg" alt="Code à viser pour installer {JEUX[jeu]["nom"]}" '
+            f'width="132" height="132"><span>Sur un ordinateur ? Visez ce code avec l\'appareil photo du téléphone, et le jeu s\'installe.</span></p>')
+
+
 def prevenir(jeu=None):
     """« Prévenez-moi » : un courriel tout prêt, tant que le jeu n'est pas sorti."""
     vises = [jeu] if jeu else [j for j in JEUX if JEUX[j]["play"] != "disponible"]
@@ -215,16 +228,16 @@ def vitrine(k, t):
         f'<q>{c["i"]}</q><span class="carton__geste">Retourner la carte</span></summary><p class="carton__verso">{c["r"]}</p></details>'
         for c in t["e"])
     libre = '<span class="vitrine__libre">dans l\'essai gratuit</span>' if t["libre"] else ""
-    return (f'<article class="vitrine__rayon r{k}" style="--t:{t["c"]}"><h3>{html.escape(t["nom"])} {libre}</h3>'
+    return (f'<article class="vitrine__rayon r{k}" style="--t:{t["c"]}"><h3>{html.escape(t["nom"], quote=False)} {libre}</h3>'
             f'<div class="cartons">{cartes}</div></article>')
 
 
 def rayon_capacap(k, t):
     """Les sous-thèmes d'un thème de Capacap, tels qu'ils tombent dans le jeu."""
     noms = donnees("sous-themes")[t["id"]]
-    lots = "".join(f"<li>{html.escape(n)}</li>" for n in noms)
+    lots = " ".join(f"<li>{html.escape(n, quote=False)}</li>" for n in noms)
     libre = '<span class="vitrine__libre">dans l\'essai gratuit</span>' if t["libre"] else ""
-    return (f'<article class="etal__rayon r{k}" style="--t:{t["c"]}"><h3>{html.escape(t["nom"])} {libre}</h3>'
+    return (f'<article class="etal__rayon r{k}" style="--t:{t["c"]}"><h3>{html.escape(t["nom"], quote=False)} {libre}</h3>'
             f'<ul>{lots}</ul></article>')
 
 
@@ -261,8 +274,44 @@ def courriel(texte=None):
     return f'<a href="mailto:{SITE["courriel"]}">{texte or SITE["courriel"]}</a>'
 
 
-def mediateur(champ):
-    return SITE["mediateur"][champ]
+def bloc_mediateur():
+    """Le médiateur, une fois l'adhésion signée ; la vérité d'ici là."""
+    d = SITE["mediateur"]
+    if not d["nom"]:
+        return ("""<p><span class="a-completer">Le nom, l'adresse et le site du médiateur dont nous relevons """
+                "seront indiqués ici avant la première vente.</span></p>")
+    return ('<dl class="fiche">'
+            f'<div><dt>Médiateur</dt><dd>{d["nom"]}</dd></div>'
+            f'<div><dt>Adresse</dt><dd>{d["adresse"]}</dd></div>'
+            f'<div><dt>Site, pour le saisir en ligne</dt><dd><a href="{d["site"]}">{re.sub(r"^https?://|/$", "", d["site"])}</a></dd></div></dl>')
+
+
+def tva():
+    n = E["tva_intracommunautaire"]
+    return ("TVA non applicable, article 293 B du code général des impôts (article L. 233-3 du code des impositions "
+            "sur les biens et services à compter du 1<sup>er</sup> janvier 2027)" + (f"<br>Numéro intracommunautaire : {n}" if n else ""))
+
+
+def ecrire(texte, sujet, corps="", classe="bouton"):
+    """Un lien qui ouvre un courriel déjà rempli."""
+    from urllib.parse import quote
+    return (f'<a class="{classe}" href="mailto:{SITE["courriel"]}?subject={quote(sujet)}'
+            f'{"&amp;body=" + quote(corps) if corps else ""}">{texte}</a>')
+
+
+def halo(classe, n=4):
+    return f'<div class="{classe}" aria-hidden="true">{"<i></i>" * n}</div>'
+
+
+def sommaire(page):
+    """Remplace <!--sommaire--> par la liste des titres h2 de la page."""
+    if "<!--sommaire-->" not in page:
+        return page
+    titres = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', page, flags=re.S)
+    liste = '<ol class="tx__liste">' + "".join(f'<li><a href="#{i}">{x}</a></li>' for i, x in titres) + "</ol>"
+    return page.replace("<!--sommaire-->",
+                        f'<nav class="tx__som" aria-label="Sommaire"><strong>Sommaire</strong>{liste}{pion()}</nav>'
+                        f'<details class="tx__poche"><summary>Sommaire</summary>{liste}</details>')
 
 
 # ---------------------------------------------------------------- données --
@@ -285,7 +334,7 @@ def typo_donnees(v):
 
 def gabarit(m, corps, version):
     url = SITE["adresse"] + m["adresse"]
-    image_og = SITE["adresse"] + "/assets/img/partage/" + m.get("partage", "studio") + ".png"
+    image_og = SITE["adresse"] + "/assets/img/partage/" + m.get("partage", "studio") + ".jpg"
     polices = "".join(
         f'<link rel="preload" href="/assets/polices/{p}.woff2" as="font" type="font/woff2" crossorigin>\n'
         for p in m.get("polices", "rubik-var figtree-var").split())
@@ -322,7 +371,7 @@ def gabarit(m, corps, version):
   </div>
 </footer>"""
     return f"""<!doctype html>
-<html lang="fr" class="{m.get('univers', 'studio')}">
+<html lang="fr" class="{m.get('univers', 'u-studio')}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -386,9 +435,9 @@ def fragment(nom, **ctx):
     return rendre(texte, {**CONTEXTE, **ctx})
 
 
-CONTEXTE = dict(vitrine=vitrine, rayon_capacap=rayon_capacap, palettes=palettes, barre=barre, pions_table=pions_table, image=image, ecran=ecran, icone=icone, pion=pion, mot=mot, magasin=magasin,
+CONTEXTE = dict(viser=viser, ecrire=ecrire, halo=halo, vitrine=vitrine, rayon_capacap=rayon_capacap, palettes=palettes, barre=barre, pions_table=pions_table, image=image, ecran=ecran, icone=icone, pion=pion, mot=mot, magasin=magasin,
                 sorti=sorti, prevenir=prevenir, telephone=telephone, courriel=courriel,
-                mediateur=mediateur, donnees=donnees, fragment=fragment, date_fr=date_fr,
+                bloc_mediateur=bloc_mediateur, tva=tva, donnees=donnees, fragment=fragment, date_fr=date_fr,
                 adresse_play=adresse_play, SITE=SITE, JEUX=JEUX, E=E, typo=typo)
 
 
@@ -404,7 +453,7 @@ def ld(m):
              "description": m["description"], "inLanguage": "fr", "operatingSystem": "Android 7 ou plus récent",
              "applicationCategory": "GameApplication", "genre": "Jeu de société",
              "playMode": "MultiPlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 8},
-             "image": SITE["adresse"] + f"/assets/img/partage/{m['jeu']}.png", "publisher": org}
+             "image": SITE["adresse"] + f"/assets/img/partage/{m['jeu']}.jpg", "publisher": org}
         if sorti(m["jeu"]):
             b["installUrl"] = adresse_play(m["jeu"])
             b["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}
@@ -436,7 +485,7 @@ def construire():
         m, corps = lire(p)
         m["_ld"] = ld(m)
         ctx = {**CONTEXTE, "m": m}
-        page = typo_html(gabarit(m, rendre(corps, ctx), version))
+        page = typo_html(gabarit(m, sommaire(rendre(corps, ctx)), version))
         sorties[m["fichier"]] = page
         if not m.get("noindex"):
             plan.append((SITE["adresse"] + m["adresse"], m.get("date", SITE["mise_a_jour"])))

@@ -1,0 +1,21 @@
+nom: texte
+titre: Politique de confidentialité de Capacap
+description: Ce que Capacap garde sur votre téléphone, ce que voit la publicité de l'essai, combien de temps, et comment exercer vos droits.
+partage: capacap
+univers: u-tete-parchemin
+polices: bricolage-700 rubik-var figtree-var
+scripts: commun texte
+couleur: #f5e6c6
+date: 2026-12-27
+---
+<section class="tt tt--parchemin">
+  <div class="in tt__in">
+    <div class="tt__texte">
+      <h1>Politique de confidentialité de Capacap</h1>
+      <p class="chapo">Le castor juge vos réponses. Votre vie privée ne le regarde pas.</p>
+      <p class="tt__date">Dernière mise à jour : {{ date_fr(m['date']) }}</p>
+    </div>
+    <div class="tt__perso">{{ halo('tt__halo') }}{{ image('castor/pouce', tailles='340px', presse=True) }}</div>
+  </div>
+</section>
+{{ fragment('confidentialite', jeu='capacap') }}

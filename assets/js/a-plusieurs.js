@@ -1,15 +1,15 @@
 // La carte à plusieurs : cet écran devient celui de l'arbitre.
-import jeu from './donnees-kikoukoi.js?v=e5765a05';
-import { duJour, POINTS, QUOI } from './carte-kikoukoi.js?v=e5765a05';
-import { calme, confettis, fr, h, points, poser, regarder } from './outils.js?v=e5765a05';
+import jeu from './donnees-kikoukoi.js?v=215b4d22';
+import { duJour, POINTS, QUOI } from './carte-kikoukoi.js?v=215b4d22';
+import { calme, confettis, fr, h, points, poser, regarder } from './outils.js?v=215b4d22';
 
 const PAS = 10000;
-const NOMS = { ki: 'KI ?', kou: 'KOU ?', koi: 'KOI ?' };
 
 export function monter(racine) {
   const carte$ = racine.querySelector('[data-plusieurs]');
   const renard = racine.querySelector('.dk__renard'), bulle = racine.querySelector('.dk__bulle');
   const dire = (t) => { bulle.textContent = fr(t); };
+  const etiquette = (f) => { const e = racine.querySelector(`[data-seul] .famille[data-f="${f}"]`).cloneNode(true); e.hidden = false; return e; };
   let rang = duJour(), carte, etage, depuis, enPause, image, veille;
 
   const arreter = () => { cancelAnimationFrame(image); };
@@ -37,7 +37,7 @@ export function monter(racine) {
     pause = h('button', { class: 'kb kb--sombre dt__pause', type: 'button', 'aria-label': 'Mettre en pause', onclick: suspendre }, '❚❚');
     const reponse = h('strong', { tabindex: '-1' }, carte.r);
     carte$.replaceChildren(
-      h('p', { class: 'dk__tete' }, h('span', { class: 'famille' }, NOMS[carte.f]), ' ', h('span', {}, QUOI[carte.f]), valeur),
+      h('p', { class: 'dk__tete' }, etiquette(carte.f), ' ', h('span', {}, QUOI[carte.f]), valeur),
       fil,
       h('p', { class: 'dt__secret' }, 'La réponse, pour vos yeux seulement'),
       h('div', { class: 'cartouche cartouche--reponse' }, reponse),
@@ -86,7 +86,7 @@ export function monter(racine) {
     if (gain) confettis(renard, ['#e9a93c', '#3c9be0', '#2fbf8f', '#a98cff', '#ffd08a']);
     const reponse = h('strong', { tabindex: '-1' }, carte.r);
     carte$.replaceChildren(
-      h('p', { class: 'dk__tete' }, h('span', { class: 'famille' }, NOMS[carte.f]), ' ', h('span', {}, QUOI[carte.f])),
+      h('p', { class: 'dk__tete' }, etiquette(carte.f), ' ', h('span', {}, QUOI[carte.f])),
       h('div', { class: 'dk__fin' },
         h('div', { class: 'cartouche cartouche--reponse' }, reponse),
         h('p', { class: 'dk__score' }, h('b', {}, points(gain)), h('span', {}, gain ? 'Pour le plus rapide.' : 'Une carte perdue ne rapporte à personne.')),

@@ -1,0 +1,91 @@
+nom: aide
+titre: Aide et contact : achat, remboursement, bug
+description: Retrouver la version complète sur un nouveau téléphone, être remboursé, signaler un bug, contester une réponse, effacer vos données : l'aide de Kikoukoi et de Capacap.
+partage: studio
+polices: rubik-var figtree-var
+scripts: commun texte
+couleur: #f67f35
+---
+<section class="tt">
+  <div class="in tt__in">
+    <div class="tt__texte">
+      <h1>Un coup de main ?</h1>
+      <p class="chapo">Un achat à retrouver, un bug à signaler, une réponse à contester ? Tout est sur cette page. Et si rien n'y répond, écrivez-nous : c'est la personne qui fabrique les jeux qui lit.</p>
+      <ul class="raccourcis">
+        <li><a class="bouton" href="#restaurer">Retrouver un achat</a></li>
+        <li><a class="bouton bouton--nu" href="#rembourser">Être remboursé</a></li>
+        <li><a class="bouton bouton--nu" href="#contact">Nous écrire</a></li>
+      </ul>
+    </div>
+    <div class="tt__perso">{{ halo('tt__halo') }}{{ image('castor/pense-bulle', tailles='340px', presse=True) }}</div>
+  </div>
+</section>
+<div class="in tx">
+<!--sommaire-->
+<div class="tx__corps">
+
+<h2 id="restaurer">Retrouver un achat</h2>
+<p>Nouveau téléphone, ou jeu réinstallé ? Rien n'est perdu. C'est votre compte Google qui garde l'achat, pas votre téléphone.</p>
+<ol class="pas">
+  <li><strong>Vérifiez le compte.</strong><span>Dans le Play Store, touchez votre photo, en haut à droite, et choisissez le compte Google qui a payé.</span></li>
+  <li><strong>Ouvrez « Version complète » dans le jeu.</strong><span>Le téléphone doit être connecté à Internet, le temps de poser la question à Google Play.</span></li>
+  <li><strong>Touchez « J'ai déjà acheté ».</strong><span>Le jeu retrouve l'achat et s'ouvre en entier. Ensuite, il se passe de réseau.</span></li>
+</ol>
+<h3>Et si le jeu ne trouve rien ?</h3>
+<dl class="fiche">
+  <div><dt>Aucun achat trouvé</dt><dd>Le Play Store utilise peut-être un autre compte. Reprenez à la première étape.</dd></div>
+  <div><dt>Paiement en attente</dt><dd>Certains moyens de paiement demandent une validation. Le jeu s'ouvrira dès que Google l'aura reçue. Vous n'avez rien à refaire.</dd></div>
+  <div><dt>Google Play ne répond pas</dt><dd>Vérifiez la connexion, puis réessayez dans un moment.</dd></div>
+  <div><dt>Toujours rien</dt><dd>Écrivez-nous, avec le numéro de commande qui figure dans l'e-mail de Google Play. Il commence par GPA.</dd></div>
+</dl>
+<p>L'achat vaut pour tous vos appareils Android reliés au même compte. En revanche, Google Play ne permet pas de partager un achat fait dans une application avec sa Bibliothèque familiale. Bonne nouvelle : un seul téléphone suffit pour toute la table.</p>
+
+<h2 id="rembourser">Être remboursé</h2>
+<dl class="fiche">
+  <div><dt>Moins de 48 heures après l'achat</dt><dd>Demandez directement à Google, c'est le plus rapide. Il répond en général sous un jour, quatre au plus.</dd></div>
+  <div><dt>Plus de 48 heures</dt><dd>Écrivez-nous, avec le numéro de commande et la raison. Nous examinons chaque demande.</dd></div>
+  <div><dt>Le jeu ne tient pas ses promesses</dt><dd>La loi vous protège pendant deux ans : réparation d'abord, remboursement sinon. <a href="/conditions.html#garanties">Vos garanties, en détail</a>.</dd></div>
+  <div><dt>Un débit que vous ne connaissez pas</dt><dd>Signalez-le à Google dans les 120 jours.</dd></div>
+</dl>
+<p><a class="bouton" href="https://support.google.com/googleplay/answer/15574897?hl=fr">Demander un remboursement à Google {{ icone('fleche') }}</a></p>
+
+<h2 id="bug">Signaler un bug, contester une réponse</h2>
+<p>Un bug se corrige d'autant plus vite qu'il est bien raconté. Dites-nous quel jeu, quel téléphone, ce que vous faisiez et ce qui s'est passé. Une capture d'écran vaut un long discours.</p>
+<p>Une réponse vous semble fausse ? Recopiez la carte ou la question. Nous vérifions, et si vous avez raison, la correction part avec la mise à jour suivante. Pour les points perdus ce soir-là, voyez avec la table.</p>
+<p>{{ ecrire('Raconter un bug', 'Un bug dans le jeu', 'Le jeu : Kikoukoi ou Capacap\nSa version (tout en bas des Réglages) :\nMon téléphone et sa version d’Android :\nCe que je faisais :\nCe qui s’est passé :\n') }} {{ ecrire('Contester une réponse', 'Une réponse à vérifier', 'Le jeu : Kikoukoi ou Capacap\nLa carte ou la question, recopiée :\nLa réponse donnée par le jeu :\nCe que je propose, et pourquoi :\n', classe='bouton bouton--nu') }}</p>
+
+<h2 id="donnees">Effacer vos données</h2>
+<p>Vous n'avez pas de compte chez nous, il n'y a donc rien à y supprimer. Vos joueurs, vos scores et vos parties vivent dans votre téléphone, et vous en faites ce que vous voulez.</p>
+<dl class="fiche">
+  <div><dt>Le palmarès</dt><dd>Réglages, puis « Effacer les statistiques ».</dd></div>
+  <div><dt>Un joueur, une partie</dt><dd>Supprimez-les depuis leur liste, dans le jeu.</dd></div>
+  <div><dt>Tout, d'un coup</dt><dd>Paramètres d'Android, Applications, le jeu, Stockage, « Effacer les données ». Votre achat n'est pas perdu : il se retrouve comme expliqué plus haut.</dd></div>
+  <div><dt>La copie de sauvegarde</dt><dd>Si vous avez activé la sauvegarde d'Android, votre compte Google peut garder une copie du jeu. Elle se gère dans les Paramètres d'Android, Google, Sauvegarde.</dd></div>
+  <div><dt>Vos messages</dt><dd>Vous nous avez écrit et vous voulez que ce soit oublié ? Demandez-le de la même façon.</dd></div>
+</dl>
+<p>Le détail est dans les politiques de confidentialité de <a href="/kikoukoi/confidentialite.html">Kikoukoi</a> et de <a href="/capacap/confidentialite.html">Capacap</a>. Elles sont courtes, parce qu'il y a peu à dire.</p>
+
+<h2 id="publicite">La publicité de l'essai</h2>
+<p>L'essai est gratuit parce qu'une bannière s'affiche en bas de l'écran pendant les parties. Au premier lancement, un message vous demande si vous acceptez des annonces personnalisées. Vous pouvez dire non, le jeu reste le même.</p>
+<p>Vous changez d'avis ? Réglages, puis « Choix publicitaires ». Et la version complète règle la question : elle n'affiche aucune publicité.</p>
+
+<h2 id="confort">Mieux voir, moins entendre</h2>
+<p>Dans les Réglages de chaque jeu : une taille de texte plus grande, des animations réduites, les sons et les vibrations qui se coupent, et seize palettes, huit claires et huit sombres. De quoi jouer au soleil comme sous la couette.</p>
+
+<h2 id="compatibilite">Votre téléphone est-il cap ?</h2>
+<dl class="fiche">
+  <div><dt>Android</dt><dd>Android 7 ou plus récent, avec Google Play.</dd></div>
+  <div><dt>iPhone et iPad</dt><dd>Pas encore. Les deux jeux sortent d'abord sur Android.</dd></div>
+  <div><dt>Internet</dt><dd>Pour installer le jeu, acheter la version complète et afficher la bannière de l'essai. Jamais pour jouer.</dd></div>
+  <div><dt>Langue</dt><dd>Le français.</dd></div>
+</dl>
+
+<h2 id="contact">Nous joindre</h2>
+<dl class="fiche">
+  <div><dt>Par e-mail</dt><dd>{{ courriel() }}</dd></div>
+  <div><dt>Par courrier</dt><dd>{{ E['enseigne'] }}, {{ E['nom'] }} {{ E['statut'] }}<br>{{ E['rue'] }}, {{ E['ville'] }}, {{ E['pays'] }}</dd></div>
+  <div><dt>Par téléphone</dt><dd>{{ telephone() }}</dd></div>
+</dl>
+<p>Notre réponse ne vous convient pas ? Un médiateur indépendant peut reprendre le dossier, sans frais pour vous : <a href="/conditions.html#mediation">comment le saisir</a>.</p>
+</div>
+</div>

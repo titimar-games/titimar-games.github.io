@@ -1,0 +1,31 @@
+nom: perdu
+titre: Page introuvable
+description: Cette page n'existe pas, ou plus.
+noindex: oui
+univers: u-nuit
+couleur: #0c0a1e
+polices: fraunces-700 figtree-var
+---
+<section class="perdu">
+  <div class="in perdu__in">
+    <div>
+      <h1>Même le génie donne sa langue au chat.</h1>
+      <p class="chapo">Cette page n'existe pas, ou plus. L'adresse contient peut-être une faute de frappe. L'accueil, lui, n'a pas bougé.</p>
+      <p><a class="bouton" href="/">Revenir à l'accueil {{ icone('fleche') }}</a></p>
+    </div>
+    <div class="perdu__carte dk">
+      {{ image('renard/perplexe', tailles='280px', presse=True) }}
+      <div class="dk__carte" style="--f:var(--koi)">
+        <p class="dk__tete"><span class="famille famille--koi">{{ icone('chose') }}KOI ?</span><span>une chose</span></p>
+        <ol class="fil">
+          <li class="fil__passe"><b>10</b><p>Vous me cherchiez, je ne suis pas là.</p></li>
+          <li class="fil__passe"><b>7</b><p>Mon numéro se lit dans les deux sens.</p></li>
+          <li class="fil__passe"><b>4</b><p>J'ai peut-être déménagé sans laisser d'adresse.</p></li>
+          <li class="fil__passe"><b>2</b><p>Je porte le numéro 404.</p></li>
+          <li class="fil__passe"><b>1</b><p>Je suis une page qui n'existe pas.</p></li>
+        </ol>
+        <div class="cartouche cartouche--reponse"><strong>La page introuvable</strong></div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,179 @@
+nom: texte
+titre: Conditions générales de vente et d'utilisation
+description: Ce que contiennent l'essai et la version complète de Kikoukoi et de Capacap, leur prix, l'achat, vos garanties, le remboursement et la médiation.
+partage: studio
+polices: rubik-var figtree-var
+scripts: commun texte
+couleur: #f67f35
+date: 2026-12-27
+---
+<section class="tt">
+  <div class="in tt__in">
+    <div class="tt__texte">
+      <h1>Conditions générales</h1>
+      <p class="chapo">La version complète s'achète une fois. Voici ce que vous achetez, et ce que vous pouvez exiger.</p>
+      <p class="tt__date">Conditions de vente et d'utilisation de Kikoukoi et de Capacap. Dernière mise à jour : {{ date_fr(m['date']) }}</p>
+    </div>
+    <div class="tt__perso">{{ halo('tt__halo') }}{{ image('castor/livre', tailles='340px', presse=True) }}</div>
+  </div>
+</section>
+<div class="in tx">
+<!--sommaire-->
+<div class="tx__corps">
+
+<div class="essentiel">
+<h2>L'essentiel</h2>
+<ul>
+  <li>L'essai est gratuit. Une bannière publicitaire le finance.</li>
+  <li>La version complète d'un jeu coûte 4,99 €, une seule fois. Ni abonnement, ni publicité.</li>
+  <li>Elle s'ouvre dès le paiement. À partir de là, le délai de rétractation de quatorze jours ne s'applique plus.</li>
+  <li>La garantie légale, elle, vous protège pendant deux ans.</li>
+  <li>Un souci ? Écrivez-nous. Faute d'accord, un médiateur indépendant reprend le dossier, sans frais pour vous.</li>
+</ul>
+<p>Ce résumé aide à lire. Ce sont les articles qui comptent.</p>
+</div>
+
+<h2 id="objet">1. À quoi elles s'appliquent</h2>
+<p>Ces conditions valent pour nos deux jeux, Kikoukoi et Capacap : pour leur essai gratuit, et pour leur version complète, qui se paie. Elles nous lient, nous qui éditons les jeux et vous qui y jouez ou les achetez pour votre usage personnel. Vous pouvez les lire ici avant d'acheter, les enregistrer et les imprimer.</p>
+<p>Elles s'ajoutent aux conditions de Google Play, que vous avez acceptées avec votre compte Google. Rien de ce qu'elles contiennent ne vous retire un droit que la loi vous donne.</p>
+
+<h2 id="editeur">2. Qui édite les jeux</h2>
+<dl class="fiche">
+  <div><dt>Éditeur</dt><dd>{{ E['nom'] }} {{ E['statut'] }}, entreprise individuelle, sous le nom commercial {{ E['enseigne'] }}</dd></div>
+  <div><dt>Adresse</dt><dd>{{ E['rue'] }}, {{ E['ville'] }}, {{ E['pays'] }}</dd></div>
+  <div><dt>SIREN</dt><dd>{{ E['siren'] }}</dd></div>
+  <div><dt>E-mail</dt><dd>{{ courriel() }}</dd></div>
+  <div><dt>Téléphone</dt><dd>{{ telephone() }}</dd></div>
+</dl>
+<p>Le reste est dans les <a href="/mentions-legales.html">mentions légales</a>.</p>
+
+<h2 id="versions">3. L'essai et la version complète</h2>
+<p>Kikoukoi est un jeu de devinettes, Capacap un jeu de questions et d'enchères. Tous deux sont en français et se jouent de 2 à 8 personnes, sur un seul téléphone, sans compte et sans connexion.</p>
+<div class="tx__table" tabindex="0" role="region" aria-label="Ce que contient chaque version">
+<table>
+  <thead><tr><th scope="col">Jeu</th><th scope="col">Essai gratuit</th><th scope="col">Version complète</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Kikoukoi</th><td data-t="Essai gratuit">80 cartes, dans 4 thèmes, avec une bannière publicitaire</td><td data-t="Version complète">2 000 cartes, dans 12 thèmes, sans publicité</td></tr>
+    <tr><th scope="row">Capacap</th><td data-t="Essai gratuit">300 questions, dans 5 thèmes, avec une bannière publicitaire</td><td data-t="Version complète">7 200 questions, dans 15 thèmes, sans publicité</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Les règles et les réglages sont les mêmes des deux côtés.</p>
+<p>La version complète est un contenu numérique, vendu à l'unité dans le jeu. Celle de Kikoukoi n'ouvre pas Capacap, et réciproquement. Une fois achetée, elle est à vous sans limite de durée : il n'y a ni abonnement, ni renouvellement, ni monnaie virtuelle, donc rien à résilier.</p>
+
+<h2 id="financement">4. Ce qui finance l'essai</h2>
+<p>L'essai ne vous demande pas d'argent. En échange, il affiche une bannière publicitaire pendant les parties, et c'est elle qui nous rémunère : Google AdMob, qui la fournit, nous verse une somme qui dépend des annonces affichées et des annonces touchées.</p>
+<p>Pour les afficher, en mesurer l'effet et repérer la fraude, Google utilise des données de votre appareil. Si vous l'acceptez, il s'en sert aussi pour choisir des annonces selon vos centres d'intérêt, qui nous rapportent en général davantage. Le jeu vous pose la question avant la première annonce, et vous pouvez changer d'avis dans ses Réglages, à la ligne « Choix publicitaires ». Un refus n'enlève rien : ni carte, ni question, ni règle.</p>
+<p>La version complète n'affiche aucune publicité. Le détail des données est dans les politiques de confidentialité de <a href="/kikoukoi/confidentialite.html#publicite">Kikoukoi</a> et de <a href="/capacap/confidentialite.html#publicite">Capacap</a>.</p>
+
+<h2 id="appareil">5. Ce qu'il faut pour jouer</h2>
+<p>Un téléphone sous Android 7 ou plus récent, Google Play et un compte Google. La fiche du jeu sur Google Play vous dit si votre appareil convient.</p>
+<p>Internet sert à installer le jeu, à le mettre à jour, à acheter ou à retrouver la version complète, et à afficher la bannière de l'essai. Pas à jouer.</p>
+<p>Une seule protection technique : la version complète s'ouvre avec la preuve d'achat que Google Play remet à votre compte. Le jeu ne limite pas autrement son installation.</p>
+
+<h2 id="prix">6. Le prix et le paiement</h2>
+<p>La version complète d'un jeu coûte 4,99 € en France, toutes taxes comprises, payés une seule fois. Google calcule et reverse la TVA comprise dans ce prix. Dans un autre pays, le prix s'affiche dans votre monnaie. Partout, le montant que Google Play vous montre avant de payer est celui que vous payez.</p>
+<p>Vous choisissez parmi les moyens de paiement que propose Google Play. Nous ne voyons jamais votre carte bancaire. Nous pouvons changer le prix pour l'avenir, jamais pour un achat déjà fait.</p>
+
+<h2 id="commande">7. L'achat, étape par étape</h2>
+<ol class="pas">
+  <li><strong>Dans le jeu, ouvrez « Version complète ».</strong><span>Vous y lisez ce qu'elle contient, et son prix.</span></li>
+  <li><strong>Demandez l'achat.</strong><span>Google Play récapitule la commande. Tant que vous ne l'avez pas confirmée, rien n'est payé, et vous pouvez revenir en arrière.</span></li>
+  <li><strong>Confirmez.</strong><span>Le contrat est conclu. Google vous envoie la confirmation par e-mail, et le jeu s'ouvre en entier, aussitôt.</span></li>
+</ol>
+<p>Si votre paiement attend une validation, le jeu s'ouvre dès que Google la reçoit.</p>
+<p>La commande est prise et encaissée par Google Commerce Limited, 70 Sir John Rogerson's Quay, Dublin 2, D02R296, Irlande, selon les conditions de Google Play. Nous fournissons le jeu, et nous répondons de ce qu'il contient et de son bon fonctionnement.</p>
+<p>Le contrat est en français. Google Play garde la trace de votre commande : touchez votre photo, puis « Paiements et abonnements », puis « Budget et historique ». L'achat appartient au compte Google qui a payé, et se retrouve sur vos autres appareils avec le bouton <a href="/aide.html#restaurer">« J'ai déjà acheté »</a>.</p>
+<p>Vous avez moins de 18 ans ? Demandez l'accord d'un parent avant d'acheter.</p>
+
+<h2 id="retractation">8. Changer d'avis</h2>
+<p>Pour un achat à distance, la loi donne quatorze jours pour se rétracter. Elle prévoit une exception pour les contenus numériques fournis tout de suite, et c'est le cas ici : en confirmant votre achat, vous demandez l'accès immédiat à la version complète, et vous reconnaissez perdre votre droit de rétractation dès qu'elle s'ouvre (article L. 221-28, 13°, du code de la consommation).</p>
+<p>Tant qu'elle ne s'est pas ouverte, par exemple parce que le paiement attend une validation, ce droit reste le vôtre, pendant quatorze jours à compter de l'achat. Il suffit de nous le dire, sans avoir à vous justifier.</p>
+<p>{{ ecrire('Renoncer au contrat ici', 'Rétractation', 'Je vous notifie par la présente ma rétractation du contrat ci-dessous.\n\nJeu (Kikoukoi ou Capacap) :\nNuméro de commande (GPA…) :\nCommandé le :\nNom et prénom :\nAdresse e-mail où recevoir l’accusé de réception :\n') }} <a class="bouton bouton--nu" href="#formulaire">Voir le formulaire type</a></p>
+<p>Vous regrettez simplement votre achat ? Google examine les demandes de remboursement faites dans les 48 heures, même quand la loi ne l'y oblige pas : <a href="https://support.google.com/googleplay/answer/15574897?hl=fr">faites-lui la demande</a>. Passé ce délai, écrivez-nous. Nous examinons chaque demande.</p>
+
+<h2 id="garanties">9. Vos garanties</h2>
+<p>Le jeu que vous avez acheté doit marcher, contenir ce que nous annonçons, et valoir l'essai que vous en avez fait. Si ce n'est pas le cas, la loi vous protège, et faire jouer ces garanties ne vous coûte rien.</p>
+<p>Écrivez-nous, à l'une des adresses de l'article 2, en disant quel jeu, quel appareil et ce qui ne va pas. Nous corrigeons d'abord. Si la correction est impossible, trop longue, ou ne règle rien, vous avez droit à une baisse du prix ou à un remboursement, comme l'explique cet encadré.</p>
+<div class="encadre" role="note" aria-label="Garanties légales">
+<p>Le consommateur dispose d'un délai de deux ans à compter de la fourniture du contenu numérique ou du service numérique pour obtenir la mise en œuvre de la garantie légale de conformité en cas d'apparition d'un défaut de conformité. Durant un délai d'un an à compter de la date de fourniture, le consommateur n'est tenu d'établir que l'existence du défaut de conformité et non la date d'apparition de celui-ci.</p>
+<p>La garantie légale de conformité emporte obligation de fournir toutes les mises à jour nécessaires au maintien de la conformité du contenu numérique ou du service numérique.</p>
+<p>La garantie légale de conformité donne au consommateur droit à la mise en conformité du contenu numérique ou du service numérique sans retard injustifié suivant sa demande, sans frais et sans inconvénient majeur pour lui.</p>
+<p>Le consommateur peut obtenir une réduction du prix en conservant le contenu numérique ou le service numérique ou il peut mettre fin au contrat en se faisant rembourser intégralement contre renoncement au contenu numérique ou au service numérique, si :</p>
+<ol>
+  <li>Le professionnel refuse de mettre le contenu numérique ou le service numérique en conformité ;</li>
+  <li>La mise en conformité du contenu numérique ou du service numérique est retardée de manière injustifiée ;</li>
+  <li>La mise en conformité du contenu numérique ou du service numérique ne peut intervenir sans frais imposés au consommateur ;</li>
+  <li>La mise en conformité du contenu numérique ou du service numérique occasionne un inconvénient majeur pour le consommateur ;</li>
+  <li>La non-conformité du contenu numérique ou du service numérique persiste en dépit de la tentative de mise en conformité du professionnel restée infructueuse.</li>
+</ol>
+<p>Le consommateur a également droit à une réduction du prix ou à la résolution du contrat lorsque le défaut de conformité est si grave qu'il justifie que la réduction du prix ou la résolution du contrat soit immédiate. Le consommateur n'est alors pas tenu de demander la mise en conformité du contenu numérique ou du service numérique au préalable.</p>
+<p>Dans les cas où le défaut de conformité est mineur, le consommateur n'a droit à l'annulation du contrat que si le contrat ne prévoit pas le paiement d'un prix.</p>
+<p>Toute période d'indisponibilité du contenu numérique ou du service numérique en vue de sa remise en conformité suspend la garantie qui restait à courir jusqu'à la fourniture du contenu numérique ou du service numérique de nouveau conforme.</p>
+<p>Les droits mentionnés ci-dessus résultent de l'application des articles L. 224-25-1 à L. 224-25-31 du code de la consommation.</p>
+<p>Le professionnel qui fait obstacle de mauvaise foi à la mise en œuvre de la garantie légale de conformité encourt une amende civile d'un montant maximal de 300 000 euros, qui peut être porté jusqu'à 10 % du chiffre d'affaires moyen annuel (article L. 242-18-1 du code de la consommation).</p>
+<p>Le consommateur bénéficie, en outre, de la garantie légale des vices cachés en application des articles 1641 à 1649 du code civil, pendant une durée de deux ans à compter de la découverte du défaut. Cette garantie donne droit à une réduction de prix si le contenu numérique ou le service numérique est conservé ou à un remboursement intégral contre renonciation au contenu numérique ou au service numérique.</p>
+</div>
+<p>Aucune garantie commerciale ne s'ajoute à ces garanties légales.</p>
+
+<h2 id="usage">10. Ce que vous pouvez en faire</h2>
+<p>Installez le jeu sur vos appareils, et jouez-y en famille, entre amis, avec qui vous voulez. C'est un droit d'usage personnel, non exclusif, que vous ne pouvez pas céder.</p>
+<p>Sans notre accord écrit, vous ne pouvez pas copier ni diffuser les cartes, les questions, les dessins et les sons, contourner le mécanisme d'achat, ni tirer de l'argent du jeu. Les libertés que la loi garantit aux utilisateurs d'un logiciel restent entières.</p>
+<p>Vous animez des soirées dans un bar, un club, une association ? Écrivez-nous, parlons-en.</p>
+
+<h2 id="culture">11. Ce que les jeux racontent</h2>
+<p>Les cartes et les questions sont écrites et relues avec soin. Une erreur peut quand même s'y glisser, et le monde change plus vite qu'un jeu de cartes. <a href="/aide.html#bug">Signalez-nous</a> ce qui vous semble faux : une erreur confirmée se corrige dans une mise à jour.</p>
+<p>Les personnes, les œuvres, les lieux et les marques y sont cités comme sujets de culture générale. Cela ne suppose aucun partenariat.</p>
+<p>Les jeux s'adressent aux adolescents et aux adultes. Leur classification d'âge figure sur leur fiche Google Play.</p>
+
+<h2 id="mises-a-jour">12. Les mises à jour</h2>
+<p>Nous fournissons les mises à jour nécessaires pour que le jeu reste conforme à ce que vous avez acheté. Elles arrivent par Google Play, et chaque nouvelle version dit ce qu'elle apporte. Installez-les : si un défaut vient seulement de ce qu'une mise à jour annoncée n'a pas été installée dans un délai raisonnable, nous n'en répondons plus.</p>
+<p>Nous pouvons aussi faire évoluer le jeu au-delà du nécessaire, pour une raison valable : corriger ou enrichir son contenu, le rendre plus agréable, suivre les changements d'Android ou de la loi. Ces évolutions sont gratuites, et nous vous prévenons à l'avance de celles qui comptent. Si l'une d'elles dégrade votre accès au jeu ou son usage, vous pouvez la refuser, ou mettre fin au contrat sans frais dans les trente jours, sauf si l'effet est mineur ou si nous vous laissons garder le jeu tel qu'il était (article L. 224-25-26 du code de la consommation).</p>
+
+<h2 id="donnees">13. Vos parties et vos données</h2>
+<p>Vos joueurs, vos scores et vos parties restent sur votre téléphone. Comme nous n'en avons aucune copie, nous ne pouvons pas les retrouver pour vous s'il est perdu ou effacé. Les politiques de confidentialité de <a href="/kikoukoi/confidentialite.html">Kikoukoi</a> et de <a href="/capacap/confidentialite.html">Capacap</a> disent tout le reste.</p>
+
+<h2 id="reclamations">14. Le service client</h2>
+<p>Une question, un défaut, une réclamation : écrivez à {{ courriel() }}, ou par courrier à {{ E['enseigne'] }}, {{ E['rue'] }}, {{ E['ville'] }}. Par téléphone : {{ telephone() }}. Pour un achat, joignez le numéro de commande, qui commence par GPA et figure dans l'e-mail de Google.</p>
+
+<h2 id="mediation">15. La médiation</h2>
+<p>Vous nous avez écrit, et notre réponse ne vous convient pas ? Vous pouvez saisir un médiateur de la consommation. C'est gratuit pour vous, et il est indépendant. Faites-le dans l'année qui suit votre réclamation écrite (articles L. 611-1 et suivants du code de la consommation).</p>
+{{ bloc_mediateur() }}
+<p>La médiation n'est jamais obligatoire : vous restez libre d'aller en justice.</p>
+
+<h2 id="droit">16. La loi et les tribunaux</h2>
+<p>Ces conditions suivent le droit français. Si vous vivez dans un autre pays de l'Union européenne, vous gardez la protection des règles impératives de ce pays.</p>
+<p>En cas de procès, vous pouvez saisir l'un des tribunaux compétents selon le code de procédure civile ou, au choix, celui du lieu où vous habitiez au moment de l'achat ou du dommage (article R. 631-3 du code de la consommation).</p>
+
+<h2 id="apple">17. Sur iPhone et iPad</h2>
+<p>Les jeux ne sont pas encore sur l'App Store. Le jour où ils y seront, ces conditions s'appliqueront aussi à eux, Apple prendra la place de Google pour le paiement et les remboursements, et ces précisions s'ajouteront :</p>
+<ul>
+  <li>Ces conditions vous lient à nous, pas à Apple. Nous sommes seuls responsables des jeux et de leur contenu.</li>
+  <li>Votre droit d'usage vaut sur les appareils Apple que vous possédez ou contrôlez, dans les limites des règles d'utilisation de l'App Store. Il s'étend aux personnes qui partagent vos achats par le Partage familial ou l'achat en volume, quand ces règles le prévoient.</li>
+  <li>L'assistance et la maintenance nous reviennent. Apple n'a aucune obligation à ce sujet.</li>
+  <li>Les garanties aussi. Si un jeu n'est pas conforme, vous pouvez le signaler à Apple, qui vous remboursera le prix d'achat. Dans la mesure où la loi le permet, Apple n'a pas d'autre obligation de garantie.</li>
+  <li>C'est à nous, et non à Apple, de répondre à vos réclamations sur les jeux, qu'elles touchent à la responsabilité du fait des produits, au respect de la loi, à la protection des consommateurs ou à la vie privée.</li>
+  <li>Si un tiers affirme qu'un jeu porte atteinte à ses droits de propriété intellectuelle, c'est à nous, et non à Apple, d'enquêter, de nous défendre et de régler l'affaire.</li>
+  <li>Vous déclarez ne pas vous trouver dans un pays soumis à un embargo des États-Unis ou désigné par eux comme soutien du terrorisme, et ne figurer sur aucune de leurs listes de personnes interdites ou soumises à restriction.</li>
+  <li>Quand vous utilisez un jeu, vous respectez aussi les contrats qui vous lient à d'autres, comme votre opérateur.</li>
+  <li>Apple et ses filiales sont bénéficiaires de ces conditions. Une fois que vous les avez acceptées, elles peuvent les faire valoir auprès de vous.</li>
+</ul>
+
+<h2 id="evolution">18. Si ces conditions changent</h2>
+<p>La version qui vaut pour votre achat est celle qui était en ligne ce jour-là. La date en haut de la page change avec le texte.</p>
+
+<h2 id="formulaire">Le formulaire de rétractation</h2>
+<p>C'est le modèle officiel. À n'utiliser que dans le cas prévu à l'article 8, et rien ne vous y oblige : une phrase claire suffit.</p>
+<div class="encadre formulaire">
+<p>(Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat.)</p>
+<p>À l'attention de {{ E['nom'] }} {{ E['statut'] }}, {{ E['enseigne'] }}, {{ E['rue'] }}, {{ E['ville'] }}, {{ E['pays'] }}, {{ SITE['courriel'] }} :</p>
+<p>Je/nous (*) vous notifie/notifions (*) par la présente ma/notre (*) rétractation du contrat portant sur la vente du bien (*)/pour la prestation de services (*) ci-dessous :</p>
+<p>Commandé le (*)/reçu le (*) :</p>
+<p>Nom du (des) consommateur(s) :</p>
+<p>Adresse du (des) consommateur(s) :</p>
+<p>Signature du (des) consommateur(s) (uniquement en cas de notification du présent formulaire sur papier) :</p>
+<p>Date :</p>
+<p>(*) Rayez la mention inutile.</p>
+</div>
+</div>
+</div>

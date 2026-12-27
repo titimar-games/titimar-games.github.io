@@ -1,6 +1,6 @@
 // Frottez la lampe : le renard lâche un premier indice, puis la réponse, puis un autre.
-import jeu from './donnees-kikoukoi.js?v=e5765a05';
-import { fr, h, melanger, poser } from './outils.js?v=e5765a05';
+import jeu from './donnees-kikoukoi.js?v=215b4d22';
+import { fr, h, melanger, poser } from './outils.js?v=215b4d22';
 
 const QUI = { ki: 'Qui suis-je ?', kou: 'Où est-ce ?', koi: 'Que suis-je ?' };
 

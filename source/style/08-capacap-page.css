@@ -96,12 +96,13 @@
 .etal__murs label:hover { translate: 0 -3px; }
 .etal__rayon { display: none; margin-top: clamp(24px, 3vw, 40px); border: 3.5px solid var(--bord); border-radius: 24px; background: #fff; box-shadow: 0 7px 0 var(--ombre); padding: clamp(18px, 2.4vw, 32px); }
 .etal__rayon h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font: 700 clamp(24px, 2.4vw, 36px)/1.1 var(--enchere); letter-spacing: -.02em; }
-.etal__rayon ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 0; margin-top: 12px; line-height: 1.5; }
-.etal__rayon li:not(:last-child)::after { content: "·"; font-weight: 900; color: color-mix(in srgb, var(--t) 80%, #000); margin: 0 .55em; }
+.etal__rayon ul { list-style: none; margin-top: 12px; line-height: 1.75; }
+.etal__rayon li { display: inline; }
+.etal__rayon li:not(:last-child)::after { content: "\a0·"; font-weight: 900; color: color-mix(in srgb, var(--t) 80%, #000); margin: 0 .22em 0 .12em; }
 #t1:checked ~ .r1, #t2:checked ~ .r2, #t3:checked ~ .r3, #t4:checked ~ .r4, #t5:checked ~ .r5, #t6:checked ~ .r6, #t7:checked ~ .r7, #t8:checked ~ .r8, #t9:checked ~ .r9, #t10:checked ~ .r10, #t11:checked ~ .r11, #t12:checked ~ .r12, #t13:checked ~ .r13, #t14:checked ~ .r14, #t15:checked ~ .r15 { display: block; }
 #t1:checked ~ .etal__murs [for=t1], #t2:checked ~ .etal__murs [for=t2], #t3:checked ~ .etal__murs [for=t3], #t4:checked ~ .etal__murs [for=t4], #t5:checked ~ .etal__murs [for=t5], #t6:checked ~ .etal__murs [for=t6], #t7:checked ~ .etal__murs [for=t7], #t8:checked ~ .etal__murs [for=t8], #t9:checked ~ .etal__murs [for=t9], #t10:checked ~ .etal__murs [for=t10], #t11:checked ~ .etal__murs [for=t11], #t12:checked ~ .etal__murs [for=t12], #t13:checked ~ .etal__murs [for=t13], #t14:checked ~ .etal__murs [for=t14], #t15:checked ~ .etal__murs [for=t15] { background: #fff; box-shadow: 0 0 0 8px #fff, 0 0 0 11.5px var(--bord); }
 .etal:has(input:focus-visible) .etal__murs { outline: 3px solid var(--anneau); outline-offset: 18px; border-radius: 6px; }
-@media (max-width: 700px) { .etal__murs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 16px; } }
+@media (max-width: 700px) { .etal__rayon ul { font-size: 16.5px; line-height: 1.65; } .etal__murs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 16px; } }
 
 .titres__h { margin-top: clamp(60px, 8vw, 116px); }
 .titres { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(26px, 3vw, 44px) clamp(22px, 3vw, 48px); margin-top: clamp(28px, 3.4vw, 48px); }

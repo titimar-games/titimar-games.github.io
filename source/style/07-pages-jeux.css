@@ -15,11 +15,11 @@ main { overflow-x: clip; }
 /* Kikoukoi : le nom est la règle. */
 .kh { position: relative; overflow: clip; isolation: isolate; padding: clamp(84px, 7.6vw, 108px) 0 clamp(56px, 6vw, 96px); }
 .kh__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(30px, 5vw, 80px); align-items: center; }
-.kh__nom { --taille: min(calc((min(100vw, var(--large) + 2 * var(--marge)) - 2 * var(--marge)) / 4.09), 34svh); grid-column: 1 / -1; display: flex; font: 700 max(var(--taille), 64px)/.9 var(--conte); letter-spacing: -.045em; margin-left: -.035em; }
+.kh__nom { --taille: min(calc((min(100vw, var(--large) + 2 * var(--marge)) - 2 * var(--marge)) / 4.09), 31svh); grid-column: 1 / -1; display: flex; font: 700 max(var(--taille), 64px)/.9 var(--conte); letter-spacing: -.045em; margin-left: -.035em; }
 .kh__nom span { color: var(--f); display: grid; }
 .kh__nom small { font: 680 clamp(13.5px, 1.5vw, 21px)/1.15 var(--texte-f); letter-spacing: 0; margin-top: .75em; padding-left: .3em; }
 .kh__scene { position: relative; order: 2; display: grid; justify-items: center; align-self: start; margin-top: clamp(0px, 1.2vw, 18px); }
-.kh__scene > img { width: auto; height: clamp(250px, min(33vw, 48svh), 460px); }
+.kh__scene > img { width: auto; height: clamp(250px, min(33vw, 44svh), 460px); }
 .js .kh__scene > img { cursor: pointer; }
 .kh__scene { padding-bottom: 62px; }
 .kh__voeu { position: absolute; bottom: 0; z-index: 2; width: max-content; max-width: min(100%, 24em); min-height: 48px; border: 0; border-radius: 26px; padding: 13px 22px 14px; background: var(--accent); color: var(--sur-accent); font-weight: 740; line-height: 1.25; transition: background .15s; }

@@ -1,0 +1,11 @@
+nom: installer
+titre: Installer Capacap
+description: Le chemin le plus court vers Capacap sur Google Play.
+partage: capacap
+noindex: oui
+univers: u-parchemin
+couleur: #fbf6ec
+polices: bricolage-700 figtree-var
+scripts: commun installer
+---
+{{ fragment('installer', jeu='capacap', fond='parchemin', pose='castor/pouce-etoile', titre='Capacap', phrase="Des questions, des enchères, et des amis qui parient contre vous. L'essai est gratuit.", demo='/capacap/#encheres', essayer='Tenter une enchère en attendant') }}

@@ -1,6 +1,6 @@
 nom: capacap
 titre: Capacap, le quizz où il faut oser
-description: Cap de répondre seul, pour trois points ? Capacap est un quizz de soirée avec enchères et paris, de 2 à 8 joueurs, sur un seul téléphone et sans connexion. Jouez une enchère dans votre navigateur.
+description: Cap de répondre seul, pour trois points ? Un quizz de soirée avec enchères et paris, de 2 à 8 joueurs, sur un seul téléphone et sans connexion.
 partage: capacap
 univers: u-parchemin
 couleur: #fbf6ec
@@ -38,12 +38,12 @@ jeu: capacap
       <p class="replique" style="--j:var(--zoe);top:59%;right:-5%"><b>Zoé</b> Cap. Enfin, plutôt cap.</p></div>
       <h3>Cap, ou pas cap ?</h3><p>Cap, vous répondez sans aide : trois points. Pas cap, on vous lit quatre propositions : un point. Se tromper ne coûte rien.</p></li>
     <li><div class="scene">{{ ecran('capacap/encheres', "L'écran des enchères : Léa a dit un, Karim a dit deux, Inès peut monter à trois, quatre ou cinq, ou dire Pas cap !") }}
-      <p class="replique" style="--j:var(--lea);top:56.5%;left:4%"><b>Léa</b> Trois.</p>
-      <p class="replique" style="--j:var(--karim);top:49%;right:-5%"><b>Karim</b> Quatre !</p></div>
+      <p class="replique" style="--j:var(--lea);top:53.5%;left:-5%"><b>Léa</b> Trois.</p>
+      <p class="replique" style="--j:var(--karim);top:58%;right:-5%"><b>Karim</b> Quatre !</p></div>
       <h3>Tout le monde aux enchères.</h3><p>Cinq questions, sans propositions. Combien en promettez-vous ? Le plus courageux joue pour toute la table.</p></li>
     <li><div class="scene">{{ ecran('capacap/paris', "L'écran des paris : « Alors, qui croit en Karim ? » Hugo vote Cap, Inès vote Pas cap") }}
       <p class="replique" style="--j:var(--ines);top:72.5%;left:7%"><b>Inès</b> Il va se planter.</p>
-      <p class="replique" style="--j:var(--karim);top:82%;right:-5%"><b>Karim</b> Je suis là, hein.</p></div>
+      <p class="replique" style="--j:var(--karim);top:79.6%;right:-5%"><b>Karim</b> Je suis là, hein.</p></div>
       <h3>Et les autres parient.</h3><p>Cap ou pas cap de tenir parole ? Bien parié, un point de plus. Mal parié, un de moins. Personne ne s'ennuie pendant votre tour.</p></li>
   </ol>
 </section>

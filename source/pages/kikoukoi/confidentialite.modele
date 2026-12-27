@@ -1,0 +1,21 @@
+nom: texte
+titre: Politique de confidentialité de Kikoukoi
+description: Ce que Kikoukoi garde sur votre téléphone, ce que voit la publicité de l'essai, combien de temps, et comment exercer vos droits.
+partage: kikoukoi
+univers: u-tete-nuit
+polices: fraunces-700 rubik-var figtree-var
+scripts: commun texte
+couleur: #110d2a
+date: 2026-12-27
+---
+<section class="tt tt--nuit">
+  <div class="in tt__in">
+    <div class="tt__texte">
+      <h1>Politique de confidentialité de Kikoukoi</h1>
+      <p class="chapo">Le génie sait beaucoup de choses. Sur vous, presque rien.</p>
+      <p class="tt__date">Dernière mise à jour : {{ date_fr(m['date']) }}</p>
+    </div>
+    <div class="tt__perso">{{ halo('tt__halo') }}{{ image('renard/clin', tailles='340px', presse=True) }}</div>
+  </div>
+</section>
+{{ fragment('confidentialite', jeu='kikoukoi') }}

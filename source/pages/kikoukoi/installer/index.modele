@@ -1,0 +1,11 @@
+nom: installer
+titre: Installer Kikoukoi
+description: Le chemin le plus court vers Kikoukoi sur Google Play.
+partage: kikoukoi
+noindex: oui
+univers: u-nuit
+couleur: #0c0a1e
+polices: fraunces-700 figtree-var
+scripts: commun installer
+---
+{{ fragment('installer', jeu='kikoukoi', fond='nuit', pose='renard/pouce', titre='Kikoukoi', phrase="Un arbitre, des indices, et toute la table qui crie en même temps. L'essai est gratuit.", demo='/kikoukoi/#jouer', essayer='Jouer une carte en attendant') }}

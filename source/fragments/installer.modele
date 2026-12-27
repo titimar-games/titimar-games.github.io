@@ -1,0 +1,12 @@
+<section class="inst {{ fond }}" data-installer="{{ adresse_play(jeu) if sorti(jeu) else '' }}">
+  <div class="in inst__in">
+    <div>
+      <h1 class="h2">{{ titre }}</h1>
+      <p class="chapo">{{ phrase }}</p>
+      {{ magasin(jeu) }}
+      {{ viser(jeu) }}
+      <p class="presente__suite"><a class="lien" href="{{ demo }}">{{ 'Voir le jeu' if sorti(jeu) else essayer }} {{ icone('fleche') }}</a>{{ prevenir(jeu) }}</p>
+    </div>
+    <div class="inst__perso">{{ halo('tt__halo') }}{{ image(pose, tailles='(max-width: 760px) 70vw, 460px', presse=True) }}</div>
+  </div>
+</section>
